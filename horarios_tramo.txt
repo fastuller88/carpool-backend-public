@@ -1,0 +1,103 @@
+ {
+	"_id": 1,
+	"cooperativa": "16 de Agosto",
+	"tipo": "Bus",
+	"direccion": "",
+	"telefono": "",
+	"web": "cooperativa16deagosto.com",
+	"unidades": [ #unidades es la flota de transporte (si tienes 10 buses diarios serían 10 unidades, sin importar que tengan el mismo trayecto)
+	{
+		"_id": 1, # Primer Bus de día
+		"trayecto": "Cuenca - Plan de Milagro - San Juan Bosco - Gualaquiza", # esto solo es el nombre del trayecto
+		"hora_salida" : "5:30" # es la hora de salida deste bus (en este caso sería el primero del día)
+		"isreserva": false,
+		"horario": [ # se tiene que hacer uno por cada tramo y combinación (Para 3 lugares son 3 opciones, para 4 lugares son 6 opciones)
+		{
+			"_id": 1, # este sería en un tramo (que viene a ser un horario del primer bus)
+			"lugar_origen": {"Cuenca", "Terminal Agathe Giraud"},
+			"pais_origen": "Ecuador",
+			"tramo" : {"Cuenca", "Plan De Milagro", "San Juan Bosco", "Gualaquiza"},
+			"lugar_destino": {"Gualaquiza"},
+			"pais_destino": "Ecuador",
+			"hora_salida": "5:30",
+			"precio": 8.75,
+			"dias": "lun mar mie jue vie sab dom",
+			"tipo": "Normal",
+			"duracion": "6:0",
+		},
+		{
+			"_id": 2, # este sería en un tramo (que viene a ser un horario del primer bus)
+			"tramo" : {"Cuenca", "Plan De Milagro"},
+			"lugar_origen": {"Cuenca", "Terminal Agathe Giraud"},
+			"pais_origen": "Ecuador",
+			"lugar_destino": {"Plan de Milagro"},
+			"pais_destino": "Ecuador",
+			"hora_salida": "5:30",
+			"precio": 4.00,
+			"dias": "lun mar mie jue vie sab dom",
+			"tipo": "Normal",
+			"duracion": "3",
+		},		
+		{
+			"_id": 3, # este sería en un tramo (que viene a ser un horario del primer bus)
+			"tramo" : {"Cuenca", "Plan De Milagro", "San Juan Bosco"},
+			"lugar_origen": {"Cuenca", "Terminal Agathe Giraud"},
+			"pais_origen": "Ecuador",
+			"lugar_destino": {"San Juan Bosco"},
+			"pais_destino": "Ecuador",
+			"hora_salida": "5:30",
+			"precio": 5.00,
+			"dias": "lun mar mie jue vie sab dom",
+			"tipo": "Normal",
+			"duracion": "4",
+		},		
+		{
+			"_id": 4, # este sería en un tramo (que viene a ser un horario del primer bus)
+			...
+			"lugar_origen": {"Plan de Milagro"},
+			"pais_origen": "Ecuador",
+			"lugar_destino": {"San Juan Bosco"},
+			"pais_destino": "Ecuador",
+			"hora_salida": "7:30",
+			"precio": 2.00,
+			"dias": "lun mar mie jue vie sab dom",
+			"tipo": "Normal",
+			"duracion": "4",
+		},		
+		{
+			"_id": 5, # este sería en un tramo (que viene a ser un horario del primer bus)
+			...
+			"lugar_origen": {"Plan de Milagro"},
+			"pais_origen": "Ecuador",
+			"lugar_destino": {"Gualaquiza"},
+			"pais_destino": "Ecuador",
+			"hora_salida": "7:30",
+			"precio": 4.00,
+			"dias": "lun mar mie jue vie sab dom",
+			"tipo": "Normal",
+			"duracion": "4",
+		},			
+		{
+			"_id": 4, # este sería otro tramo (que viene a ser un horario del primer bus pero en este caso Plan de Milagro - JSB)
+			...
+			"lugar_origen": {"San Juan Bosco"},
+			"pais_origen": "Ecuador",
+			"lugar_destino": {"Gualaquiza"},
+			"pais_destino": "Ecuador",
+			"hora_salida": "8:30",
+			"precio": 3.75,
+			"dias": "lun mar mie jue vie sab dom",
+			"tipo": "Normal",
+			"duracion": "6:0",
+		}		
+	},
+	{
+		"_id": 2, # Segundo bus del día
+		"trayecto": "Cuenca - Plan de Milagro - San Juan Bosco - Gualaquiza", # esto solo es el nombre del trayecto (mismo trayecto del segundo bus, otros horarios)
+		"hora_salida" : "9:00" # es la hora de salida deste bus (en este caso sería el primero del día)
+		"isreserva": false,
+		"horario": [{
+			mismos tramos pero con otros horarios
+	},	
+
+	]

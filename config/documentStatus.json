@@ -1,0 +1,14 @@
+{
+    "INITIAL": "initial",
+    "ACTIVE" :"active",
+    "OK": "ok",
+    "PENDING": "pending",
+    "SENT": "sent",
+    "PAID": "paid",
+    "VALID": "valid",
+    "REJECTED": "rejected",
+    "REJECT": "reject",
+    "REJECTAUTO": "reject-auto",
+    "CANCELLED": "cancelled",
+    "CANCELLEDUSER": "cancelleduser"
+}
