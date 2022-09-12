@@ -7,10 +7,10 @@ let pathImageLogo = "";
 //const pathImageLogo = '/Users/terra/lomodeboa/frontend/upload'
 
 if (process.env.NODE_ENV === "production") {
-  pathImageLogo = "/usr/local/nginx/html/vayallevando.com/img/upload/";
+  pathImageLogo = "/usr/share/nginx/img/upload/";
 } else {
   //pathImageLogo = "D:/ProjectsWeb/ext/bus/ProjectsWebextbus/upload/"
-  pathImageLogo = "/Users/terra/vayallevando/frontend/upload/";
+  pathImageLogo = "/Users/crash/workspaces/carpool/upload/";
 }
 
 let CompanyModel = mongoose.model("Companies_");
@@ -243,6 +243,7 @@ async function convertImage(images, width, height = Jimp.AUTO, quality) {
 
 
 exports.upload = function(req, res) {
+  console.log("dddddddddddd")
   const companyId = req.body.companyId;
   console.log(req.body)
   let nombreAleatorio = req.body.nameFile ? req.body.nameFile : uuid.v4() + ".jpg";
@@ -254,9 +255,9 @@ exports.upload = function(req, res) {
   }
 
   let sampleFile = req.body.type ? req.files.files : req.files.foo;
+  console.log("vamos", pathImageLogo+nombreAleatorio);
   console.log(sampleFile)
   // console.log(req.files);
-
   sampleFile.mv(pathImageLogo + nombreAleatorio, function(err) {
     if (err) {
       console.log("error moviendo el archivo")

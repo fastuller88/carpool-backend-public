@@ -7,10 +7,10 @@ let pathImageLogo = "";
 //const pathImageLogo = '/Users/terra/lomodeboa/frontend/upload'
 
 if (process.env.NODE_ENV === "production") {
-    pathImageLogo = "/usr/local/nginx/html/vayallevando.com/img/upload/";
+  pathImageLogo = "/usr/share/nginx/img/upload/";
 } else {
     //pathImageLogo = "D:/ProjectsWeb/ext/bus/ProjectsWebextbus/upload/"
-    pathImageLogo = "/Users/terra/lomodeboa/frontend/upload/";
+  pathImageLogo = "/Users/crash/workspaces/carpool/upload/";
 }
 
 let CompanyModel = mongoose.model("Companies_");

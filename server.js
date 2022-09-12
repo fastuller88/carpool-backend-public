@@ -38,7 +38,7 @@ console.log("New Format: " , moment.tz("2020-09-27 22:00", "America/New_York"));
 const io = require('socket.io')(server, {
     log: false,
     agent: false,
-    // origins: 'https://www.vayallevando.com, https://vayallevando.com',
+    // origins: 'https://www.kombi.com, https://kombi.com',
     transports: ['websocket', 'polling'] // Fix CORS error!
 });
 

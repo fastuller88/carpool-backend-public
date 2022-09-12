@@ -22,9 +22,9 @@ var url_imagen = frontend + '/static/img';
 
 let pathImageLogo = "";
 if (process.env.NODE_ENV === "production") {
-  pathImageLogo = "/usr/local/nginx/html/vayallevando.com/img/upload/";
+  pathImageLogo = "/usr/share/nginx/img/upload/";
 } else {
-  pathImageLogo = "/Users/terra/vayallevando/frontend/upload/";
+  pathImageLogo = "/Users/crash/workspaces/carpool/upload/";
 }
 
 var fs = require('fs');
