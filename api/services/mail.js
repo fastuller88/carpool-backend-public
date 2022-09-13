@@ -16,16 +16,16 @@ function enviarMail(mail){
             //port: 465, //seguro
             //secure: true, // true for 465, false for other ports
             auth: {
-                user: 'vayallevando.notificaciones@gmail.com', // generated ethereal user
-                pass: 'EXAMPLE_CREDENTIAL_C7536619_NOT_VALID'  // generated ethereal password
+                user: 'example@example.invalid', // generated ethereal user
+                pass: 'EXAMPLE_CREDENTIAL_BB039410_NOT_VALID'  // generated ethereal password
             }
         });
 
         // setup email data with unicode symbols
         let mailOptions = {
-            from: `"${config.APP_NAME}" <vayallevando.notificaciones@gmail.com>`, // sender address
+            from: `"${config.APP_NAME}" <example@example.invalid>`, // sender address
             to: mail.destinatario, // list of receivers
-            bcc: 'vayallevando.moderate@gmail.com',
+            bcc: 'example@example.invalid',
             subject: mail.asunto, // Subject line
             text: 'Hello world?', // plain text body
             html: mail.html // html body

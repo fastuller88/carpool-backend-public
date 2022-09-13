@@ -4,7 +4,9 @@ let connection = null;
 let urlDB = 'mongodb://localhost/carpoolDB';
 if (process.env.NODE_ENV === 'production'){
 	// urlDB = 'mongodb://127.0.0.1:27017/carpool_example';
-	urlDB = 'mongodb://127.0.0.1:27017/carpool_example';
+	//urlDB = 'mongodb://127.0.0.1:27017/carpool_example';
+  urlDB = 'mongodb://localhost/carpoolDB';
+
 }
 connection = mongoose.connect(urlDB, { useNewUrlParser: true });
 

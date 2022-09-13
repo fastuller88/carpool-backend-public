@@ -6,8 +6,7 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "nodemon server.js",
-    "build:prod" : "npm remove pm2 -g && npm i -g pm2 && pm2 start server.js && pm2 save"
-
+    "build:prod": "npm remove pm2 -g && npm i -g pm2 && pm2 start server.js && pm2 save"
   },
   "author": "SOT",
   "license": "ISC",
@@ -16,7 +15,7 @@
     "asyncawait": "^1.0.8",
     "await": "^0.2.6",
     "axios": "^0.19.2",
-    "bcrypt": "^3.0.6",
+    "bcrypt": "^5.0.1",
     "bcryptjs": "^2.4.3",
     "body-parser": "^1.18.3",
     "bufferutil": "^4.0.1",
