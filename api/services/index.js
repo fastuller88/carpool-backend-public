@@ -77,6 +77,7 @@ function verificarTokenEmail (token) {
   }
 
 function verificarTokenDocuments (token) {
+  console.log("este es el token que se recibe", token)
 	var respuesta = false;
 	var s;
 	try{

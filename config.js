@@ -1,4 +1,4 @@
-const URL_PRODUCTION = 'http://ec2-54-86-1-93.compute-1.amazonaws.com/';
+const URL_PRODUCTION = 'https://www.kombicar.com/';
 module.exports = {
     SECRET_TOKEN: 'EXAMPLE_CREDENTIAL_AC144820_NOT_VALID',
     MINUTES_ALLOW_FINISH_BOOKING: 10,

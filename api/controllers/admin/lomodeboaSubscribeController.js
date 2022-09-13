@@ -112,7 +112,7 @@ function sendNotificationFromMessages(idCompany, noti) {
         reject(err);
       } else {
         console.log("user find to notification wbpush")
-        let title = '¡Vaya llevando!'
+        let title = 'Kombicar'
         let message = noti.content[noti.content.length - 1];
         message.type = noti.type;
         message.subtype = noti.subtype;
@@ -196,7 +196,7 @@ function sendNotification(idCompany, notificationDocument) {
         reject(err);
       } else {
         console.log("user find to notification wbpush")
-        let title = '¡Vaya llevando!'
+        let title = 'Kombicar'
         // let body = notificationDocument.content[notificationDocument.content.length - 1].body;
         Messages.findOne({ _id: notificationDocument._id }).populate('content.sender', 'name').populate('content.receiver', 'name')
           .exec(function(err, result) {
