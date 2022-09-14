@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "start": "nodemon server.js",
-    "build:prod": "npm remove pm2 -g && npm i -g pm2 && cp ../.env . && pm2 start server.js && pm2 save",
+    "build:prod": "npm remove pm2 -g && npm i -g pm2 && cp ../.env . && pm2 start server.js && pm2 save"
+  },
   "author": "SOT",
   "license": "ISC",
   "dependencies": {
