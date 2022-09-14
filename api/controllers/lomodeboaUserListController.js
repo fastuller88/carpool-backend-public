@@ -17,13 +17,7 @@ const config = require('../../config')
 var footer = ""
 var frontend = process.env.URL_SIMPLE;
 var url_imagen = frontend + '/static/img';
-
-let pathImageLogo = "";
-if (process.env.NODE_ENV === "production") {
-  pathImageLogo = "/usr/share/nginx/img/upload/";
-} else {
-  pathImageLogo = "/Users/crash/workspaces/carpool/upload/";
-}
+let pathImageLogo = process.env.PATH_IMAGE_LOGO;
 
 var fs = require('fs');
 var https = require('https');

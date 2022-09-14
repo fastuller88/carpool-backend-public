@@ -2,25 +2,8 @@
 var uuid = require("uuid");
 var mongoose = require("mongoose");
 var _ = require("underscore");
-let pathImageLogo = "";
-//const pathImageLogo = 'D:/ProjectsWeb/ext/bus/ProjectsWebextbus/static/img/upload/'
-//const pathImageLogo = '/Users/terra/lomodeboa/frontend/upload'
-
-if (process.env.NODE_ENV === "production") {
-  pathImageLogo = "/usr/share/nginx/img/upload/";
-} else {
-    //pathImageLogo = "D:/ProjectsWeb/ext/bus/ProjectsWebextbus/upload/"
-  pathImageLogo = "/Users/crash/workspaces/carpool/upload/";
-}
-
+let pathImageLogo = process.env.PATH_IMAGE_LOGO;
 let CompanyModel = mongoose.model("Companies_");
-
-
-// var CronJob = require('cron').CronJob;  
-// new CronJob('* * * * * *', function() {  
-//     console.log('This is a test batch job started at ' + new Date());  
-// }, null, true, '');  
-
 
 exports.updatePrice = function(req, res) {
     const data = req.body;
