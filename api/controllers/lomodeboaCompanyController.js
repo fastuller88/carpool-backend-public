@@ -90,6 +90,7 @@ exports.licenseValidationRequest = function (req, res){
         let urlAccepting = config.URL_VAL_LICENSE + "?token=" + tokenAccepting;
         let urlRejecting = config.URL_VAL_LICENSE + "?token=" + tokenRejecting;
         let urlProfile = (comp.logo==null || comp.logo=="") ? config.URL_IMAGES + "default_company.png" : config.URL_IMAGES + comp.logo;
+        console.log("urlProfile", urlProfile);
         let urlDocument = config.URL_IMAGES + comp.driving_license.file_name;
         var cuerpoMail = ({destinatario: config.VALIDATION_EMAIL, asunto: mailCodes['LICENSE_VAL_REQUEST'].subject + " " + comp.idetification_document.number, html: mailContent.documentsValReq(comp.name, comp.name + " " + comp.last_name, comp.idetification_document.number, comp.phone.number, comp.email.email, comp.birthday, urlProfile, urlDocument, urlRejecting, urlAccepting)});
         mailService.enviarMail(cuerpoMail);
