@@ -7,20 +7,8 @@ let CompanyPlacesModel = mongoose.model("Company_Places");
 let PlacesModel = mongoose.model("Places_");
 let CompanyModel = mongoose.model("Companies_");
 let User = mongoose.model('Users');
-var frontend = "http://localhost:8080/upload/";
-if (process.env.NODE_ENV === 'production')
-  frontend = 'https://vayallevando.com/upload/';
+var frontend = process.env.FRONTEND_UPLOAD;
 
-//comentado por la nueva version de listar lugares
-// exports.list_all_places = function(req, res) {
-//     console.log("Intentando recuperar lugares");
-//     PlacesModel.find({}, function(err, place) {
-//         if (err) res.send(err);
-//         res.json(place);
-//     });
-// };
-
-//nueva vesion de la anterior forma de listar
 exports.list_all_places = function(req, res) {
   console.log("recuperar todos los lugares de las empresas activas ->")
   const company = req.params.company;

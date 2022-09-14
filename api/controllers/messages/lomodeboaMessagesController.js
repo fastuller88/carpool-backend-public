@@ -79,7 +79,7 @@ exports.newChat = function(req, res) {
                     //res.send(err);
                 } else {
                     console.log('Sending email new Chat Notification');
-                    //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://vayallevando.com');
+                    //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://kombicar.com');
                     //mailService.enviarMail(cuerpoMail);
                     notificationMail(newMessange, comp);
                 }
@@ -131,7 +131,7 @@ exports.updateChat = function(req, res) {
                         //res.send(err);
                     } else {
                         console.log('Sending email new/update Chat Notification');
-                        //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://vayallevando.com');
+                        //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://kombicar.com');
                         //mailService.enviarMail(cuerpoMail);
                         if (result.content.length == 1) {
                             notificationMail(result, comp);
@@ -449,7 +449,7 @@ function newNotificationFunction(req) {
                             resolve(resp);
                         } else {
                             console.log('Sending email new Notification');
-                            //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://vayallevando.com');
+                            //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://kombicar.com');
                             //mailService.enviarMail(cuerpoMail);
                             notificationMail(newMessange, comp);
                         }
@@ -832,7 +832,7 @@ function notificationMail(notif, receiver) {
                             mailService.enviarMail({
                                 destinatario: receiver.email.email,
                                 asunto: mailCodes[notif.subtype].subject,
-                                html: mailContent.newNotificationEmail(receiver.name, mailCodes[notif.subtype].message, 'vayallevando.com')
+                                html: mailContent.newNotificationEmail(receiver.name, mailCodes[notif.subtype].message, process.env.URL_MINIMAL)
                             });
                             break;
                     }

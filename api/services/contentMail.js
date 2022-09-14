@@ -359,7 +359,7 @@ function message_welcome() {
                                               <!--<![endif]-->
                                               <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                   <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                  <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                  <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                   <div style="font-size:1px;line-height:15px"> </div>
                                                   <!--[if mso]></td></tr></table><![endif]-->
                                               </div>
@@ -409,7 +409,7 @@ function message_welcome() {
                                                       <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">${config.APP_NAME} es una comunidad para solicitar aventones y compartir espacios en nuestros veh&iacute;culos, en nuestro pr&oacute;ximo viaje. A todos, de seguro, nos hace falta un poco de compañ&iacute;a en la carretera y, a otros, ahorrarnos unas horas de viaje.</span></strong></p>
                                                       <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Movilizarnos de manera alternativa, es posible, y nos ayuda a todos.</span></strong></p>
                                                       <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><br><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">¡Feliz viaje!</span></strong></p>
-                                                      <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                      <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                   </div>
                                               </div>
                                               <!--[if mso]></td></tr></table><![endif]-->
@@ -417,7 +417,7 @@ function message_welcome() {
                                               <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                   <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                       <!-- <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar" </span></strong></p> -->
-                                                      <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                      <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                   </div>
                                               </div>
                                               <!--[if mso]></td></tr></table><![endif]-->
@@ -579,7 +579,7 @@ function reset_pass_message(url) {
   <table class="vb-outer" width="100%" cellpadding="0" border="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;" id="ko_singleArticleBlock_3"><tbody><tr><td class="vb-outer" align="center" valign="top" style="padding-left: 9px; padding-right: 9px; font-size: 0;">
       <!--[if (gte mso 9)|(lte ie 8)]><table align="center" border="0" cellspacing="0" cellpadding="0" width="570"><tr><td align="center" valign="top"><![endif]--><!--
       --><div style="margin: 0 auto; max-width: 570px; -mru-width: 0px;"><table border="0" cellpadding="0" cellspacing="9" bgcolor="#ffffff" width="570" class="vb-row" style="border-collapse: separate; width: 100%; background-color: #ffffff; mso-cellspacing: 9px; border-spacing: 9px; max-width: 570px; -mru-width: 0px;"><tbody><tr><td align="center" valign="top" style="font-size: 0;"><div style="display: inline-block; vertical-align: top; width: 100%; max-width: 552px; -mru-width: 0px;"><!--
-        --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://vayallevando.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 20px; font-family: Verdana, Geneva, sans-serif; text-align: left;"><span style="font-weight: normal;">Hola,<br></span></td>
+        --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://kombicar.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 20px; font-family: Verdana, Geneva, sans-serif; text-align: left;"><span style="font-weight: normal;">Hola,<br></span></td>
     </tr><tr><td class="long-text links-color" width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; text-align: left; line-height: normal;"><p style="margin: 1em 0px; margin-top: 0px;"> </p>
 <p style="margin: 1em 0px;">Parece que has olvidado tu contraseña, no te preocupes, simplemente haz click en el botón y te ayudaremos a configurar una nueva contraseña.</p>
 <p style="margin: 1em 0px;">Por seguridad esta opción estará disponible por 15 minutos.</p>
@@ -666,7 +666,7 @@ function reset_pass_new_user_message(url, domain) {
   <table class="vb-outer" width="100%" cellpadding="0" border="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;" id="ko_singleArticleBlock_3"><tbody><tr><td class="vb-outer" align="center" valign="top" style="padding-left: 9px; padding-right: 9px; font-size: 0;">
       <!--[if (gte mso 9)|(lte ie 8)]><table align="center" border="0" cellspacing="0" cellpadding="0" width="570"><tr><td align="center" valign="top"><![endif]--><!--
       --><div style="margin: 0 auto; max-width: 570px; -mru-width: 0px;"><table border="0" cellpadding="0" cellspacing="9" bgcolor="#ffffff" width="570" class="vb-row" style="border-collapse: separate; width: 100%; background-color: #ffffff; mso-cellspacing: 9px; border-spacing: 9px; max-width: 570px; -mru-width: 0px;"><tbody><tr><td align="center" valign="top" style="font-size: 0;"><div style="display: inline-block; vertical-align: top; width: 100%; max-width: 552px; -mru-width: 0px;"><!--
-        --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://vayallevando.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 20px; font-family: Verdana, Geneva, sans-serif; text-align: left;"><span style="font-weight: normal;">Bienvenido a ${config.APP_NAME}/${domain},<br></span></td>
+        --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://kombicar.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 20px; font-family: Verdana, Geneva, sans-serif; text-align: left;"><span style="font-weight: normal;">Bienvenido a ${config.APP_NAME}/${domain},<br></span></td>
     </tr><tr><td class="long-text links-color" width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; text-align: left; line-height: normal;"><p style="margin: 1em 0px; margin-top: 0px;"> </p>
 <p style="margin: 1em 0px;">Esta es una invitación de ${domain}. Haz click en el botón y te ayudaremos a empezar</p>
 <p style="margin: 1em 0px;">Por seguridad esta opción estará disponible por 15 minutos.</p>
@@ -753,7 +753,7 @@ function reset_pass_confirm_message(text, url) {
   <table class="vb-outer" width="100%" cellpadding="0" border="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;" id="ko_singleArticleBlock_3"><tbody><tr><td class="vb-outer" align="center" valign="top" style="padding-left: 9px; padding-right: 9px; font-size: 0;">
       <!--[if (gte mso 9)|(lte ie 8)]><table align="center" border="0" cellspacing="0" cellpadding="0" width="570"><tr><td align="center" valign="top"><![endif]--><!--
       --><div style="margin: 0 auto; max-width: 570px; -mru-width: 0px;"><table border="0" cellpadding="0" cellspacing="9" bgcolor="#ffffff" width="570" class="vb-row" style="border-collapse: separate; width: 100%; background-color: #ffffff; mso-cellspacing: 9px; border-spacing: 9px; max-width: 570px; -mru-width: 0px;"><tbody><tr><td align="center" valign="top" style="font-size: 0;"><div style="display: inline-block; vertical-align: top; width: 100%; max-width: 552px; -mru-width: 0px;"><!--
-        --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://vayallevando.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td class="long-text links-color" width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; text-align: left; line-height: normal;"><p style="margin: 1em 0px; margin-top: 0px;"> </p>
+        --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://kombicar.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td class="long-text links-color" width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; text-align: left; line-height: normal;"><p style="margin: 1em 0px; margin-top: 0px;"> </p>
 <p style="margin: 1em 0px; margin-bottom: 0px;">Tu contraseña ha sido ${text} con éxtio. Ahora podrás ingresar a <strong><a href="${url}" target="_blank" rel="noopener noreferrer" style="color: #054752; color: #054752; text-decoration: underline;">${config.APP_NAME}</a></strong> con tus credenciales.</p></td></tr></tbody></table></div></td>
     </tr></tbody></table></div><!--
     --><!--[if (gte mso 9)|(lte ie 8)]></td></tr></table><![endif]-->
@@ -1341,7 +1341,7 @@ function fillContetnEmail(data, section, mainPassanger) {
                                             <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                 <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                     <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Este es un correo de confirmación exitosa de tu reserva.</span></strong></p>
-                                                    <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: ${mainPassanger.id_booking}</strong></span></p>
+                                                    <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: ${mainPassanger.id_booking}</strong></span></p>
                                                 </div>
                                             </div>
                                             <!--[if mso]></td></tr></table><![endif]-->
@@ -2025,7 +2025,7 @@ function newNotificationEmail(receiverName, text, url) {
      <table class="vb-outer" width="100%" cellpadding="0" border="0" cellspacing="0" bgcolor="#ffffff" style="background-color: #ffffff;" id="ko_singleArticleBlock_3"><tbody><tr><td class="vb-outer" align="center" valign="top" style="padding-left: 9px; padding-right: 9px; font-size: 0;">
          <!--[if (gte mso 9)|(lte ie 8)]><table align="center" border="0" cellspacing="0" cellpadding="0" width="570"><tr><td align="center" valign="top"><![endif]--><!--
          --><div style="margin: 0 auto; max-width: 570px; -mru-width: 0px;"><table border="0" cellpadding="0" cellspacing="9" bgcolor="#ffffff" width="570" class="vb-row" style="border-collapse: separate; width: 100%; background-color: #ffffff; mso-cellspacing: 9px; border-spacing: 9px; max-width: 570px; -mru-width: 0px;"><tbody><tr><td align="center" valign="top" style="font-size: 0;"><div style="display: inline-block; vertical-align: top; width: 100%; max-width: 552px; -mru-width: 0px;"><!--
-           --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://vayallevando.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td class="long-text links-color" width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; text-align: left; line-height: normal;"><p style="margin: 1em 0px; margin-top: 0px;"> </p>
+           --><table class="vb-content" border="0" cellspacing="9" cellpadding="0" style="border-collapse: separate; width: 100%; mso-cellspacing: 9px; border-spacing: 9px;" width="552"><tbody><tr><td width="100%" valign="top" align="center" class="links-color" style="padding-bottom: 9px;"><!--[if (lte ie 8)]><div style="display: inline-block; width: 166px; -mru-width: 0px;"><![endif]--><img alt="" border="0" hspace="0" align="center" vspace="0" width="166" style="border: 0px; display: block; vertical-align: top; height: auto; margin: 0 auto; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; width: 100%; max-width: 166px; height: auto;" src="https://kombicar.com/upload/logoapp.png"><!--[if (lte ie 8)]></div><![endif]--></td></tr><!-- TODO class="title" --><tr><td class="long-text links-color" width="100%" valign="top" align="left" style="font-weight: normal; color: #054752; font-size: 15px; font-family: Verdana, Geneva, sans-serif; text-align: left; line-height: normal;"><p style="margin: 1em 0px; margin-top: 0px;"> </p>
    <p style="margin: 1em 0px; margin-bottom: 0px;">Hola ${receiverName} !!! <br> ${text} <br><br> Puedes revisar tu mensaje en:  <strong><a href="${url}" target="_blank" rel="noopener noreferrer" style="color: #054752; color: #054752; text-decoration: underline;">${config.APP_NAME}</a></strong> con tus credenciales.</p></td></tr></tbody></table></div></td>
        </tr></tbody></table></div><!--
        --><!--[if (gte mso 9)|(lte ie 8)]></td></tr></table><![endif]-->
@@ -2394,7 +2394,7 @@ function emailValReq(client, url) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -2444,7 +2444,7 @@ function emailValReq(client, url) {
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar": </span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -3023,7 +3023,7 @@ function validationResult(message, urlWeb, appName) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -3073,7 +3073,7 @@ function validationResult(message, urlWeb, appName) {
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <!-- <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar": </span></strong></p> -->
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -3647,7 +3647,7 @@ function evalReqClient(name, fecha, tramo, driver, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -3698,7 +3698,7 @@ function evalReqClient(name, fecha, tramo, driver, url) {
                                                 <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                     <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">¿C&oacute;mo fue tu viaje con ${driver}?</span></strong></p>
                                                     <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><br><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Tus opiniones son muy importantes para la Comunidad. Permite que las demás personas puedan basar su confianza en tu antigua experiencia. Evalúa tu experiencia en general y también la conducción de ${driver}.</span></strong></p>
-                                                    <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador:</strong></span></p> -->
+                                                    <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador:</strong></span></p> -->
                                                 </div>
                                             </div>
                                             <!--[if mso]></td></tr></table><![endif]-->
@@ -4333,7 +4333,7 @@ function evalReqDriver(name, fecha, tramo, client, url) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -4385,7 +4385,7 @@ function evalReqDriver(name, fecha, tramo, client, url) {
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">¿C&oacute;mo fue tu viaje con ${client}?</span></strong></p>
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><br><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Tus opiniones son muy importantes para la Comunidad. Permite que las dem&aacute;s personas puedan basar su confianza en tu antigua experiencia.</span></strong></p>
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><br><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Eval&uacute;a tu experiencia en general.</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -5019,7 +5019,7 @@ function evalResult(sender, receiver, url) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -5069,7 +5069,7 @@ function evalResult(sender, receiver, url) {
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;"><br>Hola, ${receiver}: <br><br>${sender} acaba de dejar una opini&oacute;n. Para revisarla accede a tu perfil</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -5704,7 +5704,7 @@ function documentsValReq(client, fullName, identification, phone, email, birth, 
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -5754,49 +5754,49 @@ function documentsValReq(client, fullName, identification, phone, email, birth, 
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">${client} ha solicitado la aprobaci&oacute;n del siguiente documento: </span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
     
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Nombre: ${fullName}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div> 
     
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">C&eacute;dula: ${identification}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>     
     
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">T&eacute;lefono: ${phone}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>         
     
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">E-mail: ${email}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>   
     
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Fecha de nacimiento: ${birth}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div> 
     
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Foto de usuario:</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>                                                                                                                          
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -5839,7 +5839,7 @@ function documentsValReq(client, fullName, identification, phone, email, birth, 
                         <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                             <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                 <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Documento por aprobar:</span></strong></p>
-                                <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                             </div>
                         </div>    
                         <div style="background-color:transparent;">
@@ -6504,7 +6504,7 @@ function validationResultMail(client, observacion, message, urlWeb, appName) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -6552,13 +6552,13 @@ function validationResultMail(client, observacion, message, urlWeb, appName) {
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">${message}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Observaciones: ${observacion}</span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -6566,7 +6566,7 @@ function validationResultMail(client, observacion, message, urlWeb, appName) {
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <!-- <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar": </span></strong></p> -->
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -7845,7 +7845,7 @@ function newChatNotification(message, urlResponse) {
                           <!--<![endif]-->
                           <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                             <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                            <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                            <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                             <div style="font-size:1px;line-height:15px"> </div>
                             <!--[if mso]></td></tr></table><![endif]-->
                           </div>
@@ -8503,7 +8503,7 @@ function bookingReqClient(userName, text, departure, date, tramo, logoDriver, dr
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -9306,7 +9306,7 @@ function bookingReqDriver(driverName, text, departure, date, tramo, logoUser, us
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -10109,7 +10109,7 @@ function bookingReject(receiverName, text, departure, date, tramo, url, label) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -10795,7 +10795,7 @@ function bookingConfirmation(message, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -11771,7 +11771,7 @@ function bookingConfirmationDriver(message, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -12747,7 +12747,7 @@ function bookedDriver(message, url) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -13723,7 +13723,7 @@ function crBookingConfirmation(message, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -14699,7 +14699,7 @@ function crBookingConfirmationDriver(message, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -15675,7 +15675,7 @@ function crBookedDriver(message, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -16651,7 +16651,7 @@ function tourCancelledClient(receiverName, text, departure, date, tramo, url, la
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="272" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -17337,7 +17337,7 @@ function evalReqClientCancelled(name, text, fecha, tramo, driver, url) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -17387,7 +17387,7 @@ function evalReqClientCancelled(name, text, fecha, tramo, driver, url) {
                                             <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                 <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                     <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">${text}</span></strong></p>
-                                                    <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador:</strong></span></p> -->
+                                                    <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador:</strong></span></p> -->
                                                 </div>
                                             </div>
                                             <!--[if mso]></td></tr></table><![endif]-->
@@ -18078,7 +18078,7 @@ function tourCancelledDriver(receiverName, text, departure, date, tramo, url, la
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -18765,7 +18765,7 @@ function autoBookingRejectClient(receiverName, driver, departure, date, tramo, u
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->
                                                 </div>
@@ -19454,7 +19454,7 @@ function autoCRBookingRejectClient(receiverName, driver, departure, date, tramo,
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -20143,7 +20143,7 @@ function autoBookingRejectDriver(driver, text, departure, date, tramo, logoUser,
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -20884,7 +20884,7 @@ function bookingReqCancelledClient(receiverName, text, departure, date, tramo, u
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -21570,7 +21570,7 @@ function bookingReqCancelledDriver(receiverName, user, type, departure, date, tr
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -22256,7 +22256,7 @@ function validationResultForDocuments(message) {
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;" title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                             </div>
@@ -22306,7 +22306,7 @@ function validationResultForDocuments(message) {
                                             <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                 <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                     <!-- <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar": </span></strong></p> -->
-                                                    <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en vayallevando.com usa el <strong>identificador: </strong></span></p> -->
+                                                    <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                 </div>
                                             </div>
                                             <!--[if mso]></td></tr></table><![endif]-->
@@ -22801,7 +22801,7 @@ function offerClient(userName, logoDriver, driverName, body, departure, date, tr
                                             <!--<![endif]-->
                                             <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;"
+                                                <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;"
                                                     title="Image" width="129" />
                                                 <div style="font-size:1px;line-height:15px"> </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -23529,7 +23529,7 @@ function offerRejectClient(driverName, userName, departure, date, tramo, url) {
                                                 <!--<![endif]-->
                                                 <div align="left" class="img-container left fixedwidth" style="padding-right: 0px;padding-left: 0px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr style="line-height:0px"><td style="padding-right: 0px;padding-left: 0px;" align="left"><![endif]-->
-                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://vayallevando.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;"
+                                                    <div style="font-size:1px;line-height:15px"> </div><img alt="Image" border="0" class="left fixedwidth" src="https://kombicar.com/upload/logoapp.png" style="outline: none; text-decoration: none; -ms-interpolation-mode: bicubic; clear: both; border: 0; height: auto; float: none; width: 100%; max-width: 272px; display: block;"
                                                         title="Image" width="129" />
                                                     <div style="font-size:1px;line-height:15px"> </div>
                                                     <!--[if mso]></td></tr></table><![endif]-->

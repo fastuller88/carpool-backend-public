@@ -1,17 +1,14 @@
 var app = require('./app');
 const config = require('./config');
-var port = config.PORT;
 var https = require('https');
 var fs = require('fs');
+const port = process.env.PORT;
 const server = app.listen(port);
 var cron = require('node-cron');
 var jobs = require('./api/services/jobEvalRequest.js');
 var cronCancel = require('node-cron');
 var jobBookingCancel = require('./api/services/jobBookingCancel.js')
 const moment = require('moment-timezone');
-
-
-
 
 /////////CRON JOB mailing requesting evaluation ///////////////////
 

@@ -15,9 +15,7 @@ var mensajes = require('../services/contentMail')
 var cabecera = '<div style="background:#004fa6"><img src="http://mitierra.sot.gob.ec/static/img/banner_sot_correo.png" /></div>';
 const config = require('../../config')
 var footer = ""
-var frontend = "http://localhost:8080";
-if (process.env.NODE_ENV === 'production')
-  frontend = 'https://vayallevando.com';
+var frontend = process.env.URL_SIMPLE;
 var url_imagen = frontend + '/static/img';
 
 let pathImageLogo = "";
