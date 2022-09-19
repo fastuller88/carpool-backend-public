@@ -26,6 +26,7 @@
     "express": "^4.16.4",
     "express-fileupload": "^0.3.0",
     "fibers": "^5.0.0",
+    "firebase-admin": "^10.3.0",
     "fs": "0.0.1-security",
     "https": "^1.0.0",
     "image-downloader": "^4.0.1",

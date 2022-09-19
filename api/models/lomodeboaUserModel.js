@@ -45,7 +45,8 @@ var UserSchema = new Schema({
   subscription: {
     type: Array,
     default: []
-  }
+  },
+  registrationTokenFCM: Array
 });
 
 module.exports = mongoose.model('Users', UserSchema);

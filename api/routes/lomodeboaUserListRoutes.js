@@ -17,7 +17,7 @@ module.exports = function(app) {
     .get(lomodeboaUserListController.reset_password)
 
   //Usuarios
-  app.route('/lomodeboa/user/auth/:email/:password')
+  app.route('/lomodeboa/user/auth/:email/:password/:registrationToken')
     .get(lomodeboaUserListController.verificar_usuario)
 
   app.route('/lomodeboa/user/auth/validar_email/:email')
