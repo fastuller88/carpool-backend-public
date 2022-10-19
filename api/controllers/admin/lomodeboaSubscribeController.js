@@ -161,16 +161,6 @@ function sendMessageFCM(tokens, payload) {
     tokens,
   };
 
-  //admin
-  //.messaging()
-  //.send(message)
-  //.then((response) => {
-  //console.log("Successfully sent message:", response);
-  //})
-  //.catch((error) => {
-  //console.log("Error sending message:", error);
-  //});
-
   admin
     .messaging()
     .sendMulticast(message)

@@ -160,8 +160,8 @@ function updateTokenUser(query, token) {
 }
 
 function updateRegistrationTokenFCM(query, registrationToken) {
-  console.log("updating registration token", registrationToken)
-  if(registrationToken == null) return;
+  console.log("updating registration token", registrationToken);
+  if (registrationToken === null || registrationToken === undefined) return;
   return new Promise((resolve, reject) => {
     Usuario.updateOne(
       query,
@@ -192,7 +192,7 @@ exports.verificar_usuario = function (req, res) {
           .then(function (samepassword) {
             if (samepassword) {
               let token = services.createToken(user);
-              updateRegistrationTokenFCM(query, registrationToken)
+              updateRegistrationTokenFCM(query, registrationToken);
               updateTokenUser(query, token)
                 .then((result) => {
                   CompanyModel.findOne(
@@ -403,15 +403,28 @@ exports.updateUser = function (req, res) {
   });
 };
 
-exports.logout = function (req, res) {
+exports.logout = async function (req, res) {
   const token = req.params.token;
+  const registrationToken = req.params.registrationToken
+    ? req.params.registrationToken
+    : null;
   var query = { token: token };
-  console.log("logout token", token);
+
+  console.log("token", token, "registrationToken", registrationToken);
+
+  if (registrationToken) {
+    console.log("pulling registrationToken", registrationToken);
+    await Usuario.updateOne(query, {
+      $pull: { registrationTokenFCM: registrationToken },
+    });
+  }
+
   Usuario.updateOne(query, { $pull: { token: token } }).exec(function (
     err,
     usr
   ) {
     if (err) {
+      console.log("logout token", token);
       res.status(500).send(err);
     } else {
       console.log(usr);
@@ -474,6 +487,7 @@ exports.SigUpOrLogin = function (req, res) {
         token: token,
         registrationTokenFCM: [registrationToken],
       });
+      console.log("creating new user", new_user);
       new_user.save((err, user) => {
         if (err) {
           console.log(err);

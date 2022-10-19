@@ -1311,6 +1311,7 @@ function canIPayTicket(data) {
         { "seats.number": { $in: numberSeats } }
       ]
     };
+    console.log("applying these filter in tour", filter)
     Tour.findOne(filter,
       (err, tours) => {
         if (err) {
@@ -1323,7 +1324,7 @@ function canIPayTicket(data) {
             let seatsFound = _.filter(tours.seats, seat => {
               let findSeat = _.filter(numberSeats, num => {
                 let findBkt = _.filter(seat.booking_tracks, bkt => {
-                  console.log(moment(bkt.time_expire).valueOf(), moment().unix())
+                  console.log("timeExpire", moment(bkt.time_expire).valueOf(), moment().unix())
                   let isTimeOut = (moment(bkt.time_expire).valueOf() < moment().unix());
                   return bkt.code = code && bkt.status == 'checking' && bkt.name == track && !isTimeOut;
                 });
