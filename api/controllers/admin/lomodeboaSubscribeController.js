@@ -81,8 +81,9 @@ exports.subscribe = function (req, res) {
 //   }
 // })
 
-function pushNotificationFromMessages(idMessage) {
+function pushNotificationFromMessages(idMessage, url = "/nobody/admin/messages/") {
   console.log("try to send push notification");
+  console.log("ur to redirect", url);
   Messages.findOne({ _id: idMessage })
     .populate("content.sender", "name")
     .populate("content.receiver", "name")
@@ -99,7 +100,7 @@ function pushNotificationFromMessages(idMessage) {
             if (message.status == "unread") {
               sendNotificationFromMessages(
                 message.content[message.content.length - 1].receiver._id,
-                message
+                message, url
               );
             }
           }
@@ -110,7 +111,7 @@ function pushNotificationFromMessages(idMessage) {
 
 exports.pushNotificationFromMessages = pushNotificationFromMessages;
 
-function sendNotificationFromMessages(idCompany, noti) {
+function sendNotificationFromMessages(idCompany, noti, url) {
   Usuario.findOne({ company: idCompany }, function (err, usr) {
     if (err) {
       reject(err);
@@ -127,7 +128,7 @@ function sendNotificationFromMessages(idCompany, noti) {
       console.log(title, body);
       const payload = JSON.stringify({ title: title, body: body });
       let subscriptions = usr.subscription;
-      sendMessageFCM(usr.registrationTokenFCM, { title, body });
+      sendMessageFCM(usr.registrationTokenFCM, { title, body, url });
       if (subscriptions.length > 0) {
         _.each(subscriptions, (subscription) => {
           webpush
@@ -151,15 +152,21 @@ function sendNotificationFromMessages(idCompany, noti) {
 
 function sendMessageFCM(tokens, payload) {
   console.log("Sending messages FCM", tokens, payload);
-  const { title, body } = payload;
+  const { title, body, url } = payload;
 
   const message = {
     notification: {
       body,
       title,
     },
+    data: {
+      click_action : "REDIRECT_NOTIFICATION", 
+      url
+    },
     tokens,
   };
+
+  console.log(message);
 
   admin
     .messaging()

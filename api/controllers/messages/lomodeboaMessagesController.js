@@ -838,7 +838,7 @@ function notificationMail(notif, receiver) {
                             });
                             break;
                     }
-                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id);
+                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                 } catch (error) {
                     console.log('Error reading template' + error.toString());
                 }
