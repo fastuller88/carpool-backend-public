@@ -141,7 +141,9 @@ exports.updateChat = function(req, res) {
                             var endDate = moment();
                             var duration = moment.duration(endDate.diff(currDate));
                             var minutes = duration.asMinutes();
-                            if (minutes >= config.MINUTES_TO_NOTIFY_CHAT) notificationMail(result, comp);
+                            //Uncomment if you dont want ti notify all the time 
+                            //if (minutes >= config.MINUTES_TO_NOTIFY_CHAT) notificationMail(result, comp);
+                             notificationMail(result, comp);
                         }
                     }
                 });
