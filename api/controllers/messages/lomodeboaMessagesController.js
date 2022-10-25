@@ -496,6 +496,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.evalReqDriver(receiver.name, dateTrip, (notif.tour.track.origin + " - " + notif.tour.track.arrival), send.name, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'EVAL_REQ_CLIENT':
                             url = config.URL + receiver.domain + "/admin/evaluate/" + notif._id;
@@ -506,6 +508,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.evalReqClient(receiver.name, dateTrip, (notif.tour.track.origin + " - " + notif.tour.track.arrival), send.name, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'EVAL_RESULT':
                             url = config.URL + receiver.domain + "/admin/settings/in-comments";
@@ -516,6 +520,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.evalResult(send.name, receiver.name, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'ID_VAL_REJECT':
                         case 'LICENSE_VAL_SUCCESS':
@@ -529,6 +535,8 @@ function notificationMail(notif, receiver) {
                                 asunto: mailCodes[notif.subtype].subject,
                                 html: mailContent.validationResultMail(receiver.name, obser, mailCodes[notif.subtype].message, url, config.APP_NAME)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CHAT_MESSAGE':
                             url = config.URL + receiver.domain + "/admin/messages/chat/" + notif._id;
@@ -547,6 +555,8 @@ function notificationMail(notif, receiver) {
                                     }
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_REQ_DRIVER':
                         case 'BOOKING_REQ_DRIVER':
@@ -572,6 +582,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.bookingReqDriver(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, urlLogo, send.name, limitDate, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_REQ_CLIENT':
                         case 'BOOKING_REQ_CLIENT':
@@ -597,6 +609,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.bookingReqClient(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, urlLogo, send.name, limitDate, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_REJECT_DRIVER':
                         case 'BOOKING_REJECT_DRIVER':
@@ -608,6 +622,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.bookingReject(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url, "Abrir notificación")
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_REJECT_CLIENT':
                         case 'BOOKING_REJECT_CLIENT':
@@ -619,6 +635,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.bookingReject(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url, "Buscar viaje")
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKED_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -632,6 +650,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKING_ACCEPT_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -645,6 +665,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKING_ACCEPT_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -658,6 +680,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKED_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -671,6 +695,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKED_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -684,6 +710,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_ACCEPT_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -697,6 +725,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_ACCEPT_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -710,6 +740,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKED_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -723,6 +755,8 @@ function notificationMail(notif, receiver) {
                                     });
                                 }
                             );
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'TOUR_CANCELLED_USER':
                             url = config.URL + "search/options";
@@ -733,6 +767,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.tourCancelledClient(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url, "Buscar viaje")
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'TOUR_CANCELLED_DRIVER':
                             url = config.URL + receiver.domain + "/admin/messages/notification/" + notif._id;
@@ -743,6 +779,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.tourCancelledDriver(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url, "Abrir notificación")
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'EVAL_REQ_CLIENT_CANCELLED':
                             url = config.URL + receiver.domain + "/admin/evaluate/" + notif._id;
@@ -753,6 +791,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.evalReqClientCancelled(receiver.name, mailCodes[notif.subtype].message, dateTrip, (notif.tour.track.origin + " - " + notif.tour.track.arrival), send.name, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'AUT_BOOKING_REJECT_CLIENT':
                             url = config.URL + "search/options";
@@ -763,6 +803,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.autoBookingRejectClient(receiver.name, send.name, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'AUT_CR_BOOKING_REJECT_CLIENT':
                             url = config.URL + "search/options";
@@ -785,6 +827,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.autoBookingRejectDriver(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, urlLogo, send.name, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKING_REQ_CANCELLED_USER':
                         case 'CR_BOOKING_REQ_CANCELLED_USER':
@@ -796,6 +840,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.bookingReqCancelledClient(receiver.name, mailCodes[notif.subtype].message, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKING_REQ_CANCELLED_DRIVER':
                         case 'CR_BOOKING_REQ_CANCELLED_DRIVER':
@@ -808,6 +854,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.bookingReqCancelledDriver(receiver.name, send.name, typeBook, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'TOUR_OFFER_USER':
                             url = config.URL + receiver.domain + "/admin/messages/notification/" + notif._id;
@@ -819,6 +867,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.offerClient(receiver.name, urlLogo, send.name, notif.content[0].body, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'TOUR_OFFER_REJECT_DRIVER':
                             url = config.URL + receiver.domain + "/admin/messages/notification/" + notif._id;
@@ -829,6 +879,8 @@ function notificationMail(notif, receiver) {
                                 asunto: sub,
                                 html: mailContent.offerRejectClient(receiver.name, send.name, notif.tour.departure, date, notif.tour.track.origin + " - " + notif.tour.track.arrival, url)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         default:
                             mailService.enviarMail({
@@ -836,9 +888,10 @@ function notificationMail(notif, receiver) {
                                 asunto: mailCodes[notif.subtype].subject,
                                 html: mailContent.newNotificationEmail(receiver.name, mailCodes[notif.subtype].message, process.env.URL_MINIMAL)
                             });
+
+                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, process.env.URL_MINIMAL);
                             break;
                     }
-                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                 } catch (error) {
                     console.log('Error reading template' + error.toString());
                 }
