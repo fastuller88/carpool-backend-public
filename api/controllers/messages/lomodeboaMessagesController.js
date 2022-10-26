@@ -648,10 +648,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.bookingConfirmation(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKING_ACCEPT_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -663,10 +664,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.bookingConfirmation(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKING_ACCEPT_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -678,10 +680,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.bookingConfirmationDriver(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'BOOKED_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -693,10 +696,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.bookedDriver(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKED_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -708,10 +712,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.crBookingConfirmation(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_ACCEPT_CLIENT':
                             getBookedNotificationData(notif, send, receiver).then(
@@ -723,10 +728,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.crBookingConfirmation(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKING_ACCEPT_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -738,10 +744,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.crBookingConfirmationDriver(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'CR_BOOKED_DRIVER':
                             getDriverBookedNotificationData(notif, send, receiver).then(
@@ -753,10 +760,11 @@ function notificationMail(notif, receiver) {
                                         asunto: sub,
                                         html: mailContent.crBookedDriver(bookingResult, url)
                                     });
+
+                                    lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                                 }
                             );
 
-                            lomodeboaSubscribeController.pushNotificationFromMessages(notif._id, url);
                             break;
                         case 'TOUR_CANCELLED_USER':
                             url = config.URL + "search/options";
