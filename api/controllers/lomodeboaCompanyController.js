@@ -55,7 +55,7 @@ exports.phoneManualValidationRequest = function (req, res){
     } else {
       if (comp != null){
         console.log('Sending email to admin for validation request');
-        let token = services.createTokenEmailValidation({email: comp.email.email, company: data.company});
+        let token = services.createTokenPhoneManualValidation({email: comp.email.email, company: data.company});
         let urlReq = config.URL_VAL_MANUAL_PHONE;
         let phone = comp.phone.number.toString();
         phone = comp.phone.dialcode + phone.replace(/ /g, "").substring(1);

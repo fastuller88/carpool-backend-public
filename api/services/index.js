@@ -42,6 +42,15 @@ function createTokenDocumentsValidation (pay) {
 	return jwt.encode(payload, config.SECRET_TOKEN)
 }
 
+function createTokenPhoneManualValidation (pay) {
+	const payload = {
+		sub: pay,
+		iat: moment().unix(),
+		exp: moment().add(7, 'days').unix(),
+	}
+	return jwt.encode(payload, config.SECRET_TOKEN)
+}
+
 function verificarTokenReset (token) {
   var respuesta = false;
   try{
@@ -99,6 +108,7 @@ exports.createToken = createToken;
 exports.createTokenReset = createTokenReset;
 exports.verificarTokenReset = verificarTokenReset;
 exports.createTokenEmailValidation = createTokenEmailValidation;
+exports.createTokenPhoneManualValidation = createTokenPhoneManualValidation;
 exports.createTokenDocumentsValidation = createTokenDocumentsValidation;
 exports.verificarTokenEmail = verificarTokenEmail;
 exports.verificarTokenDocuments= verificarTokenDocuments;
