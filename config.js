@@ -14,6 +14,7 @@ module.exports = {
     URL: process.env.URL ,
     URL_ENDPOINT: process.env.URL_ENDPOINT, 
     URL_VAL_EMAIL: process.env.URL_VAL_EMAIL, 
+    URL_VAL_MANUAL_PHONE: process.env.URL_VAL_MANUAL_PHONE, 
     URL_VAL_LICENSE: process.env.URL_VAL_LICENSE,
     URL_VAL_IDENTIFICATION: process.env.URL_VAL_IDENTIFICATION,
     URL_IMAGES: process.env.URL_IMAGES,

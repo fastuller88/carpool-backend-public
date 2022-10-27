@@ -21,8 +21,14 @@ module.exports = function(app) {
   app.route('/lomodeboa/emailvalidationrequest')
     .post(middleware.ensureAuthenticated(roles.admin), lomodeboaCompanieListControllers.emailValidationRequest)
 
+  app.route('/lomodeboa/phonemanualvalidatiorequest')
+    .post(middleware.ensureAuthenticated(roles.admin), lomodeboaCompanieListControllers.phoneManualValidationRequest)
+
   app.route('/lomodeboa/emailvalidation')
     .get(lomodeboaCompanieListControllers.emailValidation)
+
+  app.route('/lomodeboa/phonemanualvalidation')
+    .get(lomodeboaCompanieListControllers.phoneManualValidation)
 
   app.route('/lomodeboa/licensevalidationrequest')
     .post(middleware.ensureAuthenticated(roles.admin), lomodeboaCompanieListControllers.licenseValidationRequest)

@@ -173,6 +173,25 @@
         "message": "La validación de correo electrónico no se pudo realizar con éxito. Esto se puede deber a que el link de validación esta caducado ó la validación ya fue realizada. Para intentarlo nuevamente ingresa a tu perfil de usuario",
         "function": "fillContetnEmail"
     },
+
+    "PHONE_MANUAL_VAL_REQUEST": {
+        "code": "400",
+        "subject": "Validación de teléfono",
+        "message": "Para validar tu teléfono da click en el siguiente enlace: ",
+        "function": "fillContetManualPhone"
+    },
+    "PHONE_MANUAL_VAL_SUCCESS": {
+        "code": "401",
+        "subject": "Validación de teléfono exitosa ",
+        "message": "¡Genial! La validación de tu teléfono se realizó con exito. ",
+        "function": "fillContetManualPhone"
+    },
+    "PHONE_MANUAL_VAL_FAIL": {
+        "code": "402",
+        "subject": "Validación de teléfono fallida ",
+        "message": "La validación de teléfono no se pudo realizar con éxito. Esto se puede deber a que el link de validación esta caducado ó la validación ya fue realizada. Para intentarlo nuevamente ingresa a tu perfil de usuario",
+        "function": "fillContetManualPhone"
+    },
     "LICENSE_VAL_REQUEST": {
         "code": "403",
         "subject": "Validación de documentos conducción ",

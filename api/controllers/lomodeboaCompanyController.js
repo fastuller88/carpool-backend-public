@@ -45,6 +45,58 @@ exports.emailValidationRequest = function (req, res){
   });
 }
 
+exports.phoneManualValidationRequest = function (req, res){
+  console.log("Phone manual evaluation request");
+  var data = req.body;
+  Company.findOneAndUpdate({ _id: data.company }, { $set: {"phone.valid" : documentStatus.PENDING} }, { new: true }, (err, comp) => {
+    if (err) {
+      console.log('Error validating phone manual request: ' + err.toString());
+      res.send(err);
+    } else {
+      if (comp != null){
+        console.log('Sending email to admin for validation request');
+        let token = services.createTokenEmailValidation({email: comp.email.email, company: data.company});
+        let urlReq = config.URL_VAL_MANUAL_PHONE;
+        let phone = comp.phone.number.toString();
+        phone = comp.phone.dialcode + phone.replace(/ /g, "").substring(1);
+        urlReq += "?token=" + token;
+        let text = `Bienvenido%20a%20Kombicar,%20para%20validar%20tu%20%20teléfono%20click%20en%20el%20enlace%20${urlReq}`;
+        const whatsappDeepLink = `https://api.whatsapp.com/send?phone=${phone}&text=${text}`
+        var cuerpoMail = ({destinatario: config.VALIDATION_EMAIL, asunto: mailCodes['PHONE_MANUAL_VAL_REQUEST'].subject + phone, html: mailContent.phoneManualValReq(whatsappDeepLink)});
+        mailService.enviarMail(cuerpoMail);
+        console.log(answerCodes.OK.message);
+        res.status(200).send({ code: answerCodes.OK.code, message: answerCodes.OK.message });
+      }else{
+        console.log(answerCodes.COMPANY_NOT_FOUND.message);
+        res.status(500).send({ code: answerCodes.COMPANY_NOT_FOUND.code, message: answerCodes.COMPANY_NOT_FOUND.message });
+      }
+    }
+  });
+}
+
+exports.phoneManualValidation = function(req, res){
+  console.log("Validating phone");
+  var valRes = services.verificarTokenEmail(req.query.token);
+  if (valRes.respuesta){
+    var data = valRes.sub;
+    Company.findOneAndUpdate({ _id: data.company }, {$set :{"phone.valid" : documentStatus.VALID}}, {new: true}, (err, comp) => {
+      if (err) {
+        console.log('Error updating company: ' + err.toString());
+        res.send(err);
+      } else {
+            console.log(answerCodes.PHONE_MANUAL_VAL_SUCCESS.subject);
+            var urlCertifications = config.URL + comp.domain + "/admin/settings/certifications"
+            res.setHeader('Content-Type', 'text/html');
+            res.send(mailContent.validationResult(mailCodes["PHONE_MANUAL_VAL_SUCCESS"].message, urlCertifications, config.APP_NAME));
+          }
+    });
+  }else{
+    console.log(answerCodes.PHONE_MANUAL_VAL_FAIL.message);
+    res.setHeader('Content-Type', 'text/html');
+    res.send(mailContent.validationResult(mailCodes["PHONE_MANUAL_VAL_FAIL"].message, config.URL, config.APP_NAME));
+  }
+}
+
 exports.emailValidation = function(req, res){
   console.log("Validating email");
   var valRes = services.verificarTokenEmail(req.query.token);
