@@ -154,6 +154,8 @@ function sendMessageFCM(tokens, payload) {
   console.log("Sending messages FCM", tokens, payload);
   const { title, body, url } = payload;
 
+  if(!tokens || tokens.length === 0) return;
+
   const message = {
     notification: {
       body,
