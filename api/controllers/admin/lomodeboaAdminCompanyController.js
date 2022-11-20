@@ -5,6 +5,7 @@ var _ = require("underscore");
 let pathImageLogo = process.env.PATH_IMAGE_LOGO;
 let CompanyModel = mongoose.model("Companies_");
 
+
 exports.updatePrice = function(req, res) {
     const data = req.body;
     const companyId = data.companyId;
