@@ -157,7 +157,6 @@
   },
   "EMAIL_VAL_REQUEST": {
     "code": "400",
-    //"subject": "Validación de correo electrónico ",
     "subject": "Tienes una tuerca suelta",
     "message": "Y la manera de ajustarla es confirmando tu email. Es fácil. Haz clic en el botón de abajo y habrás completado esta certificación.",
     "function": "fillContetnEmail"
