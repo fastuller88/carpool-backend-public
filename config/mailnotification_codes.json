@@ -1,315 +1,316 @@
 {
-    "OK": {
-        "code": "0",
-        "message": "Transacción Correcta"
-    },
-    "BOOKED_DRIVER": {
-        "code": "100",
-        "subject": "Nuevo pasajero ",
-        "message": "Han resevado tu viaje ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKED_CLIENT": {
-        "code": "101",
-        "subject": "¡Felicitaciones! Confirmación de tu viaje ",
-        "message": "Confirmación de tu viaje ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_REQ_DRIVER": {
-        "code": "102",
-        "subject": "Has recibido una nueva solicitud de reserva ",
-        "message": "Tienes una nueva solicitud para tu viaje ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_REQ_CLIENT": {
-        "code": "103",
-        "subject": "Hemos enviado tu solicitud de reserva al conductor ",
-        "message": "Hemos enviado tu solicitud de reserva al conductor ",
-        "function": "fillContetnEmail"
-    },
+  "OK": {
+    "code": "0",
+    "message": "Transacción Correcta"
+  },
+  "BOOKED_DRIVER": {
+    "code": "100",
+    "subject": "Nuevo pasajero ",
+    "message": "Han resevado tu viaje ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKED_CLIENT": {
+    "code": "101",
+    "subject": "¡Felicitaciones! Confirmación de tu viaje ",
+    "message": "Confirmación de tu viaje ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_REQ_DRIVER": {
+    "code": "102",
+    "subject": "Has recibido una nueva solicitud de reserva ",
+    "message": "Tienes una nueva solicitud para tu viaje ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_REQ_CLIENT": {
+    "code": "103",
+    "subject": "Hemos enviado tu solicitud de reserva al conductor ",
+    "message": "Hemos enviado tu solicitud de reserva al conductor ",
+    "function": "fillContetnEmail"
+  },
 
-    "BOOKING_REJECT_CLIENT": {
-        "code": "104",
-        "subject": "Tu solicitud de viaje fue denegada ",
-        "message": "Lo sentimos mucho 😞 El conductor ha denegado tu solicitud. Los conductores con aceptación manual tienen el derecho de aceptar o rechazar las solicitudes. Si gustas puedes buscar un nuevo viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_REJECT_DRIVER": {
-        "code": "105",
-        "subject": "Has denegado la solicitud ",
-        "message": "Solicitud recibida  denegada ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_ACCEPT_DRIVER": {
-        "code": "106",
-        "subject": "Confirmación de solicitud aceptada ",
-        "message": "Confirmación de solicitud aceptada ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_ACCEPT_CLIENT": {
-        "code": "107",
-        "subject": "¡Felicitaciones! tu solicitud ha sido aceptada ",
-        "message": "El conductor ha aceptado tu solicitud ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKED_DRIVER": {
-        "code": "150",
-        "subject": "Nueva encomienda ",
-        "message": "Han resevado una encomienda para tu viaje ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKED_CLIENT": {
-        "code": "151",
-        "subject": "¡Felicitaciones! Confirmación de tu encomienda ",
-        "message": "Confirmación de tu encomienda ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_REQ_DRIVER": {
-        "code": "152",
-        "subject": "Has recibido una solicitud de encomienda ",
-        "message": "Tienes una nueva solicitud de encomienda para tu viaje ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_REQ_CLIENT": {
-        "code": "153",
-        "subject": "Hemos enviado tu solicitud de encomienda al conductor ",
-        "message": "Hemos enviado tu solicitud de encomienda al conductor ",
-        "function": "fillContetnEmail"
-    },
+  "BOOKING_REJECT_CLIENT": {
+    "code": "104",
+    "subject": "Tu solicitud de viaje fue denegada ",
+    "message": "Lo sentimos mucho 😞 El conductor ha denegado tu solicitud. Los conductores con aceptación manual tienen el derecho de aceptar o rechazar las solicitudes. Si gustas puedes buscar un nuevo viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_REJECT_DRIVER": {
+    "code": "105",
+    "subject": "Has denegado la solicitud ",
+    "message": "Solicitud recibida  denegada ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_ACCEPT_DRIVER": {
+    "code": "106",
+    "subject": "Confirmación de solicitud aceptada ",
+    "message": "Confirmación de solicitud aceptada ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_ACCEPT_CLIENT": {
+    "code": "107",
+    "subject": "¡Felicitaciones! tu solicitud ha sido aceptada ",
+    "message": "El conductor ha aceptado tu solicitud ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKED_DRIVER": {
+    "code": "150",
+    "subject": "Nueva encomienda ",
+    "message": "Han resevado una encomienda para tu viaje ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKED_CLIENT": {
+    "code": "151",
+    "subject": "¡Felicitaciones! Confirmación de tu encomienda ",
+    "message": "Confirmación de tu encomienda ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_REQ_DRIVER": {
+    "code": "152",
+    "subject": "Has recibido una solicitud de encomienda ",
+    "message": "Tienes una nueva solicitud de encomienda para tu viaje ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_REQ_CLIENT": {
+    "code": "153",
+    "subject": "Hemos enviado tu solicitud de encomienda al conductor ",
+    "message": "Hemos enviado tu solicitud de encomienda al conductor ",
+    "function": "fillContetnEmail"
+  },
 
-    "CR_BOOKING_REJECT_CLIENT": {
-        "code": "154",
-        "subject": "Tu solicitud de encomienda fue denegada ",
-        "message": "Lo sentimos mucho 😞 El conductor ha denegado tu solicitud de encomienda. Los conductores con aceptación manual tienen el derecho de aceptar o rechazar las solicitudes. Si gustas puedes buscar un nuevo viaje para enviar tu encomienda. ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_REJECT_DRIVER": {
-        "code": "155",
-        "subject": "Has denegado la solicitud de encomienda ",
-        "message": "Solicitud de encomienda recibida denegada ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_ACCEPT_DRIVER": {
-        "code": "156",
-        "subject": "Confirmación de solicitud de encomienda aceptada ",
-        "message": "Confirmación de solicitud de encomienda aceptada ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_ACCEPT_CLIENT": {
-        "code": "157",
-        "subject": "¡Felicitaciones! tu solicitud ha sido aceptada ",
-        "message": "El conductor ha aceptado tu solicitud ",
-        "function": "fillContetnEmail"
-    },
-    "AUT_BOOKING_REJECT_CLIENT": {
-        "code": "171",
-        "subject": "Tu solicitud de viaje fué denegada de manera automática ",
-        "message": "Lo sentimos mucho 😞 El conductor no respondió a tu solicitud de viaje. Los conductores con viajes de aceptación manual tienen un tiempo límite para aceptar o denegar la solicitud. En caso de no obtener respuesta, tu solicitud es denegada automáticamente. Si gustas puedes buscar un nuevo viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "AUT_BOOKING_REJECT_DRIVER": {
-        "code": "172",
-        "subject": "Solicitud de viaje recibida denegada de manera automática ",
-        "message": "Se ha denegado automáticamente la solicitud de Viajero. Te recordamos que dispones de un tiempo máximo aceptar o denegar las solicitudes de viaje o encomiendas. ",
-        "function": "fillContetnEmail"
-    },
-    "AUT_CR_BOOKING_REJECT_CLIENT": {
-        "code": "173",
-        "subject": "Tu solicitud de encomienda fué denegada de manera automática ",
-        "message": "Lo sentimos mucho 😞 El conductor no respondió a tu solicitud de encomienda. Los conductores con viajes de aceptación manual tienen un tiempo límite para aceptar o denegar la solicitud. En caso de no obtener respuesta, tu solicitud es denegada automáticamente. Si gustas puedes buscar un nuevo viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "AUT_CR_BOOKING_REJECT_DRIVER": {
-        "code": "174",
-        "subject": "Solicitud de encomienda recibida denegada de manera automática ",
-        "message": "Se ha denegado automáticamente la solicitud de Viajero. Te recordamos que dispones de un tiempo máximo aceptar o denegar las solicitudes de viaje o encomiendas. ",
-        "function": "fillContetnEmail"
-    },
-    "CHAT_MESSAGE": {
-        "code": "201",
-        "subject": "Tienes un nuevo mensaje recibido ",
-        "message": "Has recibido un nuevo mensaje ",
-        "function": "fillContetnEmail"
-    },
-    "EVAL_REQ_DRIVER": {
-        "code": "301",
-        "subject": "Deja una opinion ",
-        "message": "Cuéntanos como fue tu viaje con ",
-        "function": "fillContetnEmail"
-    },
-    "EVAL_REQ_CLIENT": {
-        "code": "302",
-        "subject": "Deja una opinion ",
-        "message": "Cuéntanos como fue tu viaje con el conductor ",
-        "function": "fillContetnEmail"
-    },
-    "EVAL_REQ_CLIENT_CANCELLED": {
-        "code": "303",
-        "subject": "Sabemos que tu viaje fue cancelado ",
-        "message": "Tu viaje fué cancelado. Esperamos que no haya sido un incoveniente para ti. Si deseas puedes dejar un comentario a este conductor. ",
-        "function": "fillContetnEmail"
-    },
-    "EVAL_RESULT": {
-        "code": "303",
-        "subject": "Has recibido una nueva opinion ",
-        "message": "Has recibido una opinion de tu viaje ",
-        "function": "fillContetnEmail"
-    },
-    "EMAIL_VAL_REQUEST": {
-        "code": "400",
-        "subject": "Validación de correo electrónico ",
-        "message": "Para validar tu correo electrónico da click en el siguiente enlace: ",
-        "function": "fillContetnEmail"
-    },
-    "EMAIL_VAL_SUCCESS": {
-        "code": "401",
-        "subject": "Validación de correo electrónico exitosa ",
-        "message": "¡Genial! La validación de correo electrónico se realizó con exito. ",
-        "function": "fillContetnEmail"
-    },
-    "EMAIL_VAL_FAIL": {
-        "code": "402",
-        "subject": "Validación de correo electrónico fallida ",
-        "message": "La validación de correo electrónico no se pudo realizar con éxito. Esto se puede deber a que el link de validación esta caducado ó la validación ya fue realizada. Para intentarlo nuevamente ingresa a tu perfil de usuario",
-        "function": "fillContetnEmail"
-    },
+  "CR_BOOKING_REJECT_CLIENT": {
+    "code": "154",
+    "subject": "Tu solicitud de encomienda fue denegada ",
+    "message": "Lo sentimos mucho 😞 El conductor ha denegado tu solicitud de encomienda. Los conductores con aceptación manual tienen el derecho de aceptar o rechazar las solicitudes. Si gustas puedes buscar un nuevo viaje para enviar tu encomienda. ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_REJECT_DRIVER": {
+    "code": "155",
+    "subject": "Has denegado la solicitud de encomienda ",
+    "message": "Solicitud de encomienda recibida denegada ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_ACCEPT_DRIVER": {
+    "code": "156",
+    "subject": "Confirmación de solicitud de encomienda aceptada ",
+    "message": "Confirmación de solicitud de encomienda aceptada ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_ACCEPT_CLIENT": {
+    "code": "157",
+    "subject": "¡Felicitaciones! tu solicitud ha sido aceptada ",
+    "message": "El conductor ha aceptado tu solicitud ",
+    "function": "fillContetnEmail"
+  },
+  "AUT_BOOKING_REJECT_CLIENT": {
+    "code": "171",
+    "subject": "Tu solicitud de viaje fué denegada de manera automática ",
+    "message": "Lo sentimos mucho 😞 El conductor no respondió a tu solicitud de viaje. Los conductores con viajes de aceptación manual tienen un tiempo límite para aceptar o denegar la solicitud. En caso de no obtener respuesta, tu solicitud es denegada automáticamente. Si gustas puedes buscar un nuevo viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "AUT_BOOKING_REJECT_DRIVER": {
+    "code": "172",
+    "subject": "Solicitud de viaje recibida denegada de manera automática ",
+    "message": "Se ha denegado automáticamente la solicitud de Viajero. Te recordamos que dispones de un tiempo máximo aceptar o denegar las solicitudes de viaje o encomiendas. ",
+    "function": "fillContetnEmail"
+  },
+  "AUT_CR_BOOKING_REJECT_CLIENT": {
+    "code": "173",
+    "subject": "Tu solicitud de encomienda fué denegada de manera automática ",
+    "message": "Lo sentimos mucho 😞 El conductor no respondió a tu solicitud de encomienda. Los conductores con viajes de aceptación manual tienen un tiempo límite para aceptar o denegar la solicitud. En caso de no obtener respuesta, tu solicitud es denegada automáticamente. Si gustas puedes buscar un nuevo viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "AUT_CR_BOOKING_REJECT_DRIVER": {
+    "code": "174",
+    "subject": "Solicitud de encomienda recibida denegada de manera automática ",
+    "message": "Se ha denegado automáticamente la solicitud de Viajero. Te recordamos que dispones de un tiempo máximo aceptar o denegar las solicitudes de viaje o encomiendas. ",
+    "function": "fillContetnEmail"
+  },
+  "CHAT_MESSAGE": {
+    "code": "201",
+    "subject": "Tienes un nuevo mensaje recibido ",
+    "message": "Has recibido un nuevo mensaje ",
+    "function": "fillContetnEmail"
+  },
+  "EVAL_REQ_DRIVER": {
+    "code": "301",
+    "subject": "Deja una opinion ",
+    "message": "Cuéntanos como fue tu viaje con ",
+    "function": "fillContetnEmail"
+  },
+  "EVAL_REQ_CLIENT": {
+    "code": "302",
+    "subject": "Deja una opinion ",
+    "message": "Cuéntanos como fue tu viaje con el conductor ",
+    "function": "fillContetnEmail"
+  },
+  "EVAL_REQ_CLIENT_CANCELLED": {
+    "code": "303",
+    "subject": "Sabemos que tu viaje fue cancelado ",
+    "message": "Tu viaje fué cancelado. Esperamos que no haya sido un incoveniente para ti. Si deseas puedes dejar un comentario a este conductor. ",
+    "function": "fillContetnEmail"
+  },
+  "EVAL_RESULT": {
+    "code": "303",
+    "subject": "Has recibido una nueva opinion ",
+    "message": "Has recibido una opinion de tu viaje ",
+    "function": "fillContetnEmail"
+  },
+  "EMAIL_VAL_REQUEST": {
+    "code": "400",
+    //"subject": "Validación de correo electrónico ",
+    "subject": "Tienes una tuerca suelta",
+    "message": "Y la manera de ajustarla es confirmando tu email. Es fácil. Haz clic en el botón de abajo y habrás completado esta certificación.",
+    "function": "fillContetnEmail"
+  },
+  "EMAIL_VAL_SUCCESS": {
+    "code": "401",
+    "subject": "Validación de correo electrónico exitosa ",
+    "message": "¡Genial! La validación de correo electrónico se realizó con exito. ",
+    "function": "fillContetnEmail"
+  },
+  "EMAIL_VAL_FAIL": {
+    "code": "402",
+    "subject": "Validación de correo electrónico fallida ",
+    "message": "La validación de correo electrónico no se pudo realizar con éxito. Esto se puede deber a que el link de validación esta caducado ó la validación ya fue realizada. Para intentarlo nuevamente ingresa a tu perfil de usuario",
+    "function": "fillContetnEmail"
+  },
 
-    "PHONE_MANUAL_VAL_REQUEST": {
-        "code": "400",
-        "subject": "Validación de teléfono",
-        "message": "Para validar tu teléfono da click en el siguiente enlace: ",
-        "function": "fillContetManualPhone"
-    },
-    "PHONE_MANUAL_VAL_SUCCESS": {
-        "code": "401",
-        "subject": "Validación de teléfono exitosa ",
-        "message": "¡Genial! La validación de tu teléfono se realizó con exito. ",
-        "function": "fillContetManualPhone"
-    },
-    "PHONE_MANUAL_VAL_FAIL": {
-        "code": "402",
-        "subject": "Validación de teléfono fallida ",
-        "message": "La validación de teléfono no se pudo realizar con éxito. Esto se puede deber a que el link de validación esta caducado ó la validación ya fue realizada. Para intentarlo nuevamente ingresa a tu perfil de usuario",
-        "function": "fillContetManualPhone"
-    },
-    "LICENSE_VAL_REQUEST": {
-        "code": "403",
-        "subject": "Validación de documentos conducción ",
-        "message": "Validar o rechazar documentos de conducción ",
-        "function": "fillContetnEmail"
-    },
-    "LICENSE_VAL_SUCCESS": {
-        "code": "404",
-        "subject": "Validación de licencia de conducción exitosa ",
-        "message": "¡Genial! La validación de licencia de conducción se realizó con exito. ",
-        "function": "fillContetnEmail"
-    },
-    "LICENSE_VAL_REJECT": {
-        "code": "405",
-        "subject": "Licencia de conducción denegada ",
-        "message": "Se ha denegado el documento de licencia de conducción. Los documentos deben ser enviados nuevamente para validación.",
-        "function": "fillContetnEmail"
-    },
-    "LICENSE_VAL_FAIL": {
-        "code": "406",
-        "subject": "Validación de licencia de conducción fallida ",
-        "message": "La validación de licencia de conducción no se pudo realizar con éxito. El enlance podría estar caducado.",
-        "function": "fillContetnEmail"
-    },
-    "ID_VAL_REQUEST": {
-        "code": "407",
-        "subject": "Validación de documento de identidad ",
-        "message": "Validar o rechazar documentos de identidad ",
-        "function": "fillContetnEmail"
-    },
-    "ID_VAL_SUCCESS": {
-        "code": "408",
-        "subject": "Validación de documento de identidad exitosa ",
-        "message": "¡Genial! La validación del documento de identidad se realizó con exito. ",
-        "function": "fillContetnEmail"
-    },
-    "ID_VAL_REJECT": {
-        "code": "409",
-        "subject": "Documento de identidad fue denegado ",
-        "message": "El documento de identidad fue denegado. Los documentos deben ser enviados nuevamente para validación.",
-        "function": "fillContetnEmail"
-    },
-    "ID_VAL_FAIL": {
-        "code": "410",
-        "subject": "Validación de documento de identidad fallida ",
-        "message": "La validación de documento de identidad no se pudo realizar con éxito. El enlace podría estar caducado.",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_CANCELLED_DRIVER": {
-        "code": "601",
-        "subject": "Has cancelado tu viaje ",
-        "message": "Has cancelado tu viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_CANCELLED_USER": {
-        "code": "602",
-        "subject": "El viaje ha sido cancelado ",
-        "message": "Lo sentimos mucho 😞 El conductor canceló el viaje. Sabemos que una cancelación puede causar inconvenientes. De acuerdo a nuestas políticas el conductor recibirá un llamado de atención para evitar que se repita. Si gustas puedes volver a buscar un nuevo viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_OFFER_USER": {
-        "code": "603",
-        "subject": "Has recibido una nueva invitación de viaje ",
-        "message": "Te invito a reservar mi viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_OFFER_DRIVER": {
-        "code": "604",
-        "subject": "Hemos enviado tu invitación de viaje ",
-        "message": "Tú invitación de viaje ha sido enviada. Te notificaremos cuando el viajero responda a tu invitación. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_OFFER_ACCEPT_USER": {
-        "code": "605",
-        "subject": "Has aceptado la invitación de viaje ",
-        "message": "Has aceptado la invitación de viaje. Ahora puedes contactar con el conductor y acordar los detalles de tu viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_OFFER_ACCEPT_DRIVER": {
-        "code": "606",
-        "subject": "¡Felicitaciones! El viajero aceptó tu invitación de viaje ",
-        "message": "El viajero ha aceptado tu invitación de viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_OFFER_REJECT_USER": {
-        "code": "607",
-        "subject": "Has denegado la invitación de viaje ",
-        "message": "Has denegado la invitación de viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "TOUR_OFFER_REJECT_DRIVER": {
-        "code": "608",
-        "subject": "Tu invitación de viaje fue denegada ",
-        "message": "Lo sentimos mucho 😞 El viajero denegó tu invitación de viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_REQ_CANCELLED_DRIVER": {
-        "code": "701",
-        "subject": "La reserva de viaje ha sido cancelada ",
-        "message": "Lo sentimos mucho 😞 El usuario canceló su reserva de viaje. ",
-        "function": "fillContetnEmail"
-    },
-    "BOOKING_REQ_CANCELLED_USER": {
-        "code": "702",
-        "subject": "Has cancelado tu reserva de viaje ",
-        "message": "Tu reserva de viaje ha sido cancelada. ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_REQ_CANCELLED_DRIVER": {
-        "code": "703",
-        "subject": "La reserva de encomienda ha sido cancelada ",
-        "message": "Lo sentimos mucho 😞 El usuario canceló su reserva de encomienda. ",
-        "function": "fillContetnEmail"
-    },
-    "CR_BOOKING_REQ_CANCELLED_USER": {
-        "code": "704",
-        "subject": "Has cancelado tu reserva de encomienda ",
-        "message": "Tu reserva de encomienda ha sido cancelada. ",
-        "function": "fillContetnEmail"
-    }
+  "PHONE_MANUAL_VAL_REQUEST": {
+    "code": "400",
+    "subject": "Validación de teléfono",
+    "message": "Para validar tu teléfono da click en el siguiente enlace: ",
+    "function": "fillContetManualPhone"
+  },
+  "PHONE_MANUAL_VAL_SUCCESS": {
+    "code": "401",
+    "subject": "Validación de teléfono exitosa ",
+    "message": "¡Genial! La validación de tu teléfono se realizó con exito. ",
+    "function": "fillContetManualPhone"
+  },
+  "PHONE_MANUAL_VAL_FAIL": {
+    "code": "402",
+    "subject": "Validación de teléfono fallida ",
+    "message": "La validación de teléfono no se pudo realizar con éxito. Esto se puede deber a que el link de validación esta caducado ó la validación ya fue realizada. Para intentarlo nuevamente ingresa a tu perfil de usuario",
+    "function": "fillContetManualPhone"
+  },
+  "LICENSE_VAL_REQUEST": {
+    "code": "403",
+    "subject": "Validación de documentos conducción ",
+    "message": "Validar o rechazar documentos de conducción ",
+    "function": "fillContetnEmail"
+  },
+  "LICENSE_VAL_SUCCESS": {
+    "code": "404",
+    "subject": "Validación de licencia de conducción exitosa ",
+    "message": "¡Genial! La validación de licencia de conducción se realizó con exito. ",
+    "function": "fillContetnEmail"
+  },
+  "LICENSE_VAL_REJECT": {
+    "code": "405",
+    "subject": "Licencia de conducción denegada ",
+    "message": "Se ha denegado el documento de licencia de conducción. Los documentos deben ser enviados nuevamente para validación.",
+    "function": "fillContetnEmail"
+  },
+  "LICENSE_VAL_FAIL": {
+    "code": "406",
+    "subject": "Validación de licencia de conducción fallida ",
+    "message": "La validación de licencia de conducción no se pudo realizar con éxito. El enlance podría estar caducado.",
+    "function": "fillContetnEmail"
+  },
+  "ID_VAL_REQUEST": {
+    "code": "407",
+    "subject": "Validación de documento de identidad ",
+    "message": "Validar o rechazar documentos de identidad ",
+    "function": "fillContetnEmail"
+  },
+  "ID_VAL_SUCCESS": {
+    "code": "408",
+    "subject": "Validación de documento de identidad exitosa ",
+    "message": "¡Genial! La validación del documento de identidad se realizó con exito. ",
+    "function": "fillContetnEmail"
+  },
+  "ID_VAL_REJECT": {
+    "code": "409",
+    "subject": "Documento de identidad fue denegado ",
+    "message": "El documento de identidad fue denegado. Los documentos deben ser enviados nuevamente para validación.",
+    "function": "fillContetnEmail"
+  },
+  "ID_VAL_FAIL": {
+    "code": "410",
+    "subject": "Validación de documento de identidad fallida ",
+    "message": "La validación de documento de identidad no se pudo realizar con éxito. El enlace podría estar caducado.",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_CANCELLED_DRIVER": {
+    "code": "601",
+    "subject": "Has cancelado tu viaje ",
+    "message": "Has cancelado tu viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_CANCELLED_USER": {
+    "code": "602",
+    "subject": "El viaje ha sido cancelado ",
+    "message": "Lo sentimos mucho 😞 El conductor canceló el viaje. Sabemos que una cancelación puede causar inconvenientes. De acuerdo a nuestas políticas el conductor recibirá un llamado de atención para evitar que se repita. Si gustas puedes volver a buscar un nuevo viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_OFFER_USER": {
+    "code": "603",
+    "subject": "Has recibido una nueva invitación de viaje ",
+    "message": "Te invito a reservar mi viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_OFFER_DRIVER": {
+    "code": "604",
+    "subject": "Hemos enviado tu invitación de viaje ",
+    "message": "Tú invitación de viaje ha sido enviada. Te notificaremos cuando el viajero responda a tu invitación. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_OFFER_ACCEPT_USER": {
+    "code": "605",
+    "subject": "Has aceptado la invitación de viaje ",
+    "message": "Has aceptado la invitación de viaje. Ahora puedes contactar con el conductor y acordar los detalles de tu viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_OFFER_ACCEPT_DRIVER": {
+    "code": "606",
+    "subject": "¡Felicitaciones! El viajero aceptó tu invitación de viaje ",
+    "message": "El viajero ha aceptado tu invitación de viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_OFFER_REJECT_USER": {
+    "code": "607",
+    "subject": "Has denegado la invitación de viaje ",
+    "message": "Has denegado la invitación de viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "TOUR_OFFER_REJECT_DRIVER": {
+    "code": "608",
+    "subject": "Tu invitación de viaje fue denegada ",
+    "message": "Lo sentimos mucho 😞 El viajero denegó tu invitación de viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_REQ_CANCELLED_DRIVER": {
+    "code": "701",
+    "subject": "La reserva de viaje ha sido cancelada ",
+    "message": "Lo sentimos mucho 😞 El usuario canceló su reserva de viaje. ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_REQ_CANCELLED_USER": {
+    "code": "702",
+    "subject": "Has cancelado tu reserva de viaje ",
+    "message": "Tu reserva de viaje ha sido cancelada. ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_REQ_CANCELLED_DRIVER": {
+    "code": "703",
+    "subject": "La reserva de encomienda ha sido cancelada ",
+    "message": "Lo sentimos mucho 😞 El usuario canceló su reserva de encomienda. ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_REQ_CANCELLED_USER": {
+    "code": "704",
+    "subject": "Has cancelado tu reserva de encomienda ",
+    "message": "Tu reserva de encomienda ha sido cancelada. ",
+    "function": "fillContetnEmail"
+  }
 }

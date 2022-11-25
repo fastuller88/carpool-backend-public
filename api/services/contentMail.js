@@ -400,15 +400,50 @@ function message_welcome() {
                                               <!--<![endif]-->
                                               <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 5px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                               <div style="color:#000000;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
-                                                  <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #000000;">
-                                                      <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="color: #054752; font-size: 14px; line-height: 16px;"><strong style="font-size: 26px; background-color: transparent;"><span style="line-height: 31px; font-size: 26px;">Bienvenido a ${config.APP_NAME}</span></strong></span></p>
-                                                  </div>
                                               </div>
                                               <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                   <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
-                                                      <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">${config.APP_NAME} es una comunidad para solicitar aventones y compartir espacios en nuestros veh&iacute;culos, en nuestro pr&oacute;ximo viaje. A todos, de seguro, nos hace falta un poco de compañ&iacute;a en la carretera y, a otros, ahorrarnos unas horas de viaje.</span></strong></p>
-                                                      <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Movilizarnos de manera alternativa, es posible, y nos ayuda a todos.</span></strong></p>
-                                                      <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><br><br><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">¡Feliz viaje!</span></strong></p>
+                                                      <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
+
+El primer paso ya lo has dado. <br /><br />
+Así que bienvenido a la comunidad de Kombicar. <br /><br />
+¡Aplausos para ti! <br /><br />
+¿O más viajes? <br /><br />
+¿O más experiencias? <br /><br />
+Por ahora da igual. <br /><br />
+Lo importante es dejar de ser un desconocido. ¿Verdad?<br /><br />
+Para eso debes completar la información de tu perfil y las certificaciones.<br /><br />
+Te dejamos el enlace.<br /><br />
+
+                                                      </span></strong></p>
+
+    <!-- ///////////////////////////////BOTON IMPRIMIR////////////////////////////////////////////                     -->
+                        <div style="background-color:transparent;">
+                            <div class="block-grid" style="Margin: 0 auto; min-width: 320px; max-width: 645px; overflow-wrap: break-word; word-wrap: break-word; word-break: break-word; background-color: transparent;;">
+                                <div style="border-collapse: collapse;display: table;width: 100%;background-color:transparent;">
+                                    <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:transparent;"><tr><td align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:645px"><tr class="layout-full-width" style="background-color:transparent"><![endif]-->
+                                    <!--[if (mso)|(IE)]><td align="center" width="645" style="background-color:transparent;width:645px; border-top: 0px solid transparent; border-left: 0px solid transparent; border-bottom: 0px solid transparent; border-right: 0px solid transparent;" valign="top"><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 0px; padding-left: 0px; padding-top:5px; padding-bottom:5px;"><![endif]-->
+                                    <div class="col num12" style="min-width: 320px; max-width: 645px; display: table-cell; vertical-align: top;;">
+                                        <div style="width:100% !important;">
+                                            <!--[if (!mso)&(!IE)]><!-->
+                                            <div style="border-top:0px solid transparent; border-left:0px solid transparent; border-bottom:0px solid transparent; border-right:0px solid transparent; padding-top:5px; padding-bottom:5px; padding-right: 0px; padding-left: 0px;">
+                                                <!--<![endif]-->
+                                                <div align="center" class="button-container" style="padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
+                                                    <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-spacing: 0; border-collapse: collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;"><tr><td style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px" align="center"><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://kombicar/nobody/admin/settings/profile" style="height:39pt; width:129.75pt; v-text-anchor:middle;" arcsize="14%" stroke="false" fillcolor="#00aff5"><w:anchorlock/><v:textbox inset="0,0,0,0"><center style="color:#ffffff; font-family:Tahoma, Verdana, sans-serif; font-size:16px"><![endif]--><a href="https://kombicar/nobody/admin/settings/profile" style="-webkit-text-size-adjust: none; text-decoration: none; display: inline-block; color: #ffffff; background-color: #00aff5; border-radius: 7px; -webkit-border-radius: 7px; -moz-border-radius: 7px; width: auto; width: auto; border-top: 1px solid #00aff5; border-right: 1px solid #00aff5; border-bottom: 1px solid #00aff5; border-left: 1px solid #00aff5; padding-top: 10px; padding-bottom: 10px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; text-align: center; mso-border-alt: none; word-break: keep-all;" target="_blank"><span style="padding-left:25px;padding-right:25px;font-size:16px;display:inline-block;">
+                                                            <span style="font-size: 16px; line-height: 32px;">¡Qué fácil, Caramba!</span>
+                                                        </span></a>
+                                                    <!--[if mso]></center></v:textbox></v:roundrect></td></tr></table><![endif]-->
+                                                </div>
+                                                <!--[if (!mso)&(!IE)]><!-->
+                                            </div>
+                                            <!--<![endif]-->
+                                        </div>
+                                    </div>
+                                    <!--[if (mso)|(IE)]></td></tr></table><![endif]-->
+                                    <!--[if (mso)|(IE)]></td></tr></table></td></tr></table><![endif]-->
+                                </div>
+                            </div>
+                        </div>
                                                       <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                   </div>
                                               </div>
@@ -2443,7 +2478,10 @@ function emailValReq(client, url) {
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 5px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
-                                                        <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar": </span></strong></p>
+                                                        <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
+                                                        Tienes una tuerca suelta.< br/><br />
+Y la manera de ajustarla es confirmando tu email. <br /> <br />Es fácil. <br /><br />Haz clic en el botón de abajo y habrás completado esta certificación.
+                                                        </span></strong></p>
                                                         <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
@@ -2511,7 +2549,7 @@ function emailValReq(client, url) {
                                                 <!--<![endif]-->
                                                 <div align="center" class="button-container" style="padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
                                                     <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-spacing: 0; border-collapse: collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;"><tr><td style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px" align="center"><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://kombicar/" style="height:39pt; width:129.75pt; v-text-anchor:middle;" arcsize="14%" stroke="false" fillcolor="#00aff5"><w:anchorlock/><v:textbox inset="0,0,0,0"><center style="color:#ffffff; font-family:Tahoma, Verdana, sans-serif; font-size:16px"><![endif]--><a href="${url}" style="-webkit-text-size-adjust: none; text-decoration: none; display: inline-block; color: #ffffff; background-color: #00aff5; border-radius: 7px; -webkit-border-radius: 7px; -moz-border-radius: 7px; width: auto; width: auto; border-top: 1px solid #00aff5; border-right: 1px solid #00aff5; border-bottom: 1px solid #00aff5; border-left: 1px solid #00aff5; padding-top: 10px; padding-bottom: 10px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; text-align: center; mso-border-alt: none; word-break: keep-all;" target="_blank"><span style="padding-left:25px;padding-right:25px;font-size:16px;display:inline-block;">
-                                                            <span style="font-size: 16px; line-height: 32px;">Validar</span>
+                                                            <span style="font-size: 16px; line-height: 32px;">Ajustar esta tuerca</span>
                                                         </span></a>
                                                     <!--[if mso]></center></v:textbox></v:roundrect></td></tr></table><![endif]-->
                                                 </div>
@@ -2573,7 +2611,7 @@ function emailValReq(client, url) {
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 10px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                                 <div style="color:#555555;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:200%;padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
                                                     <div style="font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; font-size: 12px; line-height: 24px; color: #555555;">
-                                                        <p style="font-size: 14px; line-height: 24px; margin: 0;"><span style="font-size: 12px; color: #054752;">* Puedes contactar al equipo de Kombicar a trav&eacute;s de nuestros canales oficiales.</span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span></p>
+                                                        <p style="font-size: 14px; line-height: 24px; margin: 0;"><span style="font-size: 12px; color: #054752;">PD: Mientras más certificaciones completes, serás más confiable para la comunidad de Kombicar.</span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span></p>
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -3072,7 +3110,10 @@ function validationResult(message, urlWeb, appName) {
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 5px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
-                                                        <!-- <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">Para completar la validaci&oacute;n de tu correo electr&oacute;nico presiona "Validar": </span></strong></p> -->
+                                                        <!-- <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
+
+Y la manera de ajustarla es confirmando tu email. <br /> <br />Es fácil. <br /><br />Haz clic en el botón de abajo y habrás completado esta certificación.
+                                                        </span></strong></p> -->
                                                         <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
@@ -3882,9 +3923,50 @@ function evalReqClient(name, fecha, tramo, driver, url) {
                                             <!--<![endif]-->
                                             <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 10px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                             <div style="color:#555555;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:200%;padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
+
                                                 <div style="font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; font-size: 12px; line-height: 24px; color: #555555;">
-                                                    <p style="font-size: 14px; line-height: 24px; margin: 0;"><span style="font-size: 12px; color: #054752;">* Puedes contactar al equipo de Kombicar a trav&eacute;s de nuestros canales oficiales.</span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span></p>
+                                                    <p style="font-size: 14px; line-height: 24px; margin: 0;"><span style="font-size: 12px; color: #054752;">
+
+PD: Si Kombicar te está siendo útil, te dejamos un enlace para que nos colabores. PA LAS COLAS. <br /> <br />
+La cantidad es irrelevante, tu acolite es lo que te hace chévere. <br /><br />
+
+                                                    </span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span></p>
                                                 </div>
+
+
+<!-- ///////////////////////////////BOTON IMPRIMIR////////////////////////////////////////////                     -->
+                    <div style="background-color:transparent;">
+                        <div class="block-grid" style="Margin: 0 auto; min-width: 320px; max-width: 645px; overflow-wrap: break-word; word-wrap: break-word; word-break: break-word; background-color: transparent;;">
+                            <div style="border-collapse: collapse;display: table;width: 100%;background-color:transparent;">
+                                <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:transparent;"><tr><td align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:645px"><tr class="layout-full-width" style="background-color:transparent"><![endif]-->
+                                <!--[if (mso)|(IE)]><td align="center" width="645" style="background-color:transparent;width:645px; border-top: 0px solid transparent; border-left: 0px solid transparent; border-bottom: 0px solid transparent; border-right: 0px solid transparent;" valign="top"><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 0px; padding-left: 0px; padding-top:5px; padding-bottom:5px;"><![endif]-->
+                                <div class="col num12" style="min-width: 320px; max-width: 645px; display: table-cell; vertical-align: top;;">
+                                    <div style="width:100% !important;">
+                                        <!--[if (!mso)&(!IE)]><!-->
+                                        <div style="border-top:0px solid transparent; border-left:0px solid transparent; border-bottom:0px solid transparent; border-right:0px solid transparent; padding-top:5px; padding-bottom:5px; padding-right: 0px; padding-left: 0px;">
+                                            <!--<![endif]-->
+                                            <div align="center" class="button-container" style="padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
+                                                <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-spacing: 0; border-collapse: collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;"><tr><td style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px" align="center"><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://kombicar/" style="height:39pt; width:129.75pt; v-text-anchor:middle;" arcsize="14%" stroke="false" fillcolor="#00aff5"><w:anchorlock/><v:textbox inset="0,0,0,0"><center style="color:#ffffff; font-family:Tahoma, Verdana, sans-serif; font-size:16px"><![endif]--><a href="https://kombicar.com/we/donate" style="-webkit-text-size-adjust: none; text-decoration: none; display: inline-block; color: #ffffff; background-color: #F5430C; border-radius: 7px; -webkit-border-radius: 7px; -moz-border-radius: 7px; width: auto; width: auto; border-top: 1px solid #00aff5; border-right: 1px solid #00aff5; border-bottom: 1px solid #00aff5; border-left: 1px solid #00aff5; padding-top: 10px; padding-bottom: 10px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; text-align: center; mso-border-alt: none; word-break: keep-all;" target="_blank"><span style="padding-left:25px;padding-right:25px;font-size:16px;display:inline-block;">
+                                                        <span style="font-size: 16px; line-height: 32px;">Pa las colas</span>
+                                                    </span></a>
+                                                <!--[if mso]></center></v:textbox></v:roundrect></td></tr></table><![endif]-->
+                                            </div>
+                                            <!--[if (!mso)&(!IE)]><!-->
+                                        </div>
+                                        <!--<![endif]-->
+                                    </div>
+                                </div>
+                                <!--[if (mso)|(IE)]></td></tr></table><![endif]-->
+                                <!--[if (mso)|(IE)]></td></tr></table></td></tr></table><![endif]-->
+                            </div>
+                        </div>
+                    </div>
+
+
+
+
+
+
                                             </div>
                                             <!--[if mso]></td></tr></table><![endif]-->
                                             <!--[if (!mso)&(!IE)]><!-->
@@ -4569,8 +4651,45 @@ function evalReqDriver(name, fecha, tramo, client, url) {
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 10px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                                 <div style="color:#555555;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:200%;padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
                                                     <div style="font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; font-size: 12px; line-height: 24px; color: #555555;">
-                                                        <p style="font-size: 14px; line-height: 24px; margin: 0;"><span style="font-size: 12px; color: #054752;">* Puedes contactar al equipo de Kombicar a trav&eacute;s de nuestros canales oficiales.</span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span></p>
+                                                        <p style="font-size: 14px; line-height: 24px; margin: 0;"><span style="font-size: 12px; color: #054752;">
+
+PD: Si Kombicar te está siendo útil, te dejamos un enlace para que nos colabores. PA LAS COLAS. <br /><br/>
+La cantidad es irrelevante, tu acolite es lo que te hace chévere. PA LAS COLAS. <br /><br />
+
+
+                                                        </span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span><br /><span style="font-size: 12px; line-height: 24px; color: #054752;"></span></p>
                                                     </div>
+
+<!-- ///////////////////////////////BOTON IMPRIMIR////////////////////////////////////////////                     -->
+                    <div style="background-color:transparent;">
+                        <div class="block-grid" style="Margin: 0 auto; min-width: 320px; max-width: 645px; overflow-wrap: break-word; word-wrap: break-word; word-break: break-word; background-color: transparent;;">
+                            <div style="border-collapse: collapse;display: table;width: 100%;background-color:transparent;">
+                                <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:transparent;"><tr><td align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:645px"><tr class="layout-full-width" style="background-color:transparent"><![endif]-->
+                                <!--[if (mso)|(IE)]><td align="center" width="645" style="background-color:transparent;width:645px; border-top: 0px solid transparent; border-left: 0px solid transparent; border-bottom: 0px solid transparent; border-right: 0px solid transparent;" valign="top"><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 0px; padding-left: 0px; padding-top:5px; padding-bottom:5px;"><![endif]-->
+                                <div class="col num12" style="min-width: 320px; max-width: 645px; display: table-cell; vertical-align: top;;">
+                                    <div style="width:100% !important;">
+                                        <!--[if (!mso)&(!IE)]><!-->
+                                        <div style="border-top:0px solid transparent; border-left:0px solid transparent; border-bottom:0px solid transparent; border-right:0px solid transparent; padding-top:5px; padding-bottom:5px; padding-right: 0px; padding-left: 0px;">
+                                            <!--<![endif]-->
+                                            <div align="center" class="button-container" style="padding-top:10px;padding-right:10px;padding-bottom:10px;padding-left:10px;">
+                                                <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="border-spacing: 0; border-collapse: collapse; mso-table-lspace:0pt; mso-table-rspace:0pt;"><tr><td style="padding-top: 10px; padding-right: 10px; padding-bottom: 10px; padding-left: 10px" align="center"><v:roundrect xmlns:v="urn:schemas-microsoft-com:vml" xmlns:w="urn:schemas-microsoft-com:office:word" href="https://kombicar/" style="height:39pt; width:129.75pt; v-text-anchor:middle;" arcsize="14%" stroke="false" fillcolor="#00aff5"><w:anchorlock/><v:textbox inset="0,0,0,0"><center style="color:#ffffff; font-family:Tahoma, Verdana, sans-serif; font-size:16px"><![endif]--><a href="https://kombicar.com/we/donate" style="-webkit-text-size-adjust: none; text-decoration: none; display: inline-block; color: #ffffff; background-color: #F5430C; border-radius: 7px; -webkit-border-radius: 7px; -moz-border-radius: 7px; width: auto; width: auto; border-top: 1px solid #00aff5; border-right: 1px solid #00aff5; border-bottom: 1px solid #00aff5; border-left: 1px solid #00aff5; padding-top: 10px; padding-bottom: 10px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; text-align: center; mso-border-alt: none; word-break: keep-all;" target="_blank"><span style="padding-left:25px;padding-right:25px;font-size:16px;display:inline-block;">
+                                                        <span style="font-size: 16px; line-height: 32px;">Pa las colas</span>
+                                                    </span></a>
+                                                <!--[if mso]></center></v:textbox></v:roundrect></td></tr></table><![endif]-->
+                                            </div>
+                                            <!--[if (!mso)&(!IE)]><!-->
+                                        </div>
+                                        <!--<![endif]-->
+                                    </div>
+                                </div>
+                                <!--[if (mso)|(IE)]></td></tr></table><![endif]-->
+                                <!--[if (mso)|(IE)]></td></tr></table></td></tr></table><![endif]-->
+                            </div>
+                        </div>
+                    </div>
+
+
+
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                                 <!--[if (!mso)&(!IE)]><!-->
