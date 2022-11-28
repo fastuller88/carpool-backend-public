@@ -122,8 +122,9 @@ exports.emailValidation = function(req, res){
     });
   }else{
     console.log(answerCodes.EMAIL_VAL_FAIL.message);
+    var urlCertifications = config.URL + "nobody/admin/settings/certifications"
     res.setHeader('Content-Type', 'text/html');
-    res.send(mailContent.validationResult(mailCodes["EMAIL_VAL_FAIL"].message, config.URL, config.APP_NAME));
+    res.send(mailContent.validationResult(mailCodes["EMAIL_VAL_FAIL"].message, urlCertifications, config.APP_NAME));
   }
 }
 
