@@ -2479,7 +2479,7 @@ function emailValReq(client, url) {
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                         <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
-                                                        Tienes una tuerca suelta.< br/><br />
+                                                        Tienes una tuerca suelta.<br /><br />
 Y la manera de ajustarla es confirmando tu email. <br /> <br />Es fácil. <br /><br />Haz clic en el botón de abajo y habrás completado esta certificación.
                                                         </span></strong></p>
                                                         <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
