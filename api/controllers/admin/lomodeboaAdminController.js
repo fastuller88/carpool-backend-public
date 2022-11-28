@@ -254,8 +254,8 @@ exports.upload = function(req, res) {
       return res.status(500).send(err);
     } else {
       console.log("archivo subido ", pathImageLogo + nombreAleatorio)
-      //convertImage([pathImageLogo + nombreAleatorio], 300, 300, 100)
-      convertImage([pathImageLogo + nombreAleatorio], 100, 100, 70)
+      convertImage([pathImageLogo + nombreAleatorio], 300, 300, 100)
+      //convertImage([pathImageLogo + nombreAleatorio], 100, 100, 70)
       res.status(200).send({ message: "Archivo subido", nameFile: nombreAleatorio });
     }
   });
