@@ -1146,7 +1146,8 @@ function getNotificationBody(data) {
         case 'ID_VAL_SUCCESS':
         case 'ID_VAL_REJECT':
             // || is used to split message and reason for validating or rejecting a license or ID
-            return mailCodes[data.typeMessage].message + " || " + data.observacion;
+            //return mailCodes[data.typeMessage].message + " || " + data.observacion;
+            return mailCodes[data.typeMessage].message;
         case 'TOUR_OFFER_USER':
             return (data.offer_comment == null || data.offer_comment == '') ? mailCodes[data.typeMessage].message : data.offer_comment;
         default:
