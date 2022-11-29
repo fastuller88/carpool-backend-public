@@ -185,7 +185,7 @@ exports.getAllNextTours = function(req, res) {
     "cancelled": false
   }
   console.log("filtros: ", filter)
-  Tour.find(filter).populate('id_company', 'name domain ranking ranking_driver logo private name address web_shop web type who timetables').
+  Tour.find(filter).populate('id_company', 'name domain ranking ranking_driver logo private name address web_shop web type who timetables ranking_donate').
   exec(function(err, data) {
     if (err) {
       console.log(err)

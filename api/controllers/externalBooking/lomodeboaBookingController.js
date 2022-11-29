@@ -270,11 +270,13 @@ async function booking(data, res) {
         console.log("++++++++++++++Iniciando prceso booking+++++++++++", data);
         let userExistInTour = await checkUserExistInTourForExternalBooking({ idTour: data.tourId, idClient: data.companyId, idTrack: data.idTrack });
         let overlapTour = await checkOverlapTour({ idTour: data.tourId, idClient: data.companyId, idTrack: data.idTrack })
-        let resPay = await tryPay(data);
-        data.sender = data.sender;
+        let resPay = await tryPay(data); // unnecesary now it could be commented
+        
+        data.sender = data.sender; //Comment because we dont have sender
         // let settingIdApp = await getSetting("id_app", data);
         // data.sender = settingIdApp[0].value;
         console.log("--------------------- id sender vaya " + data.sender)
+        console.log("--------------------- id affiliate " + data.affiliate.id)
         let bookingInCompany = await bookingInCompanyAffiliated(data);
         let bookingOwnCompany = await registerBookingInOwnCompany(data, bookingInCompany.data);
         let sale = await registerSale(bookingOwnCompany, data.affiliate);
@@ -834,7 +836,7 @@ function createContentEmail(data, passangers) {
 
 
 function registerSale(booking, affiliate) {
-    console.log("intentar registrar sale")
+    console.log("intentar registrar sale for affiliate", affiliate.id);
     return new Promise((resolve, reject) => {
         const idBooking = booking._id;
         const utcOwnCompany = 'America/Guayaquil';
@@ -857,7 +859,7 @@ function registerSale(booking, affiliate) {
 }
 
 function registerPayouts(booking, affiliate) {
-    console.log("intentar registrar payout")
+    console.log("intentar registrar payout for affiliate", affiliate.id);
     return new Promise((resolve, reject) => {
         const idBooking = booking._id;
         const utcOwnCompany = 'America/Guayaquil';

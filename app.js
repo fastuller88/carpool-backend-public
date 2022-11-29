@@ -40,6 +40,7 @@ require("./api/models/externalBooking/lomodeboaBookingModel");
 require("./api/models/externalBooking/lomodeboaPayoutsModel");
 require("./api/models/externalBooking/lomodeboaSalesModel");
 require("./api/models/comments/lomodeboaCommentsModel");
+require("./api/models/donate/lomodeboaDonateModel");
 
 var bodyParser = require("body-parser");
 
@@ -94,6 +95,7 @@ var routesRatings = require("./api/routes/ratings/lomodeboaRatingsListRoutes");
 var routesExternalBooking = require("./api/routes/externalBooking/lomodeboaExternalBookingListRoutes");
 var routesOffer = require("./api/routes/offer/lomodeboaOfferRoutes");
 var routesOfferValidations = require("./api/routes/offer/lomodeboaOfferValidationsRoutes");
+var routesDonate= require("./api/routes/donate/lomodeboaDonateListRoute");
 
 routesUser(app);
 routesMain(app);
@@ -118,6 +120,7 @@ routesRatings(app);
 routesExternalBooking(app);
 routesOffer(app);
 routesOfferValidations(app);
+routesDonate(app);
 
 //app.use(authenticate);
 

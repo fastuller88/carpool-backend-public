@@ -21,7 +21,7 @@ var TimeTableSchema = {};
 
 var DriverSchema = {};
 
-var CommentsSchema = {}
+var CommentsSchema = {};
 
 CompanySchema = new Schema({
   _id: Schema.Types.ObjectId,
@@ -37,13 +37,13 @@ CompanySchema = new Schema({
     number: String,
     valid: {
       type: String,
-      default: "initial"
+      default: "initial",
     },
     file_name: String,
   },
   bio: {
     type: String,
-    default: ''
+    default: "",
   },
   name: {
     type: String,
@@ -55,56 +55,70 @@ CompanySchema = new Schema({
   ranking: {
     bad: {
       type: Number,
-      default: 0
+      default: 0,
     },
     regular: {
       type: Number,
-      default: 0
+      default: 0,
     },
     good: {
       type: Number,
-      default: 0
+      default: 0,
     },
     very_good: {
       type: Number,
-      default: 0
+      default: 0,
     },
     great: {
       type: Number,
-      default: 0
+      default: 0,
     },
     total: {
       type: Number,
-      default: 0
-    }
+      default: 0,
+    },
   },
   ranking_driver: {
     bad: {
       type: Number,
-      default: 0
+      default: 0,
     },
     regular: {
       type: Number,
-      default: 0
+      default: 0,
     },
     great: {
       type: Number,
-      default: 0
+      default: 0,
     },
     total: {
       type: Number,
-      default: 0
-    }
-  },  
+      default: 0,
+    },
+  },
+  ranking_donate: {
+    ranking: {
+      type: Number,
+      default: 0,
+    },
+    amount: {
+      type: Number,
+      default: 0,
+    },
+    times: {
+      type: Number,
+      default: 0,
+    },
+  },
   gender: String,
   comments: [CommentsSchema],
-  total_comments:{
+  total_comments: {
     type: Number,
-    default: 0
+    default: 0,
   },
-  total_tours:{
+  total_tours: {
     type: Number,
-    default: 0
+    default: 0,
   },
   type: {
     type: String,
@@ -112,21 +126,20 @@ CompanySchema = new Schema({
   preferences: {
     smoke: {
       type: String,
-      default: 'no'
+      default: "no",
     },
     pet_friendly: {
       type: String,
-      default: 'no'
+      default: "no",
     },
     music: {
       type: String,
-      default: 'yes'
+      default: "yes",
     },
     talk: {
       type: String,
-      default: 'sometimes'
+      default: "sometimes",
     },
-
   },
   legal_name: {
     type: String,
@@ -139,11 +152,13 @@ CompanySchema = new Schema({
   },
   languages: [],
   alt_spellings: {},
-  currencies: [{
-    code: String,
-    name: String,
-    symbol: String
-  }],
+  currencies: [
+    {
+      code: String,
+      name: String,
+      symbol: String,
+    },
+  ],
   timezones: {},
   address: {
     type: String,
@@ -165,15 +180,15 @@ CompanySchema = new Schema({
     requestid: String,
     valid: {
       type: String,
-      default: "initial"
-    }
+      default: "initial",
+    },
   },
   email: {
     email: String,
     valid: {
       type: String,
-      default: "initial"
-    }
+      default: "initial",
+    },
   },
   web: {
     type: String,
@@ -183,37 +198,37 @@ CompanySchema = new Schema({
   },
   logo: {
     type: String,
-    default: '/static/img/background/user.svg'
+    default: "/static/img/background/user.svg",
   },
   status: {
     type: String,
-    default: 'valid'
+    default: "valid",
   },
   private: {
     type: Boolean,
-    default: false
+    default: false,
   },
   terms_service: {
     type: String,
   },
   date_created: {
     type: Date,
-    default: Date.now
+    default: Date.now,
   },
   date_last_update: {
     type: Date,
-    default: Date.now
+    default: Date.now,
   },
   payout: [],
   cancelled_tours: [],
   accounting: {
-    method: { type: Schema.Types.ObjectId, ref: 'Accounting_Methods' },
+    method: { type: Schema.Types.ObjectId, ref: "Accounting_Methods" },
     name: String,
     credentials: [],
     connection: {
       type: Boolean,
-      default: false
-    }
+      default: false,
+    },
   },
   routes: [RouteSchema],
   transports: [TransportSchema],
@@ -222,7 +237,7 @@ CompanySchema = new Schema({
   timetables: [TimeTableSchema],
   messages: {
     type: Boolean,
-    default: false
+    default: false,
   },
   // messages:[
   //   {
@@ -235,42 +250,40 @@ CompanySchema = new Schema({
   // ]
 });
 
-
-
 CommentsSchema = new Schema({
   _id: Schema.Types.ObjectId,
   text: String,
   ranking: Number,
   ranking_driver: Number,
   date_created: String,
-  company_who_comment: { type: Schema.Types.ObjectId, ref: 'Companies_' },
+  company_who_comment: { type: Schema.Types.ObjectId, ref: "Companies_" },
 });
-
-
 
 TimeTableSchema = new Schema({
   _id: Schema.Types.ObjectId,
   name: String,
   active: Boolean,
-  date_created: String
+  date_created: String,
 });
 
 TemaplateSchema = new Schema({
   _id: Schema.Types.ObjectId,
   name: String,
   active: Boolean,
-  tours: [{
-    _id: String,
-    departure: String,
-    overbooking: Boolean,
-    lead: String,
-    route: RouteSchema
-  }]
+  tours: [
+    {
+      _id: String,
+      departure: String,
+      overbooking: Boolean,
+      lead: String,
+      route: RouteSchema,
+    },
+  ],
 });
 
 TransportSchema = new Schema({
   _id: {
-    type: Schema.Types.ObjectId
+    type: Schema.Types.ObjectId,
   },
   number: String,
   plate: String,
@@ -279,85 +292,83 @@ TransportSchema = new Schema({
   color: String,
   company: String,
   type: String,
-  seats: [new Schema({ floor: Number, number: String })]
+  seats: [new Schema({ floor: Number, number: String })],
 });
 
 DriverSchema = new Schema({
   _id: Schema.Types.ObjectId,
   name: String,
   type_license: String,
-  number_license: String
+  number_license: String,
 });
-
-
 
 PlaceSchema = new Schema({
   _id: {
-    type: String
+    type: String,
   },
   administrative: {
-    type: String
+    type: String,
   },
   city: {
-    type: String
+    type: String,
   },
   country: {
-    type: String
+    type: String,
   },
   countryCode: {
-    type: String
+    type: String,
   },
   county: {
-    type: String
+    type: String,
   },
   latlng: {
     lat: {
-      type: String
+      type: String,
     },
     lng: {
-      type: String
-    }
+      type: String,
+    },
   },
   name: {
-    type: String
+    type: String,
   },
   address: String,
   suburb: {
-    type: String
+    type: String,
   },
   type: {
-    type: String
+    type: String,
   },
   value: {
-    type: String
+    type: String,
   },
-  accounting: {}
+  accounting: {},
 });
 
 RouteSchema = new Schema({
   _id: {
-    type: Schema.Types.ObjectId
+    type: Schema.Types.ObjectId,
   },
   trayecto: {
-    type: String
+    type: String,
   },
   name: {
-    type: String
+    type: String,
   },
   trayecto_corto: {
-    type: String
+    type: String,
   },
   trayecto_extendido: {
-    type: String
+    type: String,
   },
   // isreserva: {
   //   type: Boolean
   // },
   fecha_creacion: {
     type: Date,
-    default: Date.now
+    default: Date.now,
   },
-  tracks: [ScheduleSchema]
+  tracks: [ScheduleSchema],
 });
 
 ScheduleSchema = new Schema({
@@ -365,23 +376,23 @@ ScheduleSchema = new Schema({
   lugar_origen: [PlaceSchema],
   lugar_destino: [PlaceSchema],
   tramo: {
-    type: String
+    type: String,
   },
   tramo_corto: {
-    type: String
+    type: String,
   },
   tramo_extendido: {
-    type: String
+    type: String,
   },
   hora_salida: {
-    type: String
+    type: String,
   },
   duracion: {
-    type: String
+    type: String,
   },
   isreservable: {
-    type: Boolean
-  }
+    type: Boolean,
+  },
 });
 
 module.exports = mongoose.model("Companies_", CompanySchema);
