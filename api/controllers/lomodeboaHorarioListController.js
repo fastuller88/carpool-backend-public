@@ -89,7 +89,6 @@ exports.searchSchedules = function(req, res) {
   console.log("puestos solicitados " + numberSeatsRequest)
   console.log("box solicitados " + data.shipment.box)
   console.log("folder solicitados " + data.shipment.folder)
-
   console.log("filtros: ", filter)
 
   Tour.find({
