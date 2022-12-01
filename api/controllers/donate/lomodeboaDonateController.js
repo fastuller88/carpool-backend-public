@@ -62,22 +62,25 @@ const updateRankingDonate = async (companyId, amountToAdd) => {
 
   const amountToUpdate = Number(amount) + Number(amountToAdd);
 
+  const points = amountToUpdate; //each dollar is a point
+
   let ranking = 0;
 
   if (completed === 0 && timesToUpdate > 0) {
-    ranking = timesToUpdate * 100;
+    ranking = points;
   } else {
-    ranking = Math.round((timesToUpdate / completed) * 100);
+    ranking = Math.round((points / completed) * 100) / 100;
   }
 
-  await Company.update(
-    { _id: companyId },
-    {
-      "ranking_donate.amount": amountToUpdate,
-      "ranking_donate.times": timesToUpdate,
-      "ranking_donate.ranking": ranking,
-    }
-  );
+  const dataToUpdate = {
+    "ranking_donate.amount": amountToUpdate,
+    "ranking_donate.times": timesToUpdate,
+    "ranking_donate.ranking": ranking,
+  };
+
+  await Company.update({ _id: companyId }, dataToUpdate);
+
+  return dataToUpdate;
 };
 
 const getTotalBooked = async (companyIdPassenger) => {

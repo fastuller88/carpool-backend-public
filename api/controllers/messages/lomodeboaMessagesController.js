@@ -278,6 +278,72 @@ exports.getMessagesByUser = function(req, res) {
         })
 };
 
+exports.checkExistUnReadMessages = function(req, res) {
+    console.log("Checking if existr unread messages by User");
+    var data = req.body;
+
+    Messages.find(createBasicQuery(data)).populate('sender', 'name logo').populate('receiver', 'name logo')
+        .exec(function(err, result) {
+            if (err) {
+                console.log('Error: ' + err.toString());
+                res.send(err);
+            } else {
+                if (result.length > 0) {
+                    console.log("RESULT length " + result.length);
+                    if (data.amount == 'allHistory' || data.amount == 'unreadHistory') {
+                        console.log(answerCodes.OK.message);
+                        res.status(200).send({ code: answerCodes.OK.code, message: answerCodes.OK.message, data: { messages: true } });
+                    } else if (data.amount == 'all' || data.amount == 'unread') {
+                        console.log('Filtrado con caducidad');
+                        var resFilter = [];
+                        var upNeeded = true;
+                        for (var i = 0; i < result.length; i++) {
+                            //console.log('dateADD: ' + moment(result[i].tour.date).add(config.DAYS_EVALUATION_LIFETIME,'days').format() + ' Current: ' + moment().tz(result[i].tour.timezone.zoneName).format());
+                            //console.log('IF: ' + moment(result[i].tour.date).add(config.DAYS_EVALUATION_LIFETIME,'days').format() > moment().tz(result[i].tour.timezone.zoneName).format());
+                            if (((result[i].subtype == 'EVAL_REQ_DRIVER' || result[i].subtype == 'EVAL_REQ_CLIENT') && moment(result[i].tour.date).add(config.DAYS_EVALUATION_LIFETIME, 'days').format() > moment().tz(result[i].tour.timezone.zoneName).format()) ||
+                                (result[i].subtype != 'EVAL_REQ_DRIVER' && result[i].subtype != 'EVAL_REQ_CLIENT' && moment(result[i].tour.date).format() > moment().tz(result[i].tour.timezone.zoneName).format())) {
+                                resFilter.push(result[i]);
+                                if (result[i].status == 'unread') upNeeded = false;
+                            }
+                        }
+                    }
+                    if (resFilter.length > 0) {
+                        if (upNeeded) {
+                            Company.updateOne({ _id: data.receiver }, { "messages": false }, (errCom, compan) => {
+                                if (errCom) {
+                                    console.log('Error: ' + answerCodes.COMPANY_UP_ERROR.message + errCom.toString());
+                                    res.send(errCom);
+                                }
+                            });
+
+                            res.status(200).send({ code: answerCodes.OK.code, message: answerCodes.OK.message, data: { messages: false } });
+
+                        }
+                        console.log(answerCodes.OK.message);
+                        res.status(200).send({ code: answerCodes.OK.code, message: answerCodes.OK.message, data: { messages: true } });
+                    } else {
+                        /////sets messages false in case archived notifications are unread////////////
+                        Company.updateOne({ _id: data.receiver }, { "messages": false }, (errCom, compan) => {
+
+                            if (errCom) {
+                                console.log('Error: ' + answerCodes.COMPANY_UP_ERROR.message + errCom.toString());
+                                res.send(errCom);
+                            }
+
+                            res.status(200).send({ code: answerCodes.OK.code, message: answerCodes.OK.message, data: { messages: false } });
+
+                        });
+                        console.log(answerCodes.NO_NOTIFICATIONS.message);
+                        res.status(200).send({ code: answerCodes.NO_NOTIFICATIONS.code, message: answerCodes.NO_NOTIFICATIONS.message, data: { messages: false }});
+                    }
+                } else {
+                    console.log(answerCodes.NO_NOTIFICATIONS.message);
+                    res.status(200).send({ code: answerCodes.NO_NOTIFICATIONS.code, message: answerCodes.NO_NOTIFICATIONS.message, data: { messages: false }});
+                }
+            }
+        })
+};
+
 exports.getMessageById = function(req, res) {
     console.log("Getting Message by Id of notification");
     var data = req.body;
@@ -320,6 +386,7 @@ exports.getMessageById = function(req, res) {
                                                     console.log('MENSAJE ID: ' + data.idUsuario);
                                                     console.log('CONTEO DE MENSAJES: ' + contador);
                                                     if (contador == 0) {
+                                                        console.log('SETTING MESSAGES IN FALSE CAUSE COUNTER IS ZERO');
                                                         Company.updateOne({ _id: data.idUsuario }, { "messages": false }, (errCom, compan) => {
                                                             if (errCom) {
                                                                 console.log('Error: ' + answerCodes.COMPANY_UP_ERROR.message + errCom.toString());
@@ -328,6 +395,7 @@ exports.getMessageById = function(req, res) {
                                                         });
                                                     }
                                                 } else {
+                                                    console.log('SETTING MESSAGES IN FALSE CAUSE MESSAGES UNREAD IS ZERO');
                                                     Company.updateOne({ _id: data.idUsuario }, { "messages": false }, (errCom, compan) => {
                                                         if (errCom) {
                                                             console.log('Error: ' + answerCodes.COMPANY_UP_ERROR.message + errCom.toString());
