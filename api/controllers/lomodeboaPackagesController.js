@@ -68,7 +68,7 @@ exports.searchSchedulesPackages = function(req, res) {
 
   Tour.find({
     $and: filter
-  }).populate('id_company', 'name domain ranking ranking_driver logo private name address web_shop web type who timetables').
+  }).populate('id_company', 'name domain ranking ranking_driver logo private name address web_shop web type who timetables ranking_donate').
   exec(function(err, data) {
     if (err) {
       res.status(500).send({ message: 'Error al crear buscar horarios: ${err}' })

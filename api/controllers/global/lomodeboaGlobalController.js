@@ -301,11 +301,10 @@ exports.getProfile = function(req, res) {
         idetification_document: company.idetification_document,
         driving_license: company.driving_license,
         ranking_driver: company.ranking_driver,
+        ranking_donate: company.ranking_donate,
         phone: company.phone,
         email: company.email,
         total_tours: company.total_tours
-
-
       }
       res.status(200).send(profile)
     }
