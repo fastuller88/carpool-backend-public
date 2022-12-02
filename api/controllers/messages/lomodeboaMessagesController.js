@@ -597,7 +597,8 @@ function notificationMail(notif, receiver) {
                         case 'ID_VAL_SUCCESS':
                             url = config.URL + receiver.domain + "/admin/settings/certifications";
                             // extracts the string that contains the reason for accepting or rejecting a License or ID
-                            var obser = (notif.content[notif.content.length - 1].body.split('||').pop() == null) ? "" : notif.content[notif.content.length - 1].body.split('||').pop();
+                            //var obser = (notif.content[notif.content.length - 1].body.split('||').pop() == null) ? "" : notif.content[notif.content.length - 1].body.split('||').pop();
+                            var obser = "Ninguna";
                             mailService.enviarMail({
                                 destinatario: receiver.email.email,
                                 asunto: mailCodes[notif.subtype].subject,
