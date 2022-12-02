@@ -264,7 +264,7 @@ exports.getUserByToken = function (req, res) {
   console.log("===============> recuperando usuario por token");
   var query = { token: req.params.token, status: "enable" };
   Usuario.findOne(query)
-    .populate("company", "name domain logo private accounting messages")
+    .populate("company", "_id name domain logo private accounting messages")
     .exec(function (err, user) {
       if (err) {
         console.log(err);
