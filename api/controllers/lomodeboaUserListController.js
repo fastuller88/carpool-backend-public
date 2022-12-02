@@ -263,8 +263,16 @@ exports.getUsers = function (req, res) {
 exports.getUserByToken = function (req, res) {
   console.log("===============> recuperando usuario por token");
 
-  const isToken = req.params.token !== "null";
-  const isRegistrationToken = req.params.registrationToken !== "null";
+  const token = req.params.token;
+  const registrationToken = req.params.registrationToken;
+
+  console.log("getUserByToken", token, "registrationToken", registrationToken);
+
+  const isToken = token !== "null" && token !== undefined && token !== null;
+  const isRegistrationToken =
+    registrationToken !== "null" &&
+    registrationToken !== undefined &&
+    registrationToken !== null;
 
   if (!isToken && !isRegistrationToken) {
     res.status(500).send({ message: "there is not token" });
