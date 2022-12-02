@@ -267,7 +267,7 @@ exports.getUserByToken = function (req, res) {
   const isRegistrationToken = req.params.registrationToken !== "null";
 
   if (!isToken && !isRegistrationToken) {
-    res.status(500).send({ message: err });
+    res.status(500).send({ message: "there is not token" });
   }
 
   let query = {};
