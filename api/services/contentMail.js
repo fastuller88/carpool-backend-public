@@ -1,9 +1,9 @@
-'use strict'
-const { auto } = require('async')
-const config = require('../../config')
+"use strict";
+const { auto } = require("async");
+const config = require("../../config");
 
 function message_welcome() {
-    return `
+  return `
   <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
   <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
   
@@ -405,15 +405,16 @@ function message_welcome() {
                                                   <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
                                                       <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
 
-El primer paso ya lo has dado. <br /><br />
-Así que bienvenido a la comunidad de Kombicar. <br /><br />
-¡Aplausos para ti! <br /><br />
-¿O más viajes? <br /><br />
-¿O más experiencias? <br /><br />
-Por ahora da igual. <br /><br />
-Lo importante es dejar de ser un desconocido. ¿Verdad?<br /><br />
-Para eso debes completar la información de tu perfil y las certificaciones.<br /><br />
-Te dejamos el enlace.<br /><br />
+El primer paso ya lo has dado. <br /><br /><br />
+Así que bienvenido a la comunidad de Kombicar. <br /><br /><br />
+¡Aplausos para ti! <br /><br /><br />
+¿O más viajes? <br /><br /><br />
+¿O más experiencias? <br /><br /><br />
+Por ahora da igual. <br /><br /><br />
+Lo importante es dejar de ser un desconocido. ¿Verdad?<br /><br /><br />
+Para eso debes completar la información de tu perfil y las certificaciones.<br /><br /><br />
+Te dejamos el enlace.<br /><br /><br />
+
 
                                                       </span></strong></p>
 
@@ -543,11 +544,11 @@ Te dejamos el enlace.<br /><br />
   </body>
   
   </html>
-`
+`;
 }
 
 function reset_pass_message(url) {
-    return `
+  return `
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="initial-scale=1.0"><meta name="format-detection" content="telephone=no"><title>MOSAICO Responsive Email Designer</title><style type="text/css">
     body{ margin: 0; padding: 0; }
@@ -629,12 +630,11 @@ function reset_pass_message(url) {
     --><!--[if (gte mso 9)|(lte ie 8)]></td></tr></table><![endif]-->
   </td></tr></tbody></table><!-- /footerBlock --></center></body></html>
 
- `
+ `;
 }
 
-
 function reset_pass_new_user_message(url, domain) {
-    return `
+  return `
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="initial-scale=1.0"><meta name="format-detection" content="telephone=no"><title>MOSAICO Responsive Email Designer</title><style type="text/css">
     body{ margin: 0; padding: 0; }
@@ -716,12 +716,11 @@ function reset_pass_new_user_message(url, domain) {
     --><!--[if (gte mso 9)|(lte ie 8)]></td></tr></table><![endif]-->
   </td></tr></tbody></table><!-- /footerBlock --></center></body></html>
 
- `
+ `;
 }
 
-
 function reset_pass_confirm_message(text, url) {
-    return `
+  return `
 <!DOCTYPE html>
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="initial-scale=1.0"><meta name="format-detection" content="telephone=no"><title></title><style type="text/css">
     body{ margin: 0; padding: 0; }
@@ -797,12 +796,11 @@ function reset_pass_confirm_message(text, url) {
       --><!--
     --><!--[if (gte mso 9)|(lte ie 8)]></td></tr></table><![endif]-->
   </td></tr></tbody></table><!-- /footerBlock --></center></body></html>
- `
+ `;
 }
 
 function getContentPackagesTicketToEmail(data) {
-
-    return `
+  return `
   <div style="background-color:transparent;">
                         <div class="block-grid" style="Margin: 0 auto; min-width: 320px; max-width: 645px; overflow-wrap: break-word; word-wrap: break-word; word-break: break-word; background-color: transparent;;">
                             <div style="border-collapse: collapse;display: table;width: 100%;background-color:transparent;">
@@ -862,13 +860,11 @@ function getContentPackagesTicketToEmail(data) {
                             </div>
                         </div>
                     </div>
-  `
-
+  `;
 }
 
 function getContentPassangerTicketToEmail(data) {
-
-    return `<div style="background-color:transparent;">
+  return `<div style="background-color:transparent;">
                         <div class="block-grid" style="Margin: 0 auto; min-width: 320px; max-width: 645px; overflow-wrap: break-word; word-wrap: break-word; word-break: break-word; background-color: transparent;;">
                             <div style="border-collapse: collapse;display: table;width: 100%;background-color:transparent;">
                                 <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:transparent;"><tr><td align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:645px"><tr class="layout-full-width" style="background-color:transparent"><![endif]-->
@@ -941,12 +937,11 @@ function getContentPassangerTicketToEmail(data) {
                                 <!--[if (mso)|(IE)]></td></tr></table></td></tr></table><![endif]-->
                             </div>
                         </div>
-                    </div>`
-
+                    </div>`;
 }
 
 function fillContetnEmail(data, section, mainPassanger) {
-    return `<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+  return `<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
 <head>
@@ -1988,12 +1983,12 @@ function fillContetnEmail(data, section, mainPassanger) {
     <!--[if (IE)]></div><![endif]-->
 </body>
 
-</html>`
+</html>`;
 }
 ///////////////////// MESSAGES MAILS  //////////////////////////
 
 function newNotificationEmail(receiverName, text, url) {
-    return `
+  return `
    <!DOCTYPE html>
    <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><meta name="viewport" content="initial-scale=1.0"><meta name="format-detection" content="telephone=no"><title></title><style type="text/css">
        body{ margin: 0; padding: 0; }
@@ -2069,11 +2064,11 @@ function newNotificationEmail(receiverName, text, url) {
          --><!--
        --><!--[if (gte mso 9)|(lte ie 8)]></td></tr></table><![endif]-->
      </td></tr></tbody></table><!-- /footerBlock --></center></body></html>
-    `
+    `;
 }
 
 function emailValReq(client, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -2461,8 +2456,8 @@ function emailValReq(client, url) {
                         <div style="background-color:transparent;">
                             <div class="block-grid" style="Margin: 0 auto; min-width: 320px; max-width: 645px; overflow-wrap: break-word; word-wrap: break-word; word-break: break-word; background-color: transparent;;">
                                 <div style="border-collapse: collapse;display: table;width: 100%;background-color:transparent;">
-                                    <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:transparent;"><tr><td align="center"><table cellpadding="0" cellspacing="0" border="0" style="width:645px"><tr class="layout-full-width" style="background-color:transparent"><![endif]-->
-                                    <!--[if (mso)|(IE)]><td align="center" width="645" style="background-color:transparent;width:645px; border-top: 0px solid transparent; border-left: 0px solid transparent; border-bottom: 0px solid transparent; border-right: 0px solid transparent;" valign="top"><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 0px; padding-left: 0px; padding-top:5px; padding-bottom:10px;"><![endif]-->
+                                    <!--[if (mso)|(IE)]><table width="100%" cellpadding="0" cellspacing="0" border="0" style="background-color:transparent;"><tr><td align="left"><table cellpadding="0" cellspacing="0" border="0" style="width:645px"><tr class="layout-full-width" style="background-color:transparent"><![endif]-->
+                                    <!--[if (mso)|(IE)]><td align="left" width="645" style="background-color:transparent;width:645px; border-top: 0px solid transparent; border-left: 0px solid transparent; border-bottom: 0px solid transparent; border-right: 0px solid transparent;" valign="top"><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 0px; padding-left: 0px; padding-top:5px; padding-bottom:10px;"><![endif]-->
                                     <div class="col num12" style="min-width: 320px; max-width: 645px; display: table-cell; vertical-align: top;;">
                                         <div style="width:100% !important;">
                                             <!--[if (!mso)&(!IE)]><!-->
@@ -2471,18 +2466,18 @@ function emailValReq(client, url) {
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 5px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                                 <div style="color:#000000;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #000000;">
-                                                        <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="color: #054752; font-size: 14px; line-height: 16px;"><strong style="font-size: 26px; background-color: transparent;"><span style="line-height: 31px; font-size: 26px;">¡Hola ${client}!</span></strong></span></p>
+                                                        <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><span style="color: #054752; font-size: 14px; line-height: 16px;"><strong style="font-size: 26px; background-color: transparent;"><span style="line-height: 31px; font-size: 26px;">¡Hola ${client}!</span></strong></span></p>
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
                                                 <!--[if mso]><table width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td style="padding-right: 10px; padding-left: 10px; padding-top: 10px; padding-bottom: 5px; font-family: Tahoma, Verdana, sans-serif"><![endif]-->
                                                 <div style="color:#71777D;font-family:'Lato', Tahoma, Verdana, Segoe, sans-serif;line-height:120%;padding-top:10px;padding-right:10px;padding-bottom:5px;padding-left:10px;">
                                                     <div style="font-size: 12px; line-height: 14px; font-family: 'Lato', Tahoma, Verdana, Segoe, sans-serif; color: #71777D;">
-                                                        <p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
+                                                        <p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><strong><span style="font-size: 16px; line-height: 19px; color: #054752;">
                                                         Tienes una tuerca suelta.<br /><br />
 Y la manera de ajustarla es confirmando tu email. <br /> <br />Es fácil. <br /><br />Haz clic en el botón de abajo y habrás completado esta certificación.
                                                         </span></strong></p>
-                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: center; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
+                                                        <!--<p style="font-size: 14px; line-height: 16px; text-align: left; margin: 0;"><span style="font-size: 16px; line-height: 19px; color: #054752;">Para consultar tus boletos en kombicar.com usa el <strong>identificador: </strong></span></p> -->
                                                     </div>
                                                 </div>
                                                 <!--[if mso]></td></tr></table><![endif]-->
@@ -2701,11 +2696,11 @@ Y la manera de ajustarla es confirmando tu email. <br /> <br />Es fácil. <br />
     </body>
     
     </html>
-      `
+      `;
 }
 
 function validationResult(message, urlWeb, appName) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -3328,11 +3323,11 @@ Y la manera de ajustarla es confirmando tu email. <br /> <br />Es fácil. <br />
     </body>
     
     </html>
-      `
+      `;
 }
 
 function evalReqClient(name, fecha, tramo, driver, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -4055,11 +4050,11 @@ La cantidad es irrelevante, tu acolite es lo que te hace chévere. <br /><br />
 </body>
 
 </html>
-    `
+    `;
 }
 
 function evalReqDriver(name, fecha, tramo, client, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -4778,11 +4773,11 @@ La cantidad es irrelevante, tu acolite es lo que te hace chévere. PA LAS COLAS.
     </body>
     
     </html>
-    `
+    `;
 }
 
 function evalResult(sender, receiver, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -5408,11 +5403,22 @@ function evalResult(sender, receiver, url) {
     </body>
     
     </html>
-    `
+    `;
 }
 
-function documentsValReq(client, fullName, identification, phone, email, birth, urlProfile, urlDocument, urlReject, urlAccept) {
-    return `
+function documentsValReq(
+  client,
+  fullName,
+  identification,
+  phone,
+  email,
+  birth,
+  urlProfile,
+  urlDocument,
+  urlReject,
+  urlAccept
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -6263,11 +6269,11 @@ function documentsValReq(client, fullName, identification, phone, email, birth, 
     </body>
     
     </html>
-    `
+    `;
 }
 
 function validationResultMail(client, observacion, message, urlWeb, appName) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -6899,11 +6905,11 @@ function validationResultMail(client, observacion, message, urlWeb, appName) {
     </body>
     
     </html>
-    `
+    `;
 }
 
 function newChatNotification(message, urlResponse) {
-    return `
+  return `
     <!--<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"> -->
     <!DOCTYPE html>
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
@@ -8262,11 +8268,21 @@ function newChatNotification(message, urlResponse) {
     
     
 
-    `
+    `;
 }
 
-function bookingReqClient(userName, text, departure, date, tramo, logoDriver, driverName, limitDate, url) {
-    return `
+function bookingReqClient(
+  userName,
+  text,
+  departure,
+  date,
+  tramo,
+  logoDriver,
+  driverName,
+  limitDate,
+  url
+) {
+  return `
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -9065,11 +9081,21 @@ function bookingReqClient(userName, text, departure, date, tramo, logoDriver, dr
 </body>
 
 </html>
-`
+`;
 }
 
-function bookingReqDriver(driverName, text, departure, date, tramo, logoUser, userName, limitDate, url) {
-    return `
+function bookingReqDriver(
+  driverName,
+  text,
+  departure,
+  date,
+  tramo,
+  logoUser,
+  userName,
+  limitDate,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -9868,11 +9894,11 @@ function bookingReqDriver(driverName, text, departure, date, tramo, logoUser, us
     </body>
     
     </html>
-    `
+    `;
 }
 
 function bookingReject(receiverName, text, departure, date, tramo, url, label) {
-    return `
+  return `
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -10554,11 +10580,11 @@ function bookingReject(receiverName, text, departure, date, tramo, url, label) {
 </body>
 
 </html>
-`
+`;
 }
 
 function bookingConfirmation(message, url) {
-    return `
+  return `
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -11530,11 +11556,11 @@ ${message.tickets}
 </body>
 
 </html>
-`
+`;
 }
 
 function bookingConfirmationDriver(message, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -12506,11 +12532,11 @@ ${message.tickets}
 </body>
 
 </html>
-    `
+    `;
 }
 
 function bookedDriver(message, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -13482,11 +13508,11 @@ function bookedDriver(message, url) {
     </body>
     
     </html>
-    `
+    `;
 }
 
 function crBookingConfirmation(message, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -14458,11 +14484,11 @@ ${message.packages}
 </body>
 
 </html>
-    `
+    `;
 }
 
 function crBookingConfirmationDriver(message, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -15434,11 +15460,11 @@ ${message.packages}
 </body>
 
 </html>
-    `
+    `;
 }
 
 function crBookedDriver(message, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -16410,11 +16436,19 @@ ${message.packages}
 </body>
 
 </html>
-    `
+    `;
 }
 
-function tourCancelledClient(receiverName, text, departure, date, tramo, url, label) {
-    return `
+function tourCancelledClient(
+  receiverName,
+  text,
+  departure,
+  date,
+  tramo,
+  url,
+  label
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -17096,11 +17130,11 @@ function tourCancelledClient(receiverName, text, departure, date, tramo, url, la
 </body>
 
 </html>
-    `
+    `;
 }
 
 function evalReqClientCancelled(name, text, fecha, tramo, driver, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -17837,11 +17871,19 @@ function evalReqClientCancelled(name, text, fecha, tramo, driver, url) {
 </body>
 
 </html>
-    `
+    `;
 }
 
-function tourCancelledDriver(receiverName, text, departure, date, tramo, url, label) {
-    return `
+function tourCancelledDriver(
+  receiverName,
+  text,
+  departure,
+  date,
+  tramo,
+  url,
+  label
+) {
+  return `
      <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -18523,12 +18565,18 @@ function tourCancelledDriver(receiverName, text, departure, date, tramo, url, la
 </body>
 
 </html>
-     `
+     `;
 }
 
-function autoBookingRejectClient(receiverName, driver, departure, date, tramo, url) {
-
-    return `
+function autoBookingRejectClient(
+  receiverName,
+  driver,
+  departure,
+  date,
+  tramo,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -19211,13 +19259,18 @@ function autoBookingRejectClient(receiverName, driver, departure, date, tramo, u
     </body>
     
     </html>
-    `
-
+    `;
 }
 
-function autoCRBookingRejectClient(receiverName, driver, departure, date, tramo, url) {
-
-    return `
+function autoCRBookingRejectClient(
+  receiverName,
+  driver,
+  departure,
+  date,
+  tramo,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -19900,13 +19953,20 @@ function autoCRBookingRejectClient(receiverName, driver, departure, date, tramo,
 </body>
 
 </html>
-    `
-
+    `;
 }
 
-function autoBookingRejectDriver(driver, text, departure, date, tramo, logoUser, userName, url) {
-
-    return `
+function autoBookingRejectDriver(
+  driver,
+  text,
+  departure,
+  date,
+  tramo,
+  logoUser,
+  userName,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -20643,11 +20703,18 @@ function autoBookingRejectDriver(driver, text, departure, date, tramo, logoUser,
 </body>
 
 </html>
-    `
+    `;
 }
 
-function bookingReqCancelledClient(receiverName, text, departure, date, tramo, url) {
-    return `
+function bookingReqCancelledClient(
+  receiverName,
+  text,
+  departure,
+  date,
+  tramo,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -21329,11 +21396,19 @@ function bookingReqCancelledClient(receiverName, text, departure, date, tramo, u
 </body>
 
 </html>
-    `
+    `;
 }
 
-function bookingReqCancelledDriver(receiverName, user, type, departure, date, tramo, url) {
-    return `
+function bookingReqCancelledDriver(
+  receiverName,
+  user,
+  type,
+  departure,
+  date,
+  tramo,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -22015,11 +22090,11 @@ function bookingReqCancelledDriver(receiverName, user, type, departure, date, tr
 </body>
 
 </html>
-    `
+    `;
 }
 
 function validationResultForDocuments(message) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -22601,12 +22676,20 @@ function validationResultForDocuments(message) {
 </body>
 
 </html>
-    `
+    `;
 }
 
-function offerClient(userName, logoDriver, driverName, body, departure, date, tramo, url) {
-
-    return `
+function offerClient(
+  userName,
+  logoDriver,
+  driverName,
+  body,
+  departure,
+  date,
+  tramo,
+  url
+) {
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
 <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
 
@@ -23330,11 +23413,11 @@ function offerClient(userName, logoDriver, driverName, body, departure, date, tr
 </body>
 
 </html>
-    `
+    `;
 }
 
 function offerRejectClient(driverName, userName, departure, date, tramo, url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -23997,11 +24080,11 @@ function offerRejectClient(driverName, userName, departure, date, tramo, url) {
     </body>
     
     </html>
-    `
+    `;
 }
 
 function phoneManualValReq(url) {
-    return `
+  return `
     <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional //EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
     <html xmlns="http://www.w3.org/1999/xhtml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:v="urn:schemas-microsoft-com:vml">
     
@@ -24626,7 +24709,7 @@ function phoneManualValReq(url) {
     </body>
     
     </html>
-      `
+      `;
 }
 
 exports.fillContetnEmail = fillContetnEmail;
