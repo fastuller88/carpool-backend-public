@@ -656,7 +656,8 @@ function updateUserCompany(idUser, idCompany) {
 function llenarPlantillaSingUpMail(usr) {
   return {
     destinatario: usr.email,
-    asunto: `Bienvenido a ${config.APP_NAME}`,
+    //asunto: `Bienvenido a ${config.APP_NAME}`,
+    asunto: `Eres un desconocido`,
     html: mensajes.message_welcome(),
   };
 }
