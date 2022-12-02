@@ -1,5 +1,4 @@
 "use strict";
-
 const mongoose = require("mongoose");
 const Company = mongoose.model("Companies_");
 const Payouts = mongoose.model("Payouts");
