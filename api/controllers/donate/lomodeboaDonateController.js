@@ -31,12 +31,15 @@ exports.addDonate = async function (req, res) {
         );
         res.send(err);
       } else {
-
         const data = await updateRankingDonate(companyId, amount);
 
         res
           .status(200)
-          .send({ code: answerCodes.OK.code, message: answerCodes.OK.message, data });
+          .send({
+            code: answerCodes.OK.code,
+            message: answerCodes.OK.message,
+            data,
+          });
       }
     }
   );
@@ -81,7 +84,13 @@ const updateRankingDonate = async (companyId, amountToAdd) => {
 
   await Company.update({ _id: companyId }, dataToUpdate);
 
-  return dataToUpdate;
+  return {
+    ranking_donate: {
+      amount: amountToUpdate,
+      times: timesToUpdate,
+      ranking: ranking,
+    },
+  };
 };
 
 const getTotalBooked = async (companyIdPassenger) => {
