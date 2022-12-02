@@ -31,11 +31,12 @@ exports.addDonate = async function (req, res) {
         );
         res.send(err);
       } else {
-        await updateRankingDonate(companyId, amount);
+
+        const data = await updateRankingDonate(companyId, amount);
 
         res
           .status(200)
-          .send({ code: answerCodes.OK.code, message: answerCodes.OK.message });
+          .send({ code: answerCodes.OK.code, message: answerCodes.OK.message, data });
       }
     }
   );
