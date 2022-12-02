@@ -262,21 +262,26 @@ exports.getUsers = function (req, res) {
 
 exports.getUserByToken = function (req, res) {
   console.log("===============> recuperando usuario por token");
-  var query = {
-    $or: [
-      {
-        token: req.params.token,
-      },
-      {
-        registrationTokenFCM: req.params.registrationToken,
-      },
-    ],
-    status: "enable",
-  };
-
-  console.log("query for token", query);
 
   const isToken = req.params.token !== "null";
+
+  let query = {};
+
+  if (isToken) {
+    query = {
+      token: req.params.token,
+      status: "enable",
+    };
+  }
+
+  if (!isToken) {
+    query = {
+      registrationTokenFCM: req.params.registrationToken,
+      status: "enable",
+    };
+  }
+
+  console.log("query for token", query);
 
   Usuario.findOne(query)
     .populate("company", "_id name domain logo private accounting messages")
