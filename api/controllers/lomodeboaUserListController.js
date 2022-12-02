@@ -405,19 +405,25 @@ exports.updateUser = function (req, res) {
 };
 
 exports.logout = async function (req, res) {
-  const token = req.params.token;
+  const token = req.params.token ? req.params.token : null;
+
   const registrationToken = req.params.registrationToken
     ? req.params.registrationToken
     : null;
+
   var query = { token: token };
 
   console.log("token", token, "registrationToken", registrationToken);
 
-  if (registrationToken) {
+  if (registrationToken !== null) {
     console.log("pulling registrationToken", registrationToken);
     await Usuario.updateOne(query, {
       $pull: { registrationTokenFCM: registrationToken },
     });
+  }
+
+  if (token === null) {
+    res.status(200).send();
   }
 
   Usuario.updateOne(query, { $pull: { token: token } }).exec(function (
