@@ -333,6 +333,7 @@ exports.createUserAndCompany = function (req, res) {
           res.status(500).send({ message: "Error al crear usuario: ${err}" });
         } else {
           console.log("usuario creado " + new_user.name);
+          console.log("company to save", data);
           createCompanie(new_user, user._id, data).then(function (company) {
             res.status(200).send({
               idToken: token,
