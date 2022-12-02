@@ -1,7 +1,7 @@
 "use strict";
 //const service = require ('../services/index');
 var uuid = require("uuid");
-var dias_expiracion = 1095;
+var dias_expiracion = 3650;
 var mongoose = require("mongoose");
 const moment = require("moment");
 var mail = require("../services/mail");
