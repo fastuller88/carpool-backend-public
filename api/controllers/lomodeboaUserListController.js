@@ -264,6 +264,11 @@ exports.getUserByToken = function (req, res) {
   console.log("===============> recuperando usuario por token");
 
   const isToken = req.params.token !== "null";
+  const isRegistrationToken = req.params.registrationToken !== "null";
+
+  if (!isToken && !isRegistrationToken) {
+    res.status(500).send({ message: err });
+  }
 
   let query = {};
 
@@ -333,6 +338,12 @@ exports.getUserByToken = function (req, res) {
 exports.createUserAndCompany = function (req, res) {
   console.log("intentado crear usuario");
   let data = req.body;
+  const registrationTokenFCM = data.registrationToken
+    ? data.registrationToken
+    : null;
+
+  console.log("this is token from phone", registrationTokenFCM);
+
   let name = uuid.v4() + ".jpg";
   if (data.logo) {
     let namePath = pathImageLogo + name;
@@ -348,6 +359,7 @@ exports.createUserAndCompany = function (req, res) {
         // phone: data.telefono,
         email: data.email,
         password: hashedPassword,
+        registrationTokenFCM: [registrationTokenFCM],
         role: "administrator",
       });
       let token = services.createToken(new_user);
