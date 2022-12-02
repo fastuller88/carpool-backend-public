@@ -47,7 +47,7 @@ module.exports = function (app) {
 
   //recuperar usuario por token
   app
-    .route("/lomodeboa/user/token/:token")
+    .route("/lomodeboa/user/token/:token/:registrationToken")
     .get(lomodeboaUserListController.getUserByToken);
 
   //Obtener todos los usuarios de una empresa

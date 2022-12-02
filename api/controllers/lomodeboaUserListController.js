@@ -262,7 +262,22 @@ exports.getUsers = function (req, res) {
 
 exports.getUserByToken = function (req, res) {
   console.log("===============> recuperando usuario por token");
-  var query = { token: req.params.token, status: "enable" };
+  var query = {
+    $or: [
+      {
+        token: req.params.token,
+      },
+      {
+        registrationTokenFCM: req.params.registrationToken,
+      },
+    ],
+    status: "enable",
+  };
+
+  console.log("query for token", query);
+
+  const isToken = req.params.token !== "null";
+
   Usuario.findOne(query)
     .populate("company", "_id name domain logo private accounting messages")
     .exec(function (err, user) {
@@ -271,9 +286,14 @@ exports.getUserByToken = function (req, res) {
         res.status(500).send({ message: err });
       } else {
         if (user) {
-          console.log("===============> usuario encontrado ", user.email);
+          console.log(
+            "===============> usuario encontrado ",
+            user.email,
+            "token",
+            req.params.token
+          );
           let data = {
-            idToken: req.params.token,
+            idToken: isToken ? req.params.token : user.token[0], //add this for mobile app
             localId: user._id,
             expiresIn: moment().add(dias_expiracion, "days").unix(),
             companyId: user.company._id,
