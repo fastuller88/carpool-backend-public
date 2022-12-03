@@ -183,28 +183,41 @@ function updateRegistrationTokenFCM(query, registrationToken) {
 
 exports.verificar_usuario = function (req, res) {
   var query = { email: req.params.email, status: "enable" };
+
+  console.log("data for login", req.params);
+
   const registrationToken = req.params.registrationToken
     ? req.params.registrationToken
     : null;
+
   var respuesta = "idToken: null";
+
   Usuario.findOne(query, function (err, user) {
     if (err) {
-      res.send(err);
       console.log(err);
+      res.send(err);
     } else {
-      // console.log(user)
+
       if (user) {
         bcrypt
           .compare(req.params.password, user.password)
           .then(function (samepassword) {
+
+            console.log("samepassword", samepassword);
+
             if (samepassword) {
               let token = services.createToken(user);
+
+              console.log("token created", token, "for user", user);
+
               updateRegistrationTokenFCM(query, registrationToken);
+
               updateTokenUser(query, token)
                 .then((result) => {
                   CompanyModel.findOne(
                     { _id: user.company },
                     function (err, company) {
+
                       if (company) {
                         console.log("sesión iniciada");
                         res.status(200).send({
@@ -236,6 +249,7 @@ exports.verificar_usuario = function (req, res) {
                           .status(500)
                           .send({ message: "No se encuentra la empresa" });
                       }
+
                     }
                   );
                 })

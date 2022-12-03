@@ -60,22 +60,27 @@ const Users = mongoose.model("Users");
 
 exports.ensureAuthenticated = function (...allowed) {
   return (req, res, next) => {
+
     if (!req.headers.authorization) {
       return res
         .status(403)
         .send({ message: "Tu petición no tiene cabecera de autorización" });
     }
+
     var token = req.headers.authorization.split(" ")[1];
 
     console.log("verificando validez de token para servicio local");
     var payload = jwt.decode(token, config.SECRET_TOKEN);
+
     if (payload.exp <= moment().unix()) {
       console.log("xxxxx Toquen expirado xxxxxxxxx");
       return res.status(401).send({ message: "El token ha expirado" });
     }
+
     var query = { token: token, status: "enable" };
     console.log("this is the query", query);
     const isAllowed = (role) => allowed.indexOf(role) > -1;
+
     Users.findOne(query, function (err, user) {
       if (err) {
         console.log("Error al buscar");
@@ -101,11 +106,13 @@ exports.ensureAuthenticated = function (...allowed) {
 
 exports.ensureAuthenticatedForRemote = function (...allowed) {
   return (req, res, next) => {
+
     if (!req.headers.authorization) {
       return res
         .status(403)
         .send({ message: "Tu petición no tiene cabecera de autorización" });
     }
+
     var token = req.headers.authorization.split(" ")[1];
 
     console.log("verificando token para servicio remoto");
