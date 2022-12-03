@@ -161,7 +161,14 @@ function updateTokenUser(query, token) {
 
 function updateRegistrationTokenFCM(query, registrationToken) {
   console.log("updating registration token", registrationToken);
-  if (registrationToken === null || registrationToken === undefined) return;
+  if (
+    registrationToken === null ||
+    registrationToken === undefined ||
+    registrationToken === "null"
+  ) {
+    return;
+  }
+
   return new Promise((resolve, reject) => {
     Usuario.updateOne(
       query,
@@ -489,19 +496,27 @@ exports.logout = async function (req, res) {
 exports.SigUpOrLogin = function (req, res) {
   console.log("consultando correo para " + req.params.email);
   let data = req.body;
-  const registrationToken = data.registrationToken
-    ? data.registrationToken
-    : null;
-  // console.log(data.url)
+
+  const registrationToken =
+    data.registrationToken !== null &&
+    data.registrationToken !== undefined &&
+    data.registrationToken !== "null"
+      ? data.registrationToken
+      : null;
+
   console.log("this is registrationToken", registrationToken);
+
   var query = { email: data.email };
   let name = uuid.v4() + ".jpg";
+
   if (data.logo) {
     let namePath = pathImageLogo + name;
     let namePhoto = saveImageToDisk(data.logo.data.url, namePath);
   }
+
   data.logo = String(name);
   console.log("@@@@@@@ name phto @@@@" + data.logo);
+
   Usuario.findOne(query, function (err, user) {
     if (err) {
       res.status(500).send(err);
