@@ -197,12 +197,10 @@ exports.verificar_usuario = function (req, res) {
       console.log(err);
       res.send(err);
     } else {
-
       if (user) {
         bcrypt
           .compare(req.params.password, user.password)
           .then(function (samepassword) {
-
             console.log("samepassword", samepassword);
 
             if (samepassword) {
@@ -217,7 +215,6 @@ exports.verificar_usuario = function (req, res) {
                   CompanyModel.findOne(
                     { _id: user.company },
                     function (err, company) {
-
                       if (company) {
                         console.log("sesión iniciada");
                         res.status(200).send({
@@ -249,21 +246,25 @@ exports.verificar_usuario = function (req, res) {
                           .status(500)
                           .send({ message: "No se encuentra la empresa" });
                       }
-
                     }
                   );
                 })
                 .catch((err) => {
+                  console.log("error", err);
+
                   res
                     .status(500)
                     .send({ message: "Problemas actualizando token" });
                 });
             } else {
+              console.log("wrong password");
+
               res.status(500).send({ message: "Contraseña incorrecta" });
             }
           });
       } else {
         console.log("usuario no encontrado");
+
         res.status(500).send({ message: "No se encuentra el usuario" });
       }
     }
