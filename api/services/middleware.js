@@ -62,9 +62,13 @@ exports.ensureAuthenticated = function (...allowed) {
   return (req, res, next) => {
 
     if (!req.headers.authorization) {
-      return res
+      console.log("authorization header missed");
+
+      res
         .status(403)
         .send({ message: "Tu petición no tiene cabecera de autorización" });
+
+      return;
     }
 
     var token = req.headers.authorization.split(" ")[1];
@@ -106,7 +110,6 @@ exports.ensureAuthenticated = function (...allowed) {
 
 exports.ensureAuthenticatedForRemote = function (...allowed) {
   return (req, res, next) => {
-
     if (!req.headers.authorization) {
       return res
         .status(403)
