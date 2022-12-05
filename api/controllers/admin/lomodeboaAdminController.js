@@ -266,7 +266,7 @@ exports.upload = function (req, res) {
       console.log("archivo subido ", pathImageLogo + nombreAleatorio);
 
       if (req.body.typeDoc) {
-        convertImage([pathImageLogo + nombreAleatorio], 300, null, 50);
+        convertImage([pathImageLogo + nombreAleatorio], 400, null, 80);
       } else {
         convertImage([pathImageLogo + nombreAleatorio], 100, 100, 80);
       }
