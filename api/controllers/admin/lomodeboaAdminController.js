@@ -232,7 +232,7 @@ async function convertImage(images, width, height = Jimp.AUTO, quality) {
   await Promise.all(
     images.map(async (imgPath) => {
       const image = await Jimp.read(imgPath);
-      image.resize(width, height);
+      image.resize(width, Jimp.AUTO);
       image.quality(quality);
       image.writeAsync(imgPath);
       console.log("imagen convertida");
