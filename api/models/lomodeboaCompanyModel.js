@@ -33,6 +33,10 @@ CompanySchema = new Schema({
     },
     file_name: String,
   },
+  is_driver: {
+    type: Boolean,
+    default: false
+  },
   driving_license: {
     number: String,
     valid: {

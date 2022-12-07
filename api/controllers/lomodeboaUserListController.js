@@ -677,6 +677,7 @@ function createCompanie(data, idUser, comp) {
       gender: comp.gender,
       domain: comp.domain,
       birthday: comp.birthday,
+      is_driver: false,
       messages: false,
       country: comp.country,
       timezones: timezones,
