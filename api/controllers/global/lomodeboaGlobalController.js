@@ -124,15 +124,14 @@ exports.getNextToursAllCompanies = function (req, res) {
         console.log("Numero de tours resultado :" + len);
         let tracks = [];
         _.each(data, (tour) => {
-          // tour.company.logo = frontend + tour.company.logo;
+          console.log("++++++")
+           tour.company.logo = commonCompany.composeLogo(tour.company.logo);
           // let amountSeatsUnity = tour.unity ? getAoumntSeatsUnity(tour.unity.seats) : 0;
           let comp = JSON.parse(JSON.stringify(tour.id_company));
           // let logo = frontend + comp.logo;
           // comp.logo = logo;
           _.each(tour.route.tracks, (trk) => {
             let track = JSON.parse(JSON.stringify(trk));
-            let logo = "";
-            // logo = frontend + tour.id_company.logo;
             track.company = comp;
             track.idTour = tour._id;
             const isActiveSaleInternet = trk.prices.types[1].active;
@@ -244,8 +243,8 @@ exports.getAllNextTours = function (req, res) {
         let tracks = [];
         _.each(data, (tour) => {
           let comp = JSON.parse(JSON.stringify(tour.id_company));
-          let logo = frontend + comp.logo;
-          comp.logo = logo;
+          //let logo = comp.logo;
+          //comp.logo = logo;
           let amountSeatsUnity = tour.unity
             ? getAoumntSeatsUnity(tour.unity.seats)
             : 0;
@@ -390,10 +389,13 @@ exports.getProfile = function (req, res) {
     if (err) {
       res.status(500).send({ message: err });
     } else {
+
       const preferences = commonCompany.formatPreferences(company.preferences);
+
       const ratingDonate = commonCompany.formatLevelUser(
         company.ranking_donate.ranking
       );
+
       const levelDriver = commonCompany.formatLevelDriver(
         company.ranking_driver.total
       );

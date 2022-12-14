@@ -15,6 +15,9 @@ const helpers = require("./helpers");
 var frontend = config.URLWEB;
 var clientController = require("../controllers/lomodeboaClientController");
 
+const commonTours = require("./tours/common");
+const commonCompany = require("./company/common");
+
 function changeDateToDayDecember2019(date, who) {
   console.log("changeDateToDayDecember2019 date:" + date);
   if (!who) {
@@ -417,13 +420,12 @@ exports.getOneTourNext = function (req, res) {
 
           const tour = result[0];
 
-          console.log("----------", tour)
+          console.log("----------", tour);
 
-          if(tour === undefined) {
+          if (tour === undefined) {
             res.send({});
             return;
           }
-
 
           const utcDeparture = tour.route.stops[0].timezone.zoneName;
           const departure = moment(
@@ -456,6 +458,9 @@ exports.getOneTour = function (req, res) {
   console.log(addViews);
   data.client == data.client || "none";
   let filter = [{ _id: data.id }];
+
+  const trackId = data.trackId ? data.trackId : 0;
+
   Tour.findOne({
     $and: filter,
   })
@@ -501,10 +506,25 @@ exports.getOneTour = function (req, res) {
             " client ",
             data.client
           );
+
           if (addViews && !isOwner) {
             updateCounterViewsInTour(data.id, 1);
           }
-          res.send(tour);
+
+          const tourFormated = {
+            ...tour._doc,
+            dapartureDate: commonTours.formatDepartureDate(tour.shortdate),
+            bktg: commonTours.populateBookings(tour.seats),
+            userPreferences: commonCompany.formatPreferences(
+              tour.id_company.preferences
+            ),
+            automatic: commonTours.formatAutomatic(tour.automatic_booking),
+            trackInTour: commonTours.getTrackInTour(tour.route.tracks, trackId),
+          };
+
+          console.log(tourFormated);
+
+          res.send(tourFormated);
         } else {
           res.send({});
         }
@@ -1229,17 +1249,35 @@ var findTrack = function (tourId, trackId, isGlobal = false) {
         else {
           try {
             //console.log(tours)
+            //
+            const certifications = commonCompany.formatCertificatons({
+              email: tours.id_company.email,
+              phone: tours.id_company.phone,
+              identification: tours.id_company.idetification_document,
+              license: tours.id_company.driving_license,
+            });
+
             let track = JSON.parse(JSON.stringify(tours.route.tracks[trackId]));
             track.unity = tours.unity;
-            track.company = tours.id_company;
+
+            track.company = {
+              ...commonCompany.formatCompany(tours.id_company),
+              certifications,
+            };
+
             track.driver = tours.driver;
-            track.company.logo = frontend + tours.company.logo;
             track.isActiveSaleInternet = track.prices.types[1].active;
             track.route = tours.route;
             track.automatic_booking = tours.automatic_booking;
+
+            track.departureDate = commonTours.formatDepartureDate(
+              track.shortdate
+            );
+
             const utcDeparture = track.lugar_origen.timezone
               ? track.lugar_origen.timezone.zoneName
               : "America/Guayaquil";
+
             const nowDate = moment().tz(utcDeparture).format("YYYY-MM-DD");
             let nowTime = moment().tz(utcDeparture).format("HH:mm").toString();
             let dateDepartureTour = track.shortdate;

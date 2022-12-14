@@ -6,15 +6,13 @@ moment.locale("es");
 function formatCompany(company) {
   const isNewUser = company.ranking.total > 0;
 
-  const logo =
-    company.logo == urlweb ? urlweb + "company_default.svg" : company.logo;
-
   return {
-    ...company,
-    logo,
+    ...(company._doc ? company._doc : company),
+    logo: composeLogo(company.logo),
     isNewUser,
     ratingDonate: formatLevelUser(company.ranking_donate.ranking),
     preferences: company.preferences ? getPrefereces(company.preferences) : {},
+    birthday: getBirthDay(company.birthday),
   };
 }
 
@@ -207,8 +205,15 @@ function formatCertificatons(val) {
 }
 
 function composeLogo(url) {
+  url = url === "" ? urlweb : url;
+  console.log("u", url)
   let logo = url == urlweb ? urlweb + "company_default.svg" : urlweb + url;
+  console.log(logo)
   return logo;
+}
+
+function getBirthDay(birthday) {
+  return moment().diff(moment(birthday, "DD-MM-YYYY"), "years") + " años";
 }
 
 exports.formatCompany = formatCompany;

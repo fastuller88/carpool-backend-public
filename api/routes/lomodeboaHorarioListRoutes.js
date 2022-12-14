@@ -135,7 +135,6 @@ module.exports = function (app) {
     .route("/lomodeboa/schedule/find/tours/getone/next")
     .post(lomodeboaHorarioListControllers.getOneTourNext);
 
-
   // buscar todos los tours-tickets de una empresa por filtros
   app
     .route("/lomodeboa/admin/tickets/find")

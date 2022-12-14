@@ -15,6 +15,8 @@ const helpers = require('./helpers');
 var frontend = config.URLWEB;
 
 
+const commonTours = require("./tours/common");
+const commonCompany = require("./company/common");
 
 exports.searchSchedulesPackages = function(req, res) {
   console.log('Intentando recuperar horarios para todas envio de encomiendas');
@@ -618,10 +620,29 @@ var findTrack = function(tourId, trackId, isGlobal = false) {
           try {
             //console.log(tours)
             let track = JSON.parse(JSON.stringify(tours.route.tracks[trackId]));
+
+
             track.unity = tours.unity;
             track.company = tours.id_company;
+
+            const certifications = commonCompany.formatCertificatons({
+              email: tours.id_company.email,
+              phone: tours.id_company.phone,
+              identification: tours.id_company.idetification_document,
+              license: tours.id_company.driving_license,
+            });
+
+            track.company = {
+              ...commonCompany.formatCompany(tours.id_company),
+              certifications,
+            };
+
+            track.departureDate = commonTours.formatDepartureDate(
+              track.shortdate
+            );
+
             track.driver = tours.driver;
-            track.company.logo = frontend + tours.company.logo;
+            //track.company.logo = frontend + tours.company.logo;
             track.isActiveSaleInternet = track.prices.types[1].active;
             track.route = tours.route;
             track.automatic_booking = tours.automatic_booking;
@@ -632,10 +653,12 @@ var findTrack = function(tourId, trackId, isGlobal = false) {
             let dateDepartureTour = track.shortdate;
             let timeDepartureTour = track.departure;
             const isAviableToSale = isGlobal ? track.isActiveSaleInternet : true;
+
             if ((isAviableToSale && nowDate == dateDepartureTour && nowTime <= timeDepartureTour) || (nowDate < dateDepartureTour))
               resolve(track);
             else
               reject("El tour ya no esta disponible");
+
           } catch (err) {
             console.log(err)
             reject(err);
