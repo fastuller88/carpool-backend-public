@@ -150,7 +150,7 @@ function getTrackInTour(tracks, idTrack) {
 
   const departure = lineTour[0];
   const arrival = lineTour[lineTour.length - 1];
-  const stops = [];
+  let stops = [];
 
   if (lineTour.length > 1) {
     stops = _.filter(lineTour, (stop, index) => {
