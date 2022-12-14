@@ -3,7 +3,6 @@ const URL_IMAGES = process.env.URL_IMAGES;
 moment.locale("es");
 
 function formatteTours(tours) {
-  console.log("Formating tours");
   return tours.map((tour) => formattTour(tour));
 }
 
@@ -34,7 +33,7 @@ function formattTour(tour) {
     isOnlyPassengers,
     descriptionPassenger,
     amountFree,
-    arrivalTime
+    arrivalTime,
   };
 }
 
@@ -54,8 +53,11 @@ function getDesPassenger(val) {
 }
 
 const getTotal = (isPackage, tour) => {
+  console.log("price========>", tour.packages);
   return isPackage
-    ? tour.packages.folder.price * 1
+    ? tour.packages.folder.total > 0
+      ? tour.packages.folder.price
+      : tour.packages.box.price
     : tour.prices.types[0].types.adult.value;
 };
 
@@ -64,7 +66,6 @@ function checkIsDriver(modalTour) {
 }
 
 function checkIsPackage(modalTour) {
-  console.log("========", modalTour);
   const isDriver = !modalTour.includes("-user");
 
   if (isDriver) {
@@ -91,11 +92,7 @@ function formattedDate(date) {
 function formattedTime(time) {
   return time.split(":")[0] + ":" + time.split(":")[1];
 }
-function getTotalPackage() {
-  let totalValPack = this.tour.packages.folder.price * 1;
-  // console.log(this.tour.packages.box.price)
-  return totalValPack;
-}
+
 function getTimeArrived(val) {
   return val.substring(0, 5);
 }

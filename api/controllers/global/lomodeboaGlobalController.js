@@ -11,6 +11,7 @@ const config = require("../../../config");
 var frontend = config.URLWEB;
 
 const commonTours = require("../tours/common");
+const commonCompany = require("../company/common");
 
 exports.listAllCompanies = function (req, res) {
   console.log("Intentando recuperar empresas GLOBAL");
@@ -77,9 +78,24 @@ function isCancelled(track, bookingTracks) {
 exports.getNextToursAllCompanies = function (req, res) {
   console.log("Intentando recuperar tours de todas las empresas GLOBAL");
   const data = req.body;
+  const next = data.next;
+
+  let date_salida = "";
+  let date_end = "";
+
+  //TODO: CAMBIAR POR UTC DINAMICO DE LA EMPRESA
+  const utcDeparture = "America/Guayaquil";
+  const nowDate = moment().tz(utcDeparture).format("YYYY-MM-DD");
+
+  if (next) {
+    date_salida = moment().tz(utcDeparture).format("DD-MM-YYYY");
+    date_end = moment().tz(utcDeparture).add("30", "days").format("DD-MM-YYYY");
+  } else {
+    date_salida = data.departure;
+    date_end = data.dateEnd;
+  }
+
   let isGlobal = data.global ? true : false;
-  let date_salida = data.departure;
-  let date_end = data.dateEnd;
   let resultado_horarios = [];
   let horaSalida = "00:00";
   console.log("obteniendo tour desde ", date_salida, "hasta ", date_end);
@@ -326,9 +342,16 @@ exports.getAllNextTours = function (req, res) {
 
         const toursFromatted = commonTours.formatteTours(resultado_ordenado);
 
-        console.log(toursFromatted)
+        const toursCompanyFromatted = toursFromatted.map((tour) => {
+          return {
+            ...tour,
+            company: commonCompany.formatCompany(tour.company),
+          };
+        });
 
-        res.send(toursFromatted);
+        //console.log(toursFromatted)
+
+        res.send(toursCompanyFromatted);
       }
     });
 };
@@ -367,13 +390,38 @@ exports.getProfile = function (req, res) {
     if (err) {
       res.status(500).send({ message: err });
     } else {
+      const preferences = commonCompany.formatPreferences(company.preferences);
+      const ratingDonate = commonCompany.formatLevelUser(
+        company.ranking_donate.ranking
+      );
+      const levelDriver = commonCompany.formatLevelDriver(
+        company.ranking_driver.total
+      );
+
+      const since = moment(company.since).format("MMMM YYYY");
+
+      const ages =
+        moment().diff(moment(company.birthday, "DD-MM-YYYY"), "years") +
+        " años";
+
+      const totalTours = `${
+        company.total_tours
+      } ${commonCompany.formatAmoutTours(company.total_tours)}`;
+
+      const certifications = commonCompany.formatCertificatons({
+        email: company.email,
+        phone: company.phone,
+        identification: company.idetification_document,
+        license: company.driving_license
+      });
+
       let profile = {
         name: company.name,
         birthday: company.birthday,
         bio: company.bio,
         since: company.date_created,
-        preferences: company.preferences,
-        avatar: company.logo,
+        preferences: preferences,
+        avatar: commonCompany.composeLogo(company.logo),
         certifications: {
           phone: company.phone.valid,
           email: company.email.valid,
@@ -388,7 +436,14 @@ exports.getProfile = function (req, res) {
         phone: company.phone,
         email: company.email,
         total_tours: company.total_tours,
+        ratingDonate,
+        levelDriver,
+        since,
+        ages,
+        totalTours,
+        certificationsFormat: certifications
       };
+
       res.status(200).send(profile);
     }
   });
