@@ -228,7 +228,7 @@ exports.getReceivedRatesByUserId = function (req, res) {
           res.status(200).send({
             code: answerCodes.OK.code,
             message: answerCodes.OK.message,
-            data: comments.reverse().map((el) => {
+            data: comments.comment.reverse().map((el) => {
               return {
                 ...el,
                 ratingWords: commonRatings.getRatingWords(el.ranking),
