@@ -230,7 +230,7 @@ exports.getReceivedRatesByUserId = function (req, res) {
             message: answerCodes.OK.message,
             data: comments.comment.reverse().map((el) => {
               return {
-                ...el,
+                ...el._doc ? el._doc : el,
                 ratingWords: commonRatings.getRatingWords(el.ranking),
                 logo: commonCompany.composeLogo(el.company_who_comment.logo),
               };
