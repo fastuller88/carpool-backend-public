@@ -206,14 +206,20 @@ function formatCertificatons(val) {
 
 function composeLogo(url) {
   url = url === "" ? urlweb : url;
-  console.log("u", url)
   let logo = url == urlweb ? urlweb + "company_default.svg" : urlweb + url;
-  console.log(logo)
   return logo;
 }
 
 function getBirthDay(birthday) {
   return moment().diff(moment(birthday, "DD-MM-YYYY"), "years") + " años";
+}
+
+function getFriendlyDateAndHour(val) {
+  return (
+    moment(val).format("ddd DD MMM YYYY") +
+    " a las " +
+    moment(val).format("HH:mm")
+  );
 }
 
 exports.formatCompany = formatCompany;
@@ -223,3 +229,4 @@ exports.formatLevelDriver = getLevelDriver;
 exports.formatAmoutTours = getWordsTours;
 exports.formatCertificatons = formatCertificatons;
 exports.composeLogo = composeLogo;
+exports.getFriendlyDateAndHour = getFriendlyDateAndHour;

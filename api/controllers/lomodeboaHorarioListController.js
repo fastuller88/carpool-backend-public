@@ -375,6 +375,7 @@ exports.getOneTourNext = function (req, res) {
       id_company: data.companyId,
       active: true,
       cancelled: false,
+      modal_tour: { $in: ["passangers", "packages", "passangers-packages"] },
     },
   ];
 
@@ -407,20 +408,32 @@ exports.getOneTourNext = function (req, res) {
           .send({ message: "Error al crear buscar horarios: ${err}" });
       } else {
         if (tours) {
+          //console.log(tours);
           let result = _.filter(tours, (tour) => {
             const utcDeparture = tour.route.stops[0].timezone
               ? tour.route.stops[0].timezone.zoneName
               : "America/Guayaquil";
             let nowDate = moment().tz(utcDeparture);
-            console.log(moment(nowDate).isBefore(moment(tour.date)));
+            //console.log(moment(nowDate).format(), moment(tour.date).format())
+            //console.log(moment(nowDate).isBefore(moment(tour.date)));
             return (
               moment(nowDate).isBefore(moment(tour.date)) && !tour.cancelled
             );
           });
 
-          const tour = result[0];
+          //const tour = _.sortBy(tours, "date").reverse()[0];
 
-          console.log("----------", tour);
+          //const tour = _.sortBy(tours, function (item) {
+          //return -moment(item.shortdate, "YYYY-MM-DD").unix(); // parse date with moment >> format to UNIX timestamp
+          //})[0];
+
+
+          //console.log("----------", tour);
+
+          let tour =  sortByKey(result, 'shortdate');
+          //console.log(tour)
+          tour = tour[0];
+
 
           if (tour === undefined) {
             res.send({});
