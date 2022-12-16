@@ -405,35 +405,22 @@ exports.getOneTourNext = function (req, res) {
       if (err) {
         res
           .status(500)
-          .send({ message: "Error al crear buscar horarios: ${err}" });
+          .send({ message: `Error al buscar next tour: ${err}`});
       } else {
         if (tours) {
-          //console.log(tours);
           let result = _.filter(tours, (tour) => {
             const utcDeparture = tour.route.stops[0].timezone
               ? tour.route.stops[0].timezone.zoneName
               : "America/Guayaquil";
             let nowDate = moment().tz(utcDeparture);
-            //console.log(moment(nowDate).format(), moment(tour.date).format())
-            //console.log(moment(nowDate).isBefore(moment(tour.date)));
+
             return (
               moment(nowDate).isBefore(moment(tour.date)) && !tour.cancelled
             );
           });
 
-          //const tour = _.sortBy(tours, "date").reverse()[0];
-
-          //const tour = _.sortBy(tours, function (item) {
-          //return -moment(item.shortdate, "YYYY-MM-DD").unix(); // parse date with moment >> format to UNIX timestamp
-          //})[0];
-
-
-          //console.log("----------", tour);
-
-          let tour =  sortByKey(result, 'shortdate');
-          //console.log(tour)
+          let tour = sortByKey(result, "shortdate");
           tour = tour[0];
-
 
           if (tour === undefined) {
             res.send({});
@@ -448,6 +435,7 @@ exports.getOneTourNext = function (req, res) {
           const nowDate = moment().tz(utcDeparture);
           tour.active = nowDate.isBefore(departure);
           const isOwner = data.client == tour.id_company._id;
+
           console.log(
             "recuperado: ",
             tour._id,
