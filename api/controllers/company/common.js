@@ -224,7 +224,7 @@ function getFriendlyDateAndHour(val) {
 
 exports.formatCompany = formatCompany;
 exports.formatPreferences = getPrefereces;
-exports.formatLevelUser = getDescriptionLevel;
+exports.formatLevelUser = formatLevelUser;
 exports.formatLevelDriver = getLevelDriver;
 exports.formatAmoutTours = getWordsTours;
 exports.formatCertificatons = formatCertificatons;
