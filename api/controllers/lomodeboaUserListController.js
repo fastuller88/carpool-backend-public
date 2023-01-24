@@ -27,7 +27,12 @@ let pathImageLogo = process.env.PATH_IMAGE_LOGO;
 var fs = require("fs");
 var https = require("https");
 
-Usuario = mongoose.model("Users");
+const Usuario = mongoose.model("Users");
+const Comment = mongoose.model("Comments");
+const Donate = mongoose.model("Donate");
+const Messages = mongoose.model("Messages");
+const External = mongoose.model("External_Booking");
+const Tours = mongoose.model("Tours");
 
 let CompanyModel = mongoose.model("Companies_");
 
@@ -470,6 +475,67 @@ exports.updateUser = function (req, res) {
       res.status(200).send({ message: "OK", user: user });
     }
   });
+};
+
+exports.deleteAccount = async function (req, res) {
+  //TODO: check user has pending tours
+  console.log("delete user's data");
+
+  const data = req.body.data;
+  const userId = req.body.userId;
+  const companyId = req.body.companyId;
+
+  try {
+    const comments = await Comment.deleteOne({ company: companyId });
+
+    console.log("comments deleted", comments);
+
+    const companyWhoComment = await Comment.updateMany(
+      {},
+      { $pull: { comment: { company_who_comment: companyId } } }
+    );
+
+    console.log("company who comment pulled", companyWhoComment);
+
+    const messages = await Messages.deleteMany({
+      $or: [{ receiver: companyId }, { sender: companyId }],
+    });
+
+    console.log("messages deleted", messages);
+
+    const external = await External.deleteMany({
+      "client.company": companyId,
+    });
+
+    console.log("external booking deleted", external);
+
+    const tours = await Tours.deleteMany({
+      id_company: companyId,
+    });
+
+    console.log("tours deleted", tours);
+
+    const company = await CompanyModel.deleteOne({
+      _id: companyId,
+    });
+
+
+    const user = await Usuario.deleteOne({
+      company: companyId,
+    });
+
+    console.log("user deleted", user);
+
+    res.status(200).send({ message: "OK" });
+  } catch (err) {
+    res.status(500).send({ message: err });
+    console.log(err);
+  }
+
+  //Usuario.find(query, function (err, users) {
+  //if (err) res.status(500).send(err);
+  //res.status(200).send(users);
+  //});
 };
 
 exports.logout = async function (req, res) {

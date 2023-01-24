@@ -7,6 +7,14 @@ module.exports = function (app) {
 
   app.route("/lomodeboa/loginfb").post(lomodeboaUserListController.loginFB);
 
+  // delete account all data of a user
+  app
+    .route("/lomodeboa/admin/account/delete")
+    .post(
+      middleware.ensureAuthenticated(roles.admin),
+      lomodeboaUserListController.deleteAccount
+    );
+
   //Reset Password with token
   app
     .route("/lomodeboa/user/auth/reset")
