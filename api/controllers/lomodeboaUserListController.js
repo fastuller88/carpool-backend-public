@@ -526,16 +526,13 @@ exports.deleteAccount = async function (req, res) {
 
     console.log("user deleted", user);
 
+    //TODO: delete documents and profile images
+
     res.status(200).send({ message: "OK" });
   } catch (err) {
     res.status(500).send({ message: err });
     console.log(err);
   }
-
-  //Usuario.find(query, function (err, users) {
-  //if (err) res.status(500).send(err);
-  //res.status(200).send(users);
-  //});
 };
 
 exports.logout = async function (req, res) {

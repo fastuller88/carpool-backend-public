@@ -345,10 +345,10 @@ function getBody(item) {
       title = "Aceptación de encomienda al viajero " + item.sender.name;
       break;
     case "ID_VAL_SUCCESS":
-      title = "Aceptación del doc. indetidad";
+      title = "Aceptación del doc. identidad";
       break;
     case "ID_VAL_REJECT":
-      title = "Desaprobación del doc. indetidad";
+      title = "Desaprobación del doc. identidad";
       break;
     case "LICENSE_VAL_SUCCESS":
       title = "Aceptación de la licencia de conducir";

@@ -4,7 +4,7 @@ let urlweb = URL_IMAGES;
 moment.locale("es");
 
 function formatCompany(company) {
-  const isNewUser = company.ranking.total > 0;
+  const isNewUser = company.ranking.total === 0;
 
   return {
     ...(company._doc ? company._doc : company),
