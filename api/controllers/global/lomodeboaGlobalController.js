@@ -259,6 +259,7 @@ exports.getAllNextTours = function (req, res) {
             track.time_start = tour.departure;
             track.comment = tour.comment;
             track.unity = tour.unity;
+            track.modal_meeting = tour.modal_meeting;
             track.driver = tour.driver;
             track.sales = { local: 0.0, internet: 0.0, point: 0.0 };
             track.id_company = tour.id_company;

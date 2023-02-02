@@ -108,6 +108,10 @@ var TourSchema = new Schema({
         type: String,
         default: "passangers"
     },
+    modal_meeting: {
+        type: String,
+        default: "meeting"
+    },
     money_seat: {
         type: Boolean,
         default: false,

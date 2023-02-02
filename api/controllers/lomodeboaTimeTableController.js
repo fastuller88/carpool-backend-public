@@ -233,6 +233,7 @@ var configTours = function(data) {
             modal_data: data.modaldata,
             money_seat: data.money,
             money_package: data.moneyForPackages,
+            modal_meeting: data.modalMeeting,
             modal_tour: data.modalTour,
             packages: data.packages
           };

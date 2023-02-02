@@ -177,7 +177,7 @@
   "PHONE_MANUAL_VAL_REQUEST": {
     "code": "400",
     "subject": "Validación de teléfono",
-    "message": "Para validar tu teléfono da click en el siguiente enlace: ",
+    "message": "Para validar tu teléfono da click en el siguiente enlace. Algunos teléfonos bloquean los enlances de números no registrados, para solucionarlo regístralo y el enlace se activará",
     "function": "fillContetManualPhone"
   },
   "PHONE_MANUAL_VAL_SUCCESS": {
