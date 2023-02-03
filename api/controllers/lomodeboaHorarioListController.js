@@ -428,10 +428,7 @@ exports.getOneTourNext = function (req, res) {
           }
 
           const utcDeparture = tour.route.stops[0].timezone.zoneName;
-          const departure = moment(
-            tour.shortdate + " " + tour.departure,
-            "YYYY-MM-DD HH:mm"
-          ).tz(utcDeparture);
+          const departure = moment(tour.date);
           const nowDate = moment().tz(utcDeparture);
           tour.active = nowDate.isBefore(departure);
           const isOwner = data.client == tour.id_company._id;
@@ -492,10 +489,7 @@ exports.getOneTour = function (req, res) {
       } else {
         if (tour) {
           const utcDeparture = tour.route.stops[0].timezone.zoneName;
-          const departure = moment(
-            tour.shortdate + " " + tour.departure,
-            "YYYY-MM-DD HH:mm"
-          ).tz(utcDeparture);
+          const departure = moment(tour.date);
           const nowDate = moment().tz(utcDeparture);
 
           console.log("===============================================")
