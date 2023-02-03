@@ -497,6 +497,12 @@ exports.getOneTour = function (req, res) {
             "YYYY-MM-DD HH:mm"
           ).tz(utcDeparture);
           const nowDate = moment().tz(utcDeparture);
+
+          console.log("===============================================")
+          console.log("departure", departure);
+          console.log("nowDate", nowDate);
+          console.log("===============================================")
+
           tour.active = nowDate.isBefore(departure);
           const isOwner = data.client == tour.id_company._id;
           console.log(
