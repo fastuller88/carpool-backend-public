@@ -42,6 +42,9 @@ exports.reset_password_token = function (req, res) {
   var token = req.body.token;
   const isNew = req.body.isNew;
   console.log("reseting password", token, isNew);
+  token = token.split("?device")[0];
+  token = token.split("?registrationToken")[0];
+  console.log("edited token", token);
   var query = { reset_password_token: token };
   Usuario.find(query, function (err, user) {
     if (err) res.send(err);
