@@ -39,9 +39,9 @@ let CompanyModel = mongoose.model("Companies_");
 exports.reset_password_token = function (req, res) {
   var isUserValid = false;
   var isTokenValid = false;
-  var mensaje = "Nada";
   var token = req.body.token;
   const isNew = req.body.isNew;
+  console.log("reseting password", token, isNew);
   var query = { reset_password_token: token };
   Usuario.find(query, function (err, user) {
     if (err) res.send(err);
