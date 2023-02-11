@@ -215,10 +215,11 @@ function getBirthDay(birthday) {
 }
 
 function getFriendlyDateAndHour(val) {
+  const utcDeparture = "America/Guayaquil";
   return (
-    moment(val).format("ddd DD MMM YYYY") +
+    moment(val).tz(utcDeparture).format("ddd DD MMM YYYY") +
     " a las " +
-    moment(val).format("HH:mm")
+    moment(val).tz(utcDeparture).format("HH:mm")
   );
 }
 
