@@ -66,12 +66,11 @@ exports.changeModalUser = function (req, res) {
   let idCompany = req.body.idCompany;
   const isDriver = req.body.isDriver ? req.body.isDriver : false;
 
-
-  console.log("wft", req.body)
+  console.log("wft", req.body);
 
   if (!idCompany) {
-      res.status(500).send({ message: "Error updating company no idCompany" });
-      return;
+    res.status(500).send({ message: "Error updating company no idCompany" });
+    return;
   }
 
   Company.updateOne(
@@ -82,16 +81,15 @@ exports.changeModalUser = function (req, res) {
         console.log("Error updating modal user: " + err.toString());
         res.send(err);
       } else {
-          console.log("modal user upated")
-          res.status(200).send({
-            code: answerCodes.OK.code,
-            message: answerCodes.OK.message,
-            data: { is_driver: isDriver }
-          });
+        console.log("modal user upated");
+        res.status(200).send({
+          code: answerCodes.OK.code,
+          message: answerCodes.OK.message,
+          data: { is_driver: isDriver },
+        });
       }
     }
   );
-
 };
 
 exports.phoneManualValidationRequest = function (req, res) {
@@ -116,7 +114,7 @@ exports.phoneManualValidationRequest = function (req, res) {
           let phone = comp.phone.number.toString();
           phone = comp.phone.dialcode + phone.replace(/ /g, "").substring(1);
           urlReq += "?token=" + token;
-          let text = `Bienvenido%20a%20Kombicar,%20para%20validar%20tu%20%20teléfono%20click%20en%20el%20enlace%20${urlReq}`;
+          let text = `Para%20validar%20tu%20tel%C3%A9fono%20da%20click%20en%20el%20siguiente%20enlace.%20Algunos%20tel%C3%A9fonos%20bloquean%20los%20enlances%20de%20n%C3%BAmeros%20no%20registrados%2C%20para%20solucionarlo%20reg%C3%ADstralo%20y%20el%20enlace%20se%20activar%C3%A1%20${urlReq}`;
           const whatsappDeepLink = `https://api.whatsapp.com/send?phone=${phone}&text=${text}`;
           var cuerpoMail = {
             destinatario: config.VALIDATION_EMAIL,
