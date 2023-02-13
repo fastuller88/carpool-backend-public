@@ -42,10 +42,10 @@ function getDescriptionLevel(level) {
   const description = "Insignia de protector";
 
   const love = [
-    { text: "Conocido", color: "textpres3", description: description },
-    { text: "Amigo", color: "yellowalg", description: description },
-    { text: "Familia", color: "gold", description: description },
-    { text: "Guardián", color: "guardian", description: description },
+    { text: "Conocido", color: "userLevel1", description: description },
+    { text: "Amigo", color: "userLevel2", description: description },
+    { text: "Familia", color: "userLevel3", description: description },
+    { text: "Guardián", color: "userLevel4", description: description },
   ];
 
   return love[level];

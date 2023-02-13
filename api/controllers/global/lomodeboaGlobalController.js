@@ -100,9 +100,6 @@ exports.getNextToursAllCompanies = function (req, res) {
   let horaSalida = "00:00";
   console.log("obteniendo tour desde ", date_salida, "hasta ", date_end);
 
-  //TODO: CAMBIAR POR UTC DINAMICO DE LA EMPRESA
-  const utcDeparture = "America/Guayaquil";
-  const nowDate = moment().tz(utcDeparture).format("YYYY-MM-DD");
   let dateEndConvert = moment(date_end, "DD-MM-YYYY").format("YYYY-MM-DD");
   // let filter = { "shortdate": nowDate }
   let filter = {
@@ -137,6 +134,7 @@ exports.getNextToursAllCompanies = function (req, res) {
             const isActiveSaleInternet = trk.prices.types[1].active;
             track.isActiveSaleInternet = isActiveSaleInternet;
             track.hasUnity = tour.unity ? true : false;
+            track.modal_tour = tour.modal_tour;
             const utcDeparture = track.lugar_origen.timezone
               ? track.lugar_origen.timezone.zoneName
               : "America/Guayaquil";
@@ -293,7 +291,9 @@ exports.getAllNextTours = function (req, res) {
               " and is afeter ",
               isAfterTrackDeparture
             );
+
             let isReqTrip = tour.modal_tour.includes("-user");
+
             console.log(
               isReqTrip,
               isSameDay,
@@ -328,7 +328,8 @@ exports.getAllNextTours = function (req, res) {
               let finalAmoutSeats =
                 Number(track.amount_seats_booking) + Number(numberSeatsRequest);
               // console.log("====== Esta disponible======> ", finalAmoutSeats <= amountSeatsUnity)
-              if (finalAmoutSeats <= amountSeatsUnity) {
+              // FIXME: create function just for request 
+              if (finalAmoutSeats <= amountSeatsUnity || isReqTrip) {
                 tracks.push(track);
               }
             }
