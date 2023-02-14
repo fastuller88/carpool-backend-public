@@ -384,10 +384,12 @@ exports.createUserAndCompany = function (req, res) {
   console.log("this is token from phone", registrationTokenFCM);
 
   let name = uuid.v4() + ".jpg";
+
   if (data.logo) {
     let namePath = pathImageLogo + name;
     let namePhoto = saveImageToDisk(data.logo.data.url, namePath);
   }
+
   data.logo = data.logo ? String(name) : "";
   bcrypt
     .hash(data.password, BCRYPT_SALT_ROUNDS)
@@ -521,7 +523,6 @@ exports.deleteAccount = async function (req, res) {
     const company = await CompanyModel.deleteOne({
       _id: companyId,
     });
-
 
     const user = await Usuario.deleteOne({
       company: companyId,
@@ -743,7 +744,7 @@ function createCompanie(data, idUser, comp) {
       gender: comp.gender,
       domain: comp.domain,
       birthday: comp.birthday,
-      is_driver: false,
+      is_driver: null,
       messages: false,
       country: comp.country,
       timezones: timezones,
