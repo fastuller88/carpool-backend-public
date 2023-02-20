@@ -6,7 +6,6 @@ const config = require("../../../config");
 var frontend = config.URLWEB;
 
 exports.getTours = async function (req, res) {
-
   console.log("Intentando recuperar tours de todas las empresas GLOBAL");
   const data = req.body;
   let startDate = data.departure;

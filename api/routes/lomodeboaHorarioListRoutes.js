@@ -5,6 +5,15 @@ module.exports = function (app) {
   var lomodeboaHorarioListControllers = require("../controllers/lomodeboaHorarioListController");
   var lomodeboaPackagesController = require("../controllers/lomodeboaPackagesController");
 
+  const nextBookedTour = require("../controllers/tours/lomodeboaNextBookedTour");
+
+  app
+    .route("/lomodeboa/tour/nextbookedtour")
+    .post(
+      middleware.ensureAuthenticated(roles.admin),
+      nextBookedTour.getNextBookedTour
+    );
+
   app
     .route("/lomodeboa/admin/booking/pay/packages")
     .post(
