@@ -35,7 +35,7 @@ CompanySchema = new Schema({
   },
   is_driver: {
     type: Boolean,
-    default: false
+    default: false,
   },
   driving_license: {
     number: String,
@@ -225,6 +225,62 @@ CompanySchema = new Schema({
   },
   payout: [],
   cancelled_tours: [],
+  summary_cancellation_mode_driver: {
+    rej_users: {
+      type: Number,
+      default: 0,
+    },
+    cancel_users: {
+      type: Number,
+      default: 0,
+    },
+    rej_boxes: {
+      type: Number,
+      default: 0,
+    },
+    cancel_boxes: {
+      type: Number,
+      default: 0,
+    },
+    rej_folders: {
+      type: Number,
+      default: 0,
+    },
+    cancel_folders: {
+      type: Number,
+      default: 0,
+    },
+    rate_uncancellation_mode_driver: {
+      type: Number,
+      default: 0,
+    },
+    number_positve_reservations_mode_driver: {
+      type: Number,
+      default: 0,
+    },
+  },
+  summary_cancellation_mode_passenger: {
+    seats: {
+      type: Number,
+      default: 0,
+    },
+    boxes: {
+      type: Number,
+      default: 0,
+    },
+    folders: {
+      type: Number,
+      default: 0,
+    },
+    number_positve_reservations_mode_passenger: {
+      type: Number,
+      default: 0,
+    },
+    rate_uncancellation_mode_passenger: {
+      type: Number,
+      default: 0,
+    },
+  },
   accounting: {
     method: { type: Schema.Types.ObjectId, ref: "Accounting_Methods" },
     name: String,

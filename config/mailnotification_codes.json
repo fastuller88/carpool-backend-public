@@ -311,5 +311,29 @@
     "subject": "Has cancelado tu reserva de encomienda ",
     "message": "Tu reserva de encomienda ha sido cancelada. ",
     "function": "fillContetnEmail"
+  },
+  "BOOKING_CANCELLED_USER": {
+    "code": "705",
+    "subject": "Has cancelado tu reservación ",
+    "message": "Has cancelado tu reservación. ",
+    "function": "fillContetnEmail"
+  },
+  "BOOKING_CANCELLED_DRIVER": {
+    "code": "706",
+    "subject": "La reserva ha sido cancelada",
+    "message": "Lo siento mucho 😞 He cancelado mi reserva. ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_CANCELLED_USER": {
+    "code": "707",
+    "subject": "Has cancelado tu envío",
+    "message": "Has cancelado tu envío de encomienda ",
+    "function": "fillContetnEmail"
+  },
+  "CR_BOOKING_CANCELLED_DRIVER": {
+    "code": "708",
+    "subject": "La encomienda ha sido cancelada",
+    "message": "Lo siento mucho 😞 He cancelado mi envío de encomienda. ",
+    "function": "fillContetnEmail"
   }
 }

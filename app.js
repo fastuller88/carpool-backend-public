@@ -24,6 +24,7 @@ Booking = require("./api/models/lomodeboaBookingModel");
 VirtualTransport = require("./api/models/lomodeboaVirtualTransportModel");
 Holiday = require("./api/models/lomodeboaHolidayModel");
 Messages = require("./api/models/messages/lomodeboaMessagesModel");
+Cancellation = require("./api/models/cancellation/lomodeboaCancellationModel");
 // AccountingMethods = require('./api/models/lomodeboaAccountingMethodsModel');
 
 require("./api/models/lomodeboaCompanyModel");
@@ -41,6 +42,7 @@ require("./api/models/externalBooking/lomodeboaPayoutsModel");
 require("./api/models/externalBooking/lomodeboaSalesModel");
 require("./api/models/comments/lomodeboaCommentsModel");
 require("./api/models/donate/lomodeboaDonateModel");
+require("./api/models/cancellation/lomodeboaCancellationModel");
 
 var bodyParser = require("body-parser");
 

@@ -139,13 +139,18 @@ function getTrackInTour(tracks, idTrack) {
   });
 
   lineTour = _.map(lineTour, (trackSecuential) => {
-    let isTrackPartOfPath = isTrackPartOfPathF(trackSecuential, [
-      tracks[idTrack],
-    ]);
 
-    trackSecuential.isTrackPartOfPath = isTrackPartOfPath;
+    if (tracks[idTrack]) {
+      let isTrackPartOfPath = isTrackPartOfPathF(trackSecuential, [
+        tracks[idTrack],
+      ]);
 
-    return trackSecuential;
+      trackSecuential.isTrackPartOfPath = isTrackPartOfPath;
+
+      return trackSecuential;
+    }
+
+    return null;
   });
 
   const departure = lineTour[0];
@@ -161,8 +166,8 @@ function getTrackInTour(tracks, idTrack) {
   return {
     departure,
     arrival,
-    stops
-  }
+    stops,
+  };
 }
 
 function isTrackPartOfPathF(track, tracks) {

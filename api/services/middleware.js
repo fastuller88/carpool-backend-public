@@ -60,7 +60,6 @@ const Users = mongoose.model("Users");
 
 exports.ensureAuthenticated = function (...allowed) {
   return (req, res, next) => {
-
     if (!req.headers.authorization) {
       console.log("authorization header missed");
 
@@ -74,7 +73,12 @@ exports.ensureAuthenticated = function (...allowed) {
     var token = req.headers.authorization.split(" ")[1];
 
     console.log("verificando validez de token para servicio local");
-    var payload = jwt.decode(token, config.SECRET_TOKEN);
+
+    try {
+      var payload = jwt.decode(token, config.SECRET_TOKEN);
+    } catch (err) {
+      return res.status(403).send({ message: err });
+    }
 
     if (payload.exp <= moment().unix()) {
       console.log("xxxxx Toquen expirado xxxxxxxxx");

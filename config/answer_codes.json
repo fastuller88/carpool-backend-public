@@ -33,6 +33,8 @@
     "ID_VAL_FAIL": { "code": "110", "message": "Validación de documento de identidad fallida" },
     "SETTINGS_SMS_NOTFOUND": { "code": "140", "message": "ApiKey o ApiSecret vacío" },
     "SETTINGS_SMS_EMPTYKEYS": { "code": "141", "message": "SMS setting no encontrado" },
+    "CANCELLATION_ERROR": { "code": "150", "message": "Error al crear cancellatio" },
+    "CANCELLATION_UP_ERROR": { "code": "151", "message": "Error al actualizar cancellation" },
     "ERROR_GENERICO": { "code": "9999", "message": "{0}" },
     "PHONE_MANUAL_VAL_SUCCESS": { "code": "105", "message": "Validación de correo teléfono exitosa" },
     "PHONE_MANUAL_VAL_FAIL": { "code": "106", "message": "Validación de correo teléfono fallida" }

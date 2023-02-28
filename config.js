@@ -2,7 +2,7 @@ module.exports = {
     SECRET_TOKEN: process.env.SECRET_TOKEN,
     MINUTES_ALLOW_FINISH_BOOKING: 10,
     HOURS_TO_ACCEPT_BOOKING: { condition: 24, value: 12, default: 0.5 },
-    HOURS_TO_CANCEL: 12,
+    HOURS_TO_CANCEL: 0,
     MINUTES_TO_NOTIFY_CHAT: 2,
     DAYS_EVALUATION_LIFETIME: 7,
     MAX_TOUR_OFFERS_AMOUNT: 6,
