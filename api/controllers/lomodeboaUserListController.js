@@ -6,7 +6,6 @@ var mongoose = require("mongoose");
 const moment = require("moment");
 var mail = require("../services/mail");
 var services = require("../services/");
-var emailCheck = require("email-check");
 var bcrypt = require("bcryptjs");
 var kickbox = require("kickbox")
   .client(
@@ -16,20 +15,12 @@ var kickbox = require("kickbox")
 var BCRYPT_SALT_ROUNDS = 12;
 moment.locale("es");
 var mensajes = require("../services/contentMail");
-var cabecera =
-  '<div style="background:#004fa6"><img src="http://mitierra.sot.gob.ec/static/img/banner_sot_correo.png" /></div>';
 const config = require("../../config");
-var footer = "";
 var frontend = process.env.URL_SIMPLE;
-var url_imagen = frontend + "/static/img";
 let pathImageLogo = process.env.PATH_IMAGE_LOGO;
-
-var fs = require("fs");
-var https = require("https");
 
 const Usuario = mongoose.model("Users");
 const Comment = mongoose.model("Comments");
-const Donate = mongoose.model("Donate");
 const Messages = mongoose.model("Messages");
 const External = mongoose.model("External_Booking");
 const Tours = mongoose.model("Tours");
@@ -37,8 +28,6 @@ const Tours = mongoose.model("Tours");
 let CompanyModel = mongoose.model("Companies_");
 
 exports.reset_password_token = function (req, res) {
-  var isUserValid = false;
-  var isTokenValid = false;
   var token = req.body.token;
   const isNew = req.body.isNew;
   console.log("reseting password", token, isNew);
@@ -486,11 +475,25 @@ exports.deleteAccount = async function (req, res) {
   //TODO: check user has pending tours
   console.log("delete user's data");
 
-  const data = req.body.data;
-  const userId = req.body.userId;
   const companyId = req.body.companyId;
 
   try {
+    const areThereToursActive = await checkIfUserHasPendingTours(companyId);
+
+    if (areThereToursActive) {
+      return res.status(500).send({ message: "The are active tours pending" });
+    }
+
+    const areThereActiveReservations = await checkIfUserHasPendingReservations(
+      companyId
+    );
+
+    if (areThereActiveReservations) {
+      return res
+        .status(500)
+        .send({ message: "The are active reservations pending" });
+    }
+
     const comments = await Comment.deleteOne({ company: companyId });
 
     console.log("comments deleted", comments);
@@ -508,11 +511,11 @@ exports.deleteAccount = async function (req, res) {
 
     console.log("messages deleted", messages);
 
-    const external = await External.deleteMany({
-      "client.company": companyId,
-    });
+    //const external = await External.deleteMany({
+    //"client.company": companyId,
+    //});
 
-    console.log("external booking deleted", external);
+    //console.log("external booking deleted", external);
 
     const tours = await Tours.deleteMany({
       id_company: companyId,
@@ -537,6 +540,134 @@ exports.deleteAccount = async function (req, res) {
     res.status(500).send({ message: err });
     console.log(err);
   }
+};
+
+const checkIfUserHasPendingTours = async (companyId) => {
+  console.log("companyId", companyId);
+  const tours = await Tours.aggregate([
+    {
+      $set: { dateDeparture: { $toDate: "$date" } },
+    },
+    {
+      $match: {
+        id_company: mongoose.Types.ObjectId(companyId),
+        dateDeparture: { $gte: new Date() },
+        cancelled: false,
+      },
+    },
+  ]);
+
+  return tours.length > 0;
+};
+
+const checkIfUserHasPendingReservations = async (companyId) => {
+  const result = await Tours.aggregate([
+    {
+      $facet: {
+        totalUnCancelledSeats: [
+          {
+            $set: { dateDeparture: { $toDate: "$date" } },
+          },
+          {
+            $match: {
+              dateDeparture: { $gte: new Date() },
+              "seats.booking_tracks.main_passanger":
+                mongoose.Types.ObjectId(companyId),
+              "seats.booking_tracks.status": { $ne: "cancelled" },
+              cancelled: false,
+              modal_tour: {
+                $in: ["passangers-packages", "passangers"],
+              },
+            },
+          },
+          { $unwind: "$seats" },
+          { $count: "totalUnCancelledSeats" },
+          { $set: { id: 1 } },
+        ],
+        totalUnCancelledBoxes: [
+          {
+            $set: { dateDeparture: { $toDate: "$date" } },
+          },
+          {
+            $match: {
+              dateDeparture: { $gte: new Date() },
+              "boxes.booking_tracks.main_passanger":
+                mongoose.Types.ObjectId(companyId),
+              "boxex.booking_tracks.status": { $ne: "cancelled" },
+              cancelled: false,
+              modal_tour: {
+                $in: ["passangers-packages", "packages"],
+              },
+            },
+          },
+          { $unwind: "$boxes" },
+          { $count: "totalUnCancelledBoxes" },
+          { $set: { id: 1 } },
+        ],
+        totalUnCancelledFolders: [
+          {
+            $set: { dateDeparture: { $toDate: "$date" } },
+          },
+          {
+            $match: {
+              dateDeparture: { $gte: new Date() },
+              "folders.booking_tracks.status": { $ne: "cancelled" },
+              "folders.booking_tracks.main_passanger":
+                mongoose.Types.ObjectId(companyId),
+              cancelled: false,
+              modal_tour: {
+                $in: ["passangers-packages", "packages"],
+              },
+            },
+          },
+          { $unwind: "$folders" },
+          { $count: "totalUnCancelledFolders" },
+          { $set: { id: 1 } },
+        ],
+      },
+    },
+    {
+      $group: {
+        _id: { id: "$id" },
+        totalUnCancelledSeats: { $first: "$totalUnCancelledSeats" },
+        totalUnCancelledFolders: { $first: "$totalUnCancelledFolders" },
+        totalUnCancelledBoxes: { $first: "$totalUnCancelledBoxes" },
+      },
+    },
+    {
+      $project: {
+        _id: false,
+        totalUnCancelledSeats: {
+          $arrayElemAt: ["$totalUnCancelledSeats.totalUnCancelledSeats", 0],
+        },
+        totalUnCancelledFolders: {
+          $arrayElemAt: ["$totalUnCancelledFolders.totalUnCancelledFolders", 0],
+        },
+        totalUnCancelledBoxes: {
+          $arrayElemAt: ["$totalUnCancelledBoxes.totalUnCancelledBoxes", 0],
+        },
+      },
+    },
+  ]);
+
+  const values = result[0];
+
+  const totalUnCancelledSeats = values.totalUnCancelledSeats
+    ? values.totalUnCancelledSeats
+    : 0;
+
+  const totalUnCancelledBoxes = values.totalUnCancelledBoxes
+    ? values.totalUnCancelledBoxes
+    : 0;
+
+  const totalUnCancelledFolders = values.totalUnCancelledFolders
+    ? values.totalUnCancelledFolders
+    : 0;
+
+  const total =
+    totalUnCancelledSeats + totalUnCancelledBoxes + totalUnCancelledFolders;
+
+  return total > 0;
 };
 
 exports.logout = async function (req, res) {

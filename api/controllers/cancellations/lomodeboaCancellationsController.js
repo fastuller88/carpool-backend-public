@@ -337,8 +337,6 @@ exports.cancelBooking = async function (req, res) {
             _id: bktWithReservation.main_passanger,
           });
 
-          console.log("this is the company", company)
-
           const totalSeats =
             company.summary_cancellation_mode_passenger.seats +
             numberReservationsSeats;
