@@ -92,8 +92,17 @@ function evaluationRequests(){
                     "typeMessage" : "EVAL_REQ_DRIVER",
                     "idBooking" : extern[i].id_booking,
                   };
-                  NotifyUser.newNotificationFunction(reqUser);
-                  NotifyDriver.newNotificationFunction(reqDriver);
+
+                  if(reqUser.receiver !== undefined && reqUser.sender !== undefined){
+                    console.log("sending notifi to user");
+                    NotifyUser.newNotificationFunction(reqUser);
+                  }
+
+                  if(reqDriver.receiver !== undefined && reqDriver.sender!== undefined){
+                    console.log("sending notifi to driver");
+                    NotifyDriver.newNotificationFunction(reqDriver);
+                  }
+
                   ExternalUp.findOneAndUpdate({ "_id": extern[i]._id }, {$set: { "eval_req_sent": true }}).exec();;
                   evalCounter ++;
                 }

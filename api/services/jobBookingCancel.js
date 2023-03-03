@@ -86,8 +86,14 @@ function bookingCancel(){
                 "typeMessage" : subForDriver,
                 "idBooking" : extern[i].id_booking,
               };
-              NotifyUser.newNotificationFunction(reqUser);
-              NotifyDriver.newNotificationFunction(reqDriver);
+
+                  if(reqUser.receiver !== undefined && reqUser.sender !== undefined){
+                    NotifyUser.newNotificationFunction(reqUser);
+                  }
+
+                  if(reqDriver.receiver !== undefined && reqDriver.sender!== undefined){
+                    NotifyDriver.newNotificationFunction(reqDriver);
+                  }
             }
           }
           console.log(`DRIVER RESPONSE TIMEOUT VALIDATION:: [${rejectCounter}] Bookings were rejected`);

@@ -77,12 +77,10 @@ exports.newChat = function (req, res) {
   newMessange.save((err, user) => {
     if (err) {
       console.log(err);
-      res
-        .status(500)
-        .send({
-          code: answerCodes.MESSAGE_ERROR.code,
-          message: answerCodes.MESSAGE_ERROR.message + "${err}",
-        });
+      res.status(500).send({
+        code: answerCodes.MESSAGE_ERROR.code,
+        message: answerCodes.MESSAGE_ERROR.message + "${err}",
+      });
     } else {
       ///////Sending Email/////////////
       Company.findOne({ _id: data.receiver }, (err, comp) => {
@@ -196,13 +194,11 @@ exports.writeTo = function (req, res) {
       if (result) {
         console.log("Mensaje encontrado... devolviendo");
         console.log(answerCodes.OK.message);
-        res
-          .status(200)
-          .send({
-            code: answerCodes.OK.code,
-            message: answerCodes.OK.message,
-            data: result,
-          });
+        res.status(200).send({
+          code: answerCodes.OK.code,
+          message: answerCodes.OK.message,
+          data: result,
+        });
       } else {
         console.log("Mensaje no encontrado ready to create");
         const newMessange = new Messages({
@@ -229,21 +225,17 @@ exports.writeTo = function (req, res) {
         newMessange.save((err, messa) => {
           if (err) {
             console.log(err);
-            res
-              .status(500)
-              .send({
-                code: answerCodes.MESSAGE_ERROR.code,
-                message: answerCodes.MESSAGE_ERROR.message + "${err}",
-              });
+            res.status(500).send({
+              code: answerCodes.MESSAGE_ERROR.code,
+              message: answerCodes.MESSAGE_ERROR.message + "${err}",
+            });
           } else {
             console.log("RESPUESTA: " + answerCodes.OK.message);
-            res
-              .status(200)
-              .send({
-                code: answerCodes.OK.code,
-                message: answerCodes.OK.message,
-                data: messa,
-              });
+            res.status(200).send({
+              code: answerCodes.OK.code,
+              message: answerCodes.OK.message,
+              data: messa,
+            });
           }
         });
       }
@@ -288,13 +280,11 @@ exports.getMessagesByUser = function (req, res) {
           console.log("RESULT length " + result.length);
           if (data.amount == "allHistory" || data.amount == "unreadHistory") {
             console.log(answerCodes.OK.message);
-            res
-              .status(200)
-              .send({
-                code: answerCodes.OK.code,
-                message: answerCodes.OK.message,
-                data: result,
-              });
+            res.status(200).send({
+              code: answerCodes.OK.code,
+              message: answerCodes.OK.message,
+              data: result,
+            });
           } else if (data.amount == "all" || data.amount == "unread") {
             console.log("Filtrado con caducidad");
             var resFilter = [];
@@ -315,10 +305,16 @@ exports.getMessagesByUser = function (req, res) {
                     moment().tz(result[i].tour.timezone.zoneName).format())
               ) {
                 resFilter.push(result[i]);
+                console.log("------", result[i]);
                 if (result[i].status == "unread") upNeeded = false;
               }
             }
           }
+
+          //console.log("===========>", resFilter);
+
+          //console.log("--------", upNeeded);
+
           if (resFilter.length > 0) {
             if (upNeeded) {
               Company.updateOne(
@@ -337,13 +333,11 @@ exports.getMessagesByUser = function (req, res) {
               );
             }
             console.log(answerCodes.OK.message);
-            res
-              .status(200)
-              .send({
-                code: answerCodes.OK.code,
-                message: answerCodes.OK.message,
-                data: resFilter,
-              });
+            res.status(200).send({
+              code: answerCodes.OK.code,
+              message: answerCodes.OK.message,
+              data: resFilter,
+            });
           } else {
             /////sets messages false in case archived notifications are unread////////////
             Company.updateOne(
@@ -361,21 +355,17 @@ exports.getMessagesByUser = function (req, res) {
               }
             );
             console.log(answerCodes.NO_NOTIFICATIONS.message);
-            res
-              .status(500)
-              .send({
-                code: answerCodes.NO_NOTIFICATIONS.code,
-                message: answerCodes.NO_NOTIFICATIONS.message,
-              });
-          }
-        } else {
-          console.log(answerCodes.NO_NOTIFICATIONS.message);
-          res
-            .status(500)
-            .send({
+            res.status(500).send({
               code: answerCodes.NO_NOTIFICATIONS.code,
               message: answerCodes.NO_NOTIFICATIONS.message,
             });
+          }
+        } else {
+          console.log(answerCodes.NO_NOTIFICATIONS.message);
+          res.status(500).send({
+            code: answerCodes.NO_NOTIFICATIONS.code,
+            message: answerCodes.NO_NOTIFICATIONS.message,
+          });
         }
       }
     });
@@ -397,13 +387,11 @@ exports.checkExistUnReadMessages = function (req, res) {
           console.log("RESULT length " + result.length);
           if (data.amount == "allHistory" || data.amount == "unreadHistory") {
             console.log(answerCodes.OK.message);
-            res
-              .status(200)
-              .send({
-                code: answerCodes.OK.code,
-                message: answerCodes.OK.message,
-                data: { messages: true },
-              });
+            res.status(200).send({
+              code: answerCodes.OK.code,
+              message: answerCodes.OK.message,
+              data: { messages: true },
+            });
           } else if (data.amount == "all" || data.amount == "unread") {
             console.log("Filtrado con caducidad");
             var resFilter = [];
@@ -428,7 +416,7 @@ exports.checkExistUnReadMessages = function (req, res) {
               }
             }
           }
-          if (resFilter.length > 0) {
+          if (resFilter && resFilter.length > 0) {
             if (upNeeded) {
               Company.updateOne(
                 { _id: data.receiver },
@@ -445,24 +433,22 @@ exports.checkExistUnReadMessages = function (req, res) {
                 }
               );
 
-              res
-                .status(200)
-                .send({
-                  code: answerCodes.OK.code,
-                  message: answerCodes.OK.message,
-                  data: { messages: false },
-                });
-            }
-            console.log(answerCodes.OK.message);
-            res
-              .status(200)
-              .send({
+              res.status(200).send({
                 code: answerCodes.OK.code,
                 message: answerCodes.OK.message,
-                data: { messages: true },
+                data: { messages: false },
               });
+            }
+            console.log(answerCodes.OK.message);
+            res.status(200).send({
+              code: answerCodes.OK.code,
+              message: answerCodes.OK.message,
+              data: { messages: true },
+            });
           } else {
             /////sets messages false in case archived notifications are unread////////////
+            console.log("---------------")
+
             Company.updateOne(
               { _id: data.receiver },
               { messages: false },
@@ -473,36 +459,30 @@ exports.checkExistUnReadMessages = function (req, res) {
                       answerCodes.COMPANY_UP_ERROR.message +
                       errCom.toString()
                   );
-                  res.send(errCom);
+                  //res.send(errCom);
                 }
 
-                res
-                  .status(200)
-                  .send({
-                    code: answerCodes.OK.code,
-                    message: answerCodes.OK.message,
-                    data: { messages: false },
-                  });
+                //res.status(200).send({
+                  //code: answerCodes.OK.code,
+                  //message: answerCodes.OK.message,
+                  //data: { messages: false },
+                //});
               }
             );
             console.log(answerCodes.NO_NOTIFICATIONS.message);
-            res
-              .status(200)
-              .send({
-                code: answerCodes.NO_NOTIFICATIONS.code,
-                message: answerCodes.NO_NOTIFICATIONS.message,
-                data: { messages: false },
-              });
-          }
-        } else {
-          console.log(answerCodes.NO_NOTIFICATIONS.message);
-          res
-            .status(200)
-            .send({
+            res.status(200).send({
               code: answerCodes.NO_NOTIFICATIONS.code,
               message: answerCodes.NO_NOTIFICATIONS.message,
               data: { messages: false },
             });
+          }
+        } else {
+          console.log(answerCodes.NO_NOTIFICATIONS.message);
+          res.status(200).send({
+            code: answerCodes.NO_NOTIFICATIONS.code,
+            message: answerCodes.NO_NOTIFICATIONS.message,
+            data: { messages: false },
+          });
         }
       }
     });
@@ -627,21 +607,17 @@ exports.getMessageById = function (req, res) {
           }
 
           console.log(answerCodes.OK.message);
-          res
-            .status(200)
-            .send({
-              code: answerCodes.OK.code,
-              message: answerCodes.OK.message,
-              data: result,
-            });
+          res.status(200).send({
+            code: answerCodes.OK.code,
+            message: answerCodes.OK.message,
+            data: result,
+          });
         } else {
           console.log(answerCodes.MESSAGE_ID_ERROR.message);
-          res
-            .status(500)
-            .send({
-              code: answerCodes.MESSAGE_ID_ERROR.code,
-              message: answerCodes.MESSAGE_ID_ERROR.message,
-            });
+          res.status(500).send({
+            code: answerCodes.MESSAGE_ID_ERROR.code,
+            message: answerCodes.MESSAGE_ID_ERROR.message,
+          });
         }
       }
     });
@@ -659,6 +635,7 @@ function createBasicQuery(data) {
           $and: [
             { type: "notification" },
             { receiver: data.receiver },
+            { sender: { $ne: null } },
             { status: { $ne: "initial" } },
           ],
         },
@@ -666,6 +643,7 @@ function createBasicQuery(data) {
           $and: [
             { type: "chat" },
             { $or: [{ receiver: data.receiver }, { sender: data.receiver }] },
+            { $and: [{ receiver: { $ne: null } }, { sender: { $ne: null } }] },
             { status: { $ne: "initial" } },
           ],
         },
