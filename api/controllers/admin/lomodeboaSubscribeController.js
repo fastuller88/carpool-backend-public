@@ -165,16 +165,21 @@ function sendMessageFCM(tokens, payload) {
       body,
       title,
     },
-    aps: {
-      badge: 9,
-      sound: "default",
-    },
     data: {
       click_action: "REDIRECT_NOTIFICATION",
       url,
-      aps: {
-        badge: 9,
-        sound: "default",
+    },
+    apns: {
+      headers: {
+        "apns-collapse-id": "solo_changed_administrator",
+        "content-available": "1",
+        "apns-priority": "10",
+      },
+      payload: {
+        aps: {
+          sound: "default",
+          badge: 0,
+        },
       },
     },
     tokens,
