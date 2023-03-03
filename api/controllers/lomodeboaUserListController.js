@@ -361,7 +361,6 @@ exports.getUserByToken = function (req, res) {
 
             const existsRegistrationTokenFCM = registrationsTokenFCM.reduce(
               (acc, el) => {
-                console.log("------", el, registrationToken)
                 if (el === registrationToken) {
                   console.log("entra")
                   return acc = true;
@@ -371,8 +370,6 @@ exports.getUserByToken = function (req, res) {
               },
               false
             );
-
-            console.log("ssss", existsRegistrationTokenFCM);
 
             if (!existsRegistrationTokenFCM) {
               console.log("This registrationTokenFCM does not exist in array");
