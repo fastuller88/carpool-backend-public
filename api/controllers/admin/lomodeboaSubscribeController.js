@@ -81,7 +81,10 @@ exports.subscribe = function (req, res) {
 //   }
 // })
 
-function pushNotificationFromMessages(idMessage, url = "/nobody/admin/messages/") {
+function pushNotificationFromMessages(
+  idMessage,
+  url = "/nobody/admin/messages/"
+) {
   console.log("try to send push notification");
   console.log("ur to redirect", url);
   Messages.findOne({ _id: idMessage })
@@ -100,7 +103,8 @@ function pushNotificationFromMessages(idMessage, url = "/nobody/admin/messages/"
             if (message.status == "unread") {
               sendNotificationFromMessages(
                 message.content[message.content.length - 1].receiver._id,
-                message, url
+                message,
+                url
               );
             }
           }
@@ -154,16 +158,24 @@ function sendMessageFCM(tokens, payload) {
   console.log("Sending messages FCM", tokens, payload);
   const { title, body, url } = payload;
 
-  if(!tokens || tokens.length === 0) return;
+  if (!tokens || tokens.length === 0) return;
 
   const message = {
     notification: {
       body,
       title,
     },
+    aps: {
+      badge: 9,
+      sound: "default",
+    },
     data: {
-      click_action : "REDIRECT_NOTIFICATION", 
-      url
+      click_action: "REDIRECT_NOTIFICATION",
+      url,
+      aps: {
+        badge: 9,
+        sound: "default",
+      },
     },
     tokens,
   };
