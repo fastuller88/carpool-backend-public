@@ -266,6 +266,7 @@ exports.setMessageAsRead = function (req, res) {
 exports.getMessagesByUser = function (req, res) {
   console.log("Getting Messages by User");
   var data = req.body;
+  console.log(data)
   //amount types: 'all', 'allHistory', 'unread', 'unreadHistory'
 
   Messages.find(createBasicQuery(data))
@@ -277,7 +278,7 @@ exports.getMessagesByUser = function (req, res) {
         res.send(err);
       } else {
         if (result.length > 0) {
-          console.log("RESULT length " + result.length);
+          console.log("RESULT length", result.length);
           if (data.amount == "allHistory" || data.amount == "unreadHistory") {
             console.log(answerCodes.OK.message);
             res.status(200).send({
@@ -305,17 +306,29 @@ exports.getMessagesByUser = function (req, res) {
                     moment().tz(result[i].tour.timezone.zoneName).format())
               ) {
                 resFilter.push(result[i]);
-                console.log("------", result[i]);
-                if (result[i].status == "unread") upNeeded = false;
+
+                let lastChatIsMine = false;
+
+                if (
+                  result[i].status === "unread" &&
+                  result[i].type === "chat"
+                ) {
+                  const lastLine = result[i].content[result[i].content.length - 1];
+                  lastChatIsMine = String(lastLine.sender) === String(data.receiver);
+                  console.log(lastLine.sender, data.receiver);
+                  //console.log("------", lastChatIsMine);
+                }
+
+                if (result[i].status == "unread" && !lastChatIsMine) upNeeded = false;
               }
             }
           }
 
           //console.log("===========>", resFilter);
 
-          //console.log("--------", upNeeded);
+          console.log("-------- upNeeded", upNeeded);
 
-          if (resFilter.length > 0) {
+          if (resFilter && resFilter.length > 0) {
             if (upNeeded) {
               Company.updateOne(
                 { _id: data.receiver },
@@ -393,7 +406,7 @@ exports.checkExistUnReadMessages = function (req, res) {
               data: { messages: true },
             });
           } else if (data.amount == "all" || data.amount == "unread") {
-            console.log("Filtrado con caducidad");
+            console.log("Filtrado con caducidad", result.length);
             var resFilter = [];
             var upNeeded = true;
             for (var i = 0; i < result.length; i++) {
@@ -447,7 +460,7 @@ exports.checkExistUnReadMessages = function (req, res) {
             });
           } else {
             /////sets messages false in case archived notifications are unread////////////
-            console.log("---------------")
+            console.log("---------------");
 
             Company.updateOne(
               { _id: data.receiver },
@@ -463,9 +476,9 @@ exports.checkExistUnReadMessages = function (req, res) {
                 }
 
                 //res.status(200).send({
-                  //code: answerCodes.OK.code,
-                  //message: answerCodes.OK.message,
-                  //data: { messages: false },
+                //code: answerCodes.OK.code,
+                //message: answerCodes.OK.message,
+                //data: { messages: false },
                 //});
               }
             );
