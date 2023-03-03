@@ -196,13 +196,41 @@ function sendMessageFCM(tokens, payload) {
         const failedTokens = [];
         response.responses.forEach((resp, idx) => {
           if (!resp.success) {
-            failedTokens.push(registrationTokens[idx]);
+            console.log("response error =======>", resp);
+            failedTokens.push(tokens[idx]);
+
+            const error = resp.error.errorInfo.code;
+
+            if (
+              error === "messaging/invalid-registration-token" ||
+              error === "messaging/registration-token-not-registered"
+            ) {
+              console.log("------- Removing invalid token --------");
+
+              User.updateOne(
+                { registrationTokenFCM: tokens[idx] },
+                {
+                  $pull: { registrationTokenFCM: tokens[idx] },
+                },
+                (err, res) => {
+                  console.log("response pulling registrationTokenFCM", res);
+                }
+              );
+            }
           }
         });
         console.log("List of tokens that caused failures: " + failedTokens);
+        console.log("end sendMessageFCM");
       }
     });
-  console.log("end sendMessageFCM");
+
+  //FIXE: delete error tokens
+  //if (error) {
+  //if (error.code === 'messaging/invalid-registration-token' ||
+  //error.code === 'messaging/registration-token-not-registered') {
+  //tokensSnapshot.ref.child(tokens[index]).remove();
+  //}
+  //}
 }
 
 function removeSubscritionExpired(idUser, subscription, method) {

@@ -330,6 +330,7 @@ exports.getUserByToken = function (req, res) {
             "token",
             req.params.token
           );
+
           let data = {
             idToken: isToken ? req.params.token : user.token[0], //add this for mobile app
             localId: user._id,
@@ -349,6 +350,44 @@ exports.getUserByToken = function (req, res) {
               ? user.company.accounting.connection
               : false,
           };
+
+          if (isRegistrationToken) {
+            console.log(
+              "Request with registrationsTokenFCM",
+              registrationToken
+            );
+
+            const registrationsTokenFCM = user.registrationTokenFCM;
+
+            const existsRegistrationTokenFCM = registrationsTokenFCM.reduce(
+              (acc, el) => {
+                if (el === registrationToken) {
+                  acc = true;
+                  return;
+                } else {
+                  return acc;
+                }
+              },
+              false
+            );
+
+            if (!existsRegistrationTokenFCM) {
+              console.log("This registrationTokenFCM does not exist in array");
+
+              Usuario.updateOne(
+                query,
+                {
+                  $push: {
+                    registrationTokenFCM: registrationToken,
+                  },
+                },
+                (err, res) => {
+                  console.log("Missed registrationTokenFCM added", res);
+                }
+              );
+            }
+          }
+
           //console.log(data)
           res.status(200).send({ data });
         } else {
