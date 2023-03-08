@@ -63,11 +63,9 @@ exports.ensureAuthenticated = function (...allowed) {
     if (!req.headers.authorization) {
       console.log("authorization header missed");
 
-      res
+      return res
         .status(403)
         .send({ message: "Tu petición no tiene cabecera de autorización" });
-
-      return;
     }
 
     var token = req.headers.authorization.split(" ")[1];
@@ -82,7 +80,7 @@ exports.ensureAuthenticated = function (...allowed) {
 
     if (payload.exp <= moment().unix()) {
       console.log("xxxxx token expirado xxxxxxxxx");
-      return res.status(401).send({ message: "El token ha expirado" });
+      return res.status(500).send({ message: "El token ha expirado" });
     }
 
     var query = { token: token, status: "enable" };
@@ -94,21 +92,21 @@ exports.ensureAuthenticated = function (...allowed) {
     Users.findOne(query, function (err, user) {
       if (err) {
         console.log("Error al buscar");
-        return res.status(401).send({ message: "Usuario no existe" });
+        return res.status(500).send({ message: "Usuario no existe" });
       } else {
         if (user) {
           console.log("user found by token", user);
           //console.log(isAllowed(user.role))
           if (!isAllowed(user.role)) {
             console.log("Usuario no permitido");
-            return res.status(401).send({ message: "Usuario no permitido" });
+            return res.status(500).send({ message: "Usuario no permitido" });
           } else {
             req.user = payload.sub;
             next();
           }
         } else {
           console.log("Usuario no existe");
-          return res.status(401).send({ message: "Usuario no existe" });
+          return res.status(500).send({ message: "Usuario no existe" });
         }
       }
     });

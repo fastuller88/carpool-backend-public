@@ -89,8 +89,9 @@ exports.findCompany = function (req, res) {
   CompanyModel.findOne({ _id: companyId })
     .populate("accounting.method", "country name backward forward")
     .exec(function (err, company) {
-      if (err) res.status(500).send({ message: "Error: ${err}" });
-      else {
+      if (err) {
+        res.status(500).send({ message: "Error: ${err}" });
+      } else {
         res.status(200).send({ message: "OK", company: company });
       }
     });
