@@ -277,6 +277,7 @@ exports.getMessagesByUser = function (req, res) {
         console.log("Error: " + err.toString());
         res.send(err);
       } else {
+        //console.log("Reees", result)
         if (result.length > 0) {
           console.log("RESULT length", result.length);
           if (data.amount == "allHistory" || data.amount == "unreadHistory") {
@@ -324,7 +325,7 @@ exports.getMessagesByUser = function (req, res) {
             }
           }
 
-          //console.log("===========>", resFilter);
+          console.log("===========>", resFilter);
 
           console.log("-------- upNeeded", upNeeded);
 

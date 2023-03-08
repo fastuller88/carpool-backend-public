@@ -209,6 +209,9 @@ exports.verificar_usuario = function (req, res) {
 
               updateTokenUser(query, token)
                 .then((result) => {
+
+                  console.log("updateTokenUser", query, token);
+
                   CompanyModel.findOne(
                     { _id: user.company },
                     function (err, company) {
@@ -362,8 +365,8 @@ exports.getUserByToken = function (req, res) {
             const existsRegistrationTokenFCM = registrationsTokenFCM.reduce(
               (acc, el) => {
                 if (el === registrationToken) {
-                  console.log("entra")
-                  return acc = true;
+                  console.log("entra");
+                  return (acc = true);
                 } else {
                   return acc;
                 }
@@ -404,7 +407,9 @@ exports.getUserByToken = function (req, res) {
 //cuando crea una cuenta se crea el usuario y la company
 exports.createUserAndCompany = function (req, res) {
   console.log("intentado crear usuario");
+
   let data = req.body;
+
   const registrationTokenFCM = data.registrationToken
     ? data.registrationToken
     : null;
@@ -419,6 +424,7 @@ exports.createUserAndCompany = function (req, res) {
   }
 
   data.logo = data.logo ? String(name) : "";
+
   bcrypt
     .hash(data.password, BCRYPT_SALT_ROUNDS)
     .then(function (hashedPassword) {
@@ -431,16 +437,17 @@ exports.createUserAndCompany = function (req, res) {
         registrationTokenFCM: [registrationTokenFCM],
         role: "administrator",
       });
+
       let token = services.createToken(new_user);
       new_user.token = token;
-      new_user.save((err, user) => {
-        if (err) {
-          console.log(err);
-          res.status(500).send({ message: "Error al crear usuario: ${err}" });
-        } else {
+
+      new_user.save()
+        .then((user) => {
           console.log("usuario creado " + new_user.name);
           console.log("company to save", data);
+
           createCompanie(new_user, user._id, data).then(function (company) {
+
             res.status(200).send({
               idToken: token,
               localId: new_user._id,
@@ -451,11 +458,17 @@ exports.createUserAndCompany = function (req, res) {
               logo: company.logo,
               role: new_user.role,
             });
+
             var cuerpoMail = llenarPlantillaSingUpMail(new_user);
+
             mail.enviarMail(cuerpoMail);
+
           });
-        }
-      });
+        })
+        .catch((err) => {
+          console.log(err);
+          res.status(500).send({ message: "Error al crear usuario: ${err}" });
+        });
     });
 };
 
@@ -781,8 +794,9 @@ exports.SigUpOrLogin = function (req, res) {
       })
         .populate("company", "domain name logo")
         .exec(function (err, usr) {
-          if (err) res.status(500).send(err);
-          else
+          if (err) {
+            res.status(500).send(err);
+          } else {
             res.status(200).send({
               idToken: token,
               localId: usr._id,
@@ -793,6 +807,7 @@ exports.SigUpOrLogin = function (req, res) {
               name: usr.company.name,
               logo: name,
             });
+          }
         });
     } else {
       console.log("correo no existe, creando usuario");
@@ -903,6 +918,7 @@ function createCompanie(data, idUser, comp) {
       default: comp.timezone[comp.timezone.length - 1],
       options: comp.timezone,
     };
+
     let newCompany = new CompanyModel({
       _id: mongoose.Types.ObjectId(),
       idetification_document: {
@@ -954,15 +970,17 @@ function createCompanie(data, idUser, comp) {
         },
       ],
     });
-    newCompany.save((err, company) => {
-      if (err) {
-        console.log(err);
-      } else {
+
+    newCompany.save()
+      .then((company) => {
         console.log("Saved companie for new user!! " + company);
         updateUserCompany(idUser, company._id);
         resolve(company);
-      }
-    });
+      })
+      .catch((err) => {
+        console.log(err);
+        reject(err);
+      });
   });
 }
 

@@ -81,7 +81,7 @@ exports.ensureAuthenticated = function (...allowed) {
     }
 
     if (payload.exp <= moment().unix()) {
-      console.log("xxxxx Toquen expirado xxxxxxxxx");
+      console.log("xxxxx token expirado xxxxxxxxx");
       return res.status(401).send({ message: "El token ha expirado" });
     }
 
@@ -89,12 +89,15 @@ exports.ensureAuthenticated = function (...allowed) {
     console.log("this is the query", query);
     const isAllowed = (role) => allowed.indexOf(role) > -1;
 
+    console.log("query to find user by token", query);
+
     Users.findOne(query, function (err, user) {
       if (err) {
         console.log("Error al buscar");
         return res.status(401).send({ message: "Usuario no existe" });
       } else {
         if (user) {
+          console.log("user found by token", user);
           //console.log(isAllowed(user.role))
           if (!isAllowed(user.role)) {
             console.log("Usuario no permitido");

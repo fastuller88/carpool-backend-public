@@ -7,6 +7,8 @@ module.exports = function (app) {
 
   const nextBookedTour = require("../controllers/tours/lomodeboaNextBookedTour");
 
+  const updateTourService = require("../controllers/tours/lomodeboaEditTourService");
+
   app
     .route("/lomodeboa/tour/nextbookedtour")
     .post(
@@ -182,5 +184,12 @@ module.exports = function (app) {
     .get(
       middleware.ensureAuthenticated(roles.admin, roles.agent),
       lomodeboaHorarioListControllers.getTrackInfoFromTour
+    );
+
+  app
+    .route("/lomodeboa/admin/seats/update")
+    .post(
+      middleware.ensureAuthenticated(roles.admin),
+      updateTourService.updateSeats
     );
 };
