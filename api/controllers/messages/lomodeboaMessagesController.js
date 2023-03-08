@@ -107,12 +107,13 @@ exports.newChat = function (req, res) {
     });
 };
 
-exports.updateChat = function (req, res) {
+exports.updateChat = async (req, res) => {
   console.log("Updating Chat");
   var data = req.body;
   let nowDate = moment().tz(data.zoneName).format();
   //sets company messages true
   console.log("update message en company " + data.receiver);
+
   Company.updateOne(
     { _id: data.receiver },
     { messages: true },
@@ -132,6 +133,7 @@ exports.updateChat = function (req, res) {
       }
     }
   );
+
   const objChat = {
     id: mongoose.Types.ObjectId(),
     title: data.senderName,
@@ -140,46 +142,37 @@ exports.updateChat = function (req, res) {
     sender: data.sender,
     receiver: data.receiver,
   };
-  Messages.findOneAndUpdate(
+
+  const result = await Messages.findOneAndUpdate(
     { _id: data.id },
     { $push: { content: objChat }, $set: { status: "unread" } },
     { new: true }
-  ).exec(function (err, result) {
-    if (err) {
-      console.log("Error: " + err.toString());
-      res.send(err);
-    } else {
-      ///////Sending Email/////////////
-      Company.findOne({ _id: data.receiver }, (err, comp) => {
-        if (err) {
-          console.log("Error: " + err.toString());
-          //res.send(err);
-        } else {
-          console.log("Sending email new/update Chat Notification");
-          //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://kombicar.com');
-          //mailService.enviarMail(cuerpoMail);
-          if (result.content.length == 1) {
-            notificationMail(result, comp);
-          } else if (result.content.length > 1) {
-            //length -2 because result has the last message
-            var currDate = moment(
-              result.content[result.content.length - 2].date
-            );
-            var endDate = moment();
-            var duration = moment.duration(endDate.diff(currDate));
-            var minutes = duration.asMinutes();
-            //Uncomment if you dont want ti notify all the time
-            //if (minutes >= config.MINUTES_TO_NOTIFY_CHAT) notificationMail(result, comp);
-            notificationMail(result, comp);
-          }
-        }
-      });
-      console.log(answerCodes.OK.message);
-      res
-        .status(200)
-        .send({ code: answerCodes.OK.code, message: answerCodes.OK.message });
-    }
-  });
+  );
+
+  ///////Sending Email/////////////
+  const comp = await Company.findOne({ _id: data.receiver });
+
+  console.log("Sending email new/update Chat Notification");
+  //var cuerpoMail = fillMail(comp, data.typeMessage, 'http://kombicar.com');
+  //mailService.enviarMail(cuerpoMail);
+  if (result.content.length == 1) {
+    notificationMail(result, comp);
+  } else if (result.content.length > 1) {
+    //length -2 because result has the last message
+    var currDate = moment(result.content[result.content.length - 2].date);
+    var endDate = moment();
+    var duration = moment.duration(endDate.diff(currDate));
+    var minutes = duration.asMinutes();
+    //Uncomment if you dont want ti notify all the time
+    //if (minutes >= config.MINUTES_TO_NOTIFY_CHAT) notificationMail(result, comp);
+    notificationMail(result, comp);
+  }
+
+  console.log(answerCodes.OK.message);
+
+  res
+    .status(200)
+    .send({ code: answerCodes.OK.code, message: answerCodes.OK.message });
 };
 
 exports.writeTo = function (req, res) {
@@ -850,6 +843,7 @@ function notificationMail(notif, receiver) {
                 moment(notif.tour.date)
                   .tz(notif.tour.timezone.zoneName)
                   .format("DD/MM/YYYY");
+
               mailService.enviarMail({
                 destinatario: receiver.email.email,
                 asunto: sub,
@@ -866,6 +860,7 @@ function notificationMail(notif, receiver) {
                 notif._id,
                 url
               );
+
               break;
             case "EVAL_REQ_CLIENT":
               url =
