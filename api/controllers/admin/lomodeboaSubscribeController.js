@@ -116,7 +116,7 @@ function pushNotificationFromMessages(
 exports.pushNotificationFromMessages = pushNotificationFromMessages;
 
 function sendNotificationFromMessages(idCompany, noti, url) {
-  Usuario.findOne({ company: idCompany }, function (err, usr) {
+  Usuario.findOne({ company: idCompany }).exec(function (err, usr) {
     if (err) {
       reject(err);
     } else {

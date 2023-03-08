@@ -48,6 +48,7 @@ exports.newChat = function (req, res) {
       }
     }
   );
+
   const newMessange = new Messages({
     _id: mongoose.Types.ObjectId(),
     sender: data.sender,
@@ -74,16 +75,12 @@ exports.newChat = function (req, res) {
       },
     ],
   });
-  newMessange.save((err, user) => {
-    if (err) {
-      console.log(err);
-      res.status(500).send({
-        code: answerCodes.MESSAGE_ERROR.code,
-        message: answerCodes.MESSAGE_ERROR.message + "${err}",
-      });
-    } else {
+
+  newMessange
+    .save()
+    .then((mssg) => {
       ///////Sending Email/////////////
-      Company.findOne({ _id: data.receiver }, (err, comp) => {
+      Company.findOne({ _id: data.receiver }).exec((err, comp) => {
         if (err) {
           console.log("Error: " + err.toString());
           //res.send(err);
@@ -94,12 +91,20 @@ exports.newChat = function (req, res) {
           notificationMail(newMessange, comp);
         }
       });
+
       console.log("RESPUESTA: " + answerCodes.OK.message);
+
       res
         .status(200)
         .send({ code: answerCodes.OK.code, message: answerCodes.OK.message });
-    }
-  });
+    })
+    .catch((err) => {
+      console.log(err);
+      res.status(500).send({
+        code: answerCodes.MESSAGE_ERROR.code,
+        message: answerCodes.MESSAGE_ERROR.message + "${err}",
+      });
+    });
 };
 
 exports.updateChat = function (req, res) {
@@ -266,7 +271,7 @@ exports.setMessageAsRead = function (req, res) {
 exports.getMessagesByUser = function (req, res) {
   console.log("Getting Messages by User");
   var data = req.body;
-  console.log(data)
+  console.log(data);
   //amount types: 'all', 'allHistory', 'unread', 'unreadHistory'
 
   Messages.find(createBasicQuery(data))
@@ -314,13 +319,16 @@ exports.getMessagesByUser = function (req, res) {
                   result[i].status === "unread" &&
                   result[i].type === "chat"
                 ) {
-                  const lastLine = result[i].content[result[i].content.length - 1];
-                  lastChatIsMine = String(lastLine.sender) === String(data.receiver);
+                  const lastLine =
+                    result[i].content[result[i].content.length - 1];
+                  lastChatIsMine =
+                    String(lastLine.sender) === String(data.receiver);
                   console.log(lastLine.sender, data.receiver);
                   //console.log("------", lastChatIsMine);
                 }
 
-                if (result[i].status == "unread" && !lastChatIsMine) upNeeded = false;
+                if (result[i].status == "unread" && !lastChatIsMine)
+                  upNeeded = false;
               }
             }
           }
@@ -722,7 +730,9 @@ function newNotificationFunction(req) {
           }
         }
       );
+
       const newID = new mongoose.Types.ObjectId();
+
       const newMessange = new Messages({
         _id: newID,
         sender: data.sender,
@@ -758,6 +768,7 @@ function newNotificationFunction(req) {
           },
         ],
       });
+
       newMessange.save((err, user) => {
         if (err) {
           console.log(err);
@@ -771,7 +782,7 @@ function newNotificationFunction(req) {
         } else {
           console.log("RESPUESTA: " + answerCodes.OK.message);
           ///////Sending Email/////////////
-          Company.findOne({ _id: data.receiver }, (err, comp) => {
+          Company.findOne({ _id: data.receiver }).exec((err, comp) => {
             if (err) {
               console.log("Error: " + err.toString());
               //res.send(err);
