@@ -189,7 +189,8 @@ function sendMessageFCM(tokens, payload) {
 
   admin
     .messaging()
-    .sendMulticast(message)
+    .sendEachForMulticast(message)
+    //.sendMulticast(message)
     .then((response) => {
       console.log("succes response 1", response);
       if (response.failureCount > 0) {
