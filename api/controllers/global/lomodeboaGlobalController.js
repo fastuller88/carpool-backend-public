@@ -328,7 +328,7 @@ exports.getAllNextTours = function (req, res) {
               let finalAmoutSeats =
                 Number(track.amount_seats_booking) + Number(numberSeatsRequest);
               // console.log("====== Esta disponible======> ", finalAmoutSeats <= amountSeatsUnity)
-              // FIXME: create function just for request 
+              // FIXME: create function just for request
               if (finalAmoutSeats <= amountSeatsUnity || isReqTrip) {
                 tracks.push(track);
               }
@@ -416,11 +416,16 @@ exports.getProfile = function (req, res) {
         email: company.email,
         phone: company.phone,
         identification: company.idetification_document,
-        license: company.driving_license
+        license: company.driving_license,
       });
+
+        let verified = company.phone.valid == 'valid'
+          && company.email.valid == 'valid'
+          && company.idetification_document.valid == 'valid'
 
       let profile = {
         name: company.name,
+        verified,
         birthday: company.birthday,
         bio: company.bio,
         since: company.date_created,

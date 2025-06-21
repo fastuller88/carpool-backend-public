@@ -156,6 +156,8 @@ function formatCertificatons(val) {
     license: { icon: "", color: "", text: "" },
   };
 
+    console.log(val)
+
   result.email.color = val.email.valid == "valid" ? "textgreen" : "textorange";
   result.phone.color = val.phone.valid == "valid" ? "textgreen" : "textorange";
   result.identification.color =
