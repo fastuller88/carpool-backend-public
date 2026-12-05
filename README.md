@@ -8,17 +8,20 @@
 
 Carpool, branded **Kombicar** in the application, connects drivers offering journeys with passengers and parcel senders. This backend manages participant profiles, trips, availability, booking responses, conversations, notifications, and reputation.
 
-Built by **Johnatan Astudillo**, it forms the server-side foundation of an evolving transport product portfolio.
+Built by **Johnatan Astudillo**, this is the backend of the Carpool product.
 
-[Transport Platform](https://github.com/fastuller88/transport-platform) · [Frontend](https://github.com/fastuller88/carpool-frontend-public)
+[Frontend](https://github.com/fastuller88/carpool-frontend-public)
 
-## From Tururuta to Carpool
+## Origins and product evolution
 
-I developed Carpool from the foundation of **Tururuta**, adapting a system for bus transport management to the needs of shared travel and parcel delivery.
+Carpool is an independent shared-travel and parcel-delivery product. It evolved from the transport foundation I developed for **Tururuta**. Both products needed to represent journeys, route segments, schedules, capacity, and reservations, so I reused those existing capabilities while adapting the business workflows to a different operating model.
 
-Journeys, route segments, capacity, and reservations provided the starting point. The new business model added individual driver profiles, passenger travel requests, driver proposals, approval-based bookings, conversations, and reputation.
+That foundation provided a starting point for a product centered on coordination between drivers and passengers: individual trip offers, passenger travel requests, driver proposals, automatic or approval-based bookings, chat, and reputation. The connection to Tururuta explains the product's origins and reused concepts; it does not place Carpool inside the Tururuta–BuscarFly platform.
 
-That continuity is visible in the data model. `Companies_` can represent an individual participant rather than a transport company; `Tours` represent journeys, and their tracks represent bookable segments. Understanding those meanings is essential when reading the original implementation.
+For context on that earlier system, see [Transport Platform](https://github.com/fastuller88/transport-platform).
+
+That continuity is visible in the data model: `Users` represents the access account, `Companies_` the participant profile, and `Tours` the journey or request. Tracks describe bookable segments within the journey. These inherited names should be read in the context of Carpool’s business model.
+
 
 ## Responsibilities
 
