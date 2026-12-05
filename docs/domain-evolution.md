@@ -2,6 +2,14 @@
 
 Carpool grew from Tururuta's transport-management foundation. The product author confirmed that the original bus-oriented implementation was reused and adapted to shared journeys and parcel delivery. The continuity is visible in the vocabulary, schemas, publishing payloads, and reservation controllers.
 
+## Product identity and reuse rationale
+
+Carpool is an independent product, with its own shared-travel and parcel-delivery workflows. Its relationship to Tururuta is one of origin and reuse, rather than membership in the Tururuta–BuscarFly system.
+
+The earlier foundation already represented journeys, route segments, schedules, capacity, and reservations. Reusing those concepts provided a starting point for adapting the business model around individual drivers, passengers, and parcel senders. It allowed the product work to build on existing transport behavior while introducing proposals, booking approval, chat, and reputation. This does not mean every inherited structure was equally suited to the new model; the classifications below distinguish active use, adaptation, and inherited surface.
+
+[Transport Platform](https://github.com/fastuller88/transport-platform) documents the earlier system. This reference provides historical context for Carpool without making that project its parent product.
+
 ## The change in operating model
 
 Tururuta organized transport operations around companies, schedules, vehicles, and bookings. Carpool shifts the interaction toward participants: a driver offers a journey, a traveler searches or publishes a request, and a sender can reserve parcel capacity. Offers, conversations, approval decisions, and reputation become part of coordinating the service.
