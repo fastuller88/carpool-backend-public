@@ -130,6 +130,7 @@ The documents below explain the original product beyond this overview, including
 - [End-to-end workflow sequence diagrams](docs/workflow-sequences.md)
 - [Embedded documents, snapshots, and database references](docs/embedded-documents.md)
 - [External integrations and exchanged information](docs/integrations.md)
+- [Build and deployment automation](docs/deployment.md)
 
 ## Technology
 
@@ -140,6 +141,22 @@ The repository's `npm start` script launches `server.js` through Nodemon. A repr
 ## Historical baseline
 
 This documentation preserves the original product's structure and business workflows. Future modernization will be described separately, using explicit business specifications, acceptance criteria, and behavior tests to make changes reviewable and to distinguish original development from later AI-assisted improvements.
+
+## Build and deployment automation
+
+The original delivery workflow uses **GitHub Actions and a self-hosted runner** to configure Node.js, prepare runtime tools, copy server-side environment configuration, and launch the backend with **PM2**.
+
+```mermaid
+flowchart LR
+    Push["Push to main"] --> Runner["GitHub Actions: self-hosted runner"]
+    Runner --> Setup["Prepare Node.js and runtime tools"]
+    Setup --> Config["Load host environment configuration"]
+    Config --> PM2["Start server.js and save PM2 process list"]
+```
+
+[Deployment architecture and execution sequence](docs/deployment.md) · [GitHub Actions workflow](.github/workflows/node.js.yml) · [Deployment script](package.json)
+
+The guide explains the existing steps, host prerequisites, and configuration boundaries. Actions is disabled in this public publication copy. The preserved workflow documents historical deployment automation; it does not run automated tests.
 
 ## Configuration
 
