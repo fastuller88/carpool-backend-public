@@ -1,3 +1,14 @@
 node_modules/
 npm-debug.log
 .env
+
+# Private runtime configuration and exports
+.env
+.env.*
+!.env.example
+*.local.json
+*firebase-adminsdk*.json
+backup/
+*.bson
+*.pem
+*.key

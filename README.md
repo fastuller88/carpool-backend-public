@@ -10,7 +10,7 @@ Carpool, branded **Kombicar** in the application, connects drivers offering jour
 
 Built by **Johnatan Astudillo**, it forms the server-side foundation of an evolving transport product portfolio.
 
-[Transport Platform](https://github.com/fastuller88/transport-platform) · [Frontend](https://github.com/fastuller88/carpool-frontend)
+[Transport Platform](https://github.com/fastuller88/transport-platform) · [Frontend](https://github.com/fastuller88/carpool-frontend-public)
 
 ## From Tururuta to Carpool
 
@@ -137,3 +137,7 @@ The repository's `npm start` script launches `server.js` through Nodemon. A repr
 ## Historical baseline
 
 This documentation preserves the original product's structure and business workflows. Future modernization will be described separately, using explicit business specifications, acceptance criteria, and behavior tests to make changes reviewable and to distinguish original development from later AI-assisted improvements.
+
+## Configuration
+
+See [isolated environment configuration](docs/configuration.md). This historical publication copy contains no working provider credentials.

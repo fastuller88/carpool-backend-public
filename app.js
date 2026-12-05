@@ -6,7 +6,7 @@ var cors = require("cors");
 const fileUpload = require("express-fileupload");
 const admin = require("firebase-admin");
 
-const serviceAccount = require("./EXAMPLE_CREDENTIAL_453A6A56_NOT_VALID-firebase-adminsdk-ek3pj-9c75dbecee.json");
+const serviceAccount = require(process.env.FIREBASE_SERVICE_ACCOUNT_PATH || "./firebase-service-account.local.json");
 
 admin.initializeApp({
   credential: admin.credential.cert(serviceAccount),
