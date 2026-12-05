@@ -123,6 +123,11 @@ The documents below explain the original product beyond this overview, including
 - [Informational API reference](docs/api-reference.md)
 - [Behavior baseline for future modernization](docs/verification-plan.md)
 
+- [Component diagrams and communication boundaries](docs/component-architecture.md)
+- [End-to-end workflow sequence diagrams](docs/workflow-sequences.md)
+- [Embedded documents, snapshots, and database references](docs/embedded-documents.md)
+- [External integrations and exchanged information](docs/integrations.md)
+
 ## Technology
 
 Node.js · Express 4 · MongoDB · Mongoose 5 · Socket.IO 2 · node-cron · Moment Timezone · Firebase Admin · Nodemailer

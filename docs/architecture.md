@@ -52,3 +52,7 @@ The role name `administrator` is also used by the ordinary registration flow. In
 - [Booking coordinator](../api/controllers/externalBooking/lomodeboaBookingController.js)
 
 This document describes the original implementation through static source review. “Observed” means a read, write, or transition was traced in the reviewed code; it does not mean the application was executed. A schema field without an identified consumer is not automatically obsolete. Future behavior specifications and improvements belong to a separate modernization stage.
+
+## Detailed views
+
+[Component diagrams](component-architecture.md) · [Workflow sequences](workflow-sequences.md) · [External integrations](integrations.md)

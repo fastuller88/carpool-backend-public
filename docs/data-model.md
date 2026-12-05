@@ -66,3 +66,7 @@ The `booking` property is a string in the reviewed schema; it must not be drawn 
 [Account](../api/models/lomodeboaUserModel.js) · [Profile](../api/models/lomodeboaCompanyModel.js) · [Journey](../api/models/lomodeboaTimeTableModel.js) · [Booking](../api/models/externalBooking/lomodeboaBookingModel.js) · [Messages](../api/models/messages/lomodeboaMessagesModel.js)
 
 This document describes the original implementation through static source review. “Observed” means a read, write, or transition was traced in the reviewed code; it does not mean the application was executed. A schema field without an identified consumer is not automatically obsolete. Future behavior specifications and improvements belong to a separate modernization stage.
+
+## Embedded structures and reference semantics
+
+See [embedded documents and snapshots](embedded-documents.md) for the journey, occupancy, ticket, and conversation aggregates, and for distinctions between declared references and logical identifiers.
